@@ -1,2 +1,2 @@
-* [Alperen Dağı](Alperen-Dağı)
+#* [Alperen Dağı](Alperen-Dağı)
 
