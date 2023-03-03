@@ -1,3 +1,3 @@
 # CMPE352 Group1
-## Who We Are
+
 More to coming soon...
