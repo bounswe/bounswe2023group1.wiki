@@ -1,8 +1,0 @@
-## Members
-* [Alperen Dağı](Alperen-Dağı)
-* [Sezer Çot](Sezer-Çot)
-* [Ali Topçu](Ali-Topçu)
-* [Çağrı Gülbeycan](Çağrı-Gülbeycan)
-* [Kübra Aksu](Kübra-Aksu)
-* [Volkan Öztürk](Volkan-Öztürk)
-* [Harun Reşid Ergen](Harun-Reşit-Ergen)
