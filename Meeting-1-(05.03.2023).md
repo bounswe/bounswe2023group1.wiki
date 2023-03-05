@@ -24,8 +24,3 @@
 | # | Details | Assignee(s) | Due | Issue
 | -- | -- | -- | -- | -- |
 | 1 | Create/Research/Do ... | Jane Doe, John Doe | DD/MM @ [Time] | #link |
-
-
-
-Credit to [bounswe2022group2](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-Notes-Template) for the meeting notes template.
-
