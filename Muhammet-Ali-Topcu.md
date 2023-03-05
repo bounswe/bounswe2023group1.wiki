@@ -1,4 +1,3 @@
-# Muhammet Ali Topcu
 ## About Me
 Hi, my name is Muhammet Ali Topcu. I am a junior computer engineering student at Bogazici University. I am interested in solving algorithms & data structures problems and I also deal with web development.
 ## Languages & Technologies
