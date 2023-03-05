@@ -1,7 +1,7 @@
 # Team Members
 * [Alperen Dağı](Alperen-Dağı)
 * [Sezer Çot](Sezer-Çot)
-* [Muhammet Ali Topcu](Ali-Topcu)
+* [Muhammet Ali Topcu](Muhammet-Ali-Topcu)
 * [Çağrı Gülbeycan](Çağrı-Gülbeycan)
 * [Kübra Aksu](Kübra-Aksu)
 * [Volkan Öztürk](Volkan-Öztürk)
