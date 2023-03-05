@@ -5,7 +5,7 @@
 * [Çağrı Gülbeycan](Çağrı-Gülbeycan)
 * [Kübra Aksu](Kübra-Aksu)
 * [Volkan Öztürk](Volkan-Öztürk)
-* [Harun Reşid Ergen](Harun-Reşit-Ergen)
+* [Harun Reşid Ergen](Harun-Reşid-Ergen)
 * [Ilgaz Er](Ilgaz-Er)
 * [Furkan Bülbül](Furkan-Bülbül)
 * [Cem Sarpkaya](Cem-Sarpkaya)
