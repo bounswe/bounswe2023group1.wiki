@@ -8,3 +8,8 @@
 * [Harun Reşid Ergen](Harun-Reşit-Ergen)
 * [Ilgaz Er](Ilgaz-Er)
 * [Furkan Bülbül](Furkan-Bülbül)
+
+# Meetings
+* [Meeting 1]()
+
+[Meeting Notes Template](Meeting-Notes-Template)
