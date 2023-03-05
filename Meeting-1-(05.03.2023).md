@@ -12,7 +12,7 @@
 
 👥 Attendees:
 
-- [ ] Alperen Dağı
+- [x] Alperen Dağı
 - [ ] Çağrı Gülbeycan
 - [ ] Furkan Bülbül
 - [ ] Cem Sarpkaya
