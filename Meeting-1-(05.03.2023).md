@@ -13,15 +13,15 @@
 👥 Attendees:
 
 - [x] Alperen Dağı
-- [ ] Çağrı Gülbeycan
-- [ ] Furkan Bülbül
-- [ ] Cem Sarpkaya
-- [ ] Ilgaz Er
-- [ ] Kübra Aksu
-- [ ] Muhammet Ali Topcu
-- [ ] Sezer Çot
-- [ ] Volkan Öztürk
-- [ ] Harun Reşid Ergen
+- [x] Çağrı Gülbeycan
+- [x] Furkan Bülbül
+- [x] Cem Sarpkaya
+- [x] Ilgaz Er
+- [x] Kübra Aksu
+- [x] Muhammet Ali Topcu
+- [x] Sezer Çot
+- [x] Volkan Öztürk
+- [x] Harun Reşid Ergen
 
 ## Agenda
 - Getting to know each other
