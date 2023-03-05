@@ -12,8 +12,16 @@
 
 👥 Attendees:
 
- Jane Doe
- John Doe
+- [x] Alperen Dağı
+- [x] Çağrı Gülbeycan
+- [x] Furkan Bülbül
+- [x] Cem Sarpkaya
+- [x] Ilgaz Er
+- [x] Kübra Aksu
+- [x] Muhammet Ali Topcu
+- [x] Sezer Çot
+- [x] Volkan Öztürk
+- [x] Harun Reşid Ergen
 
 ## Agenda
 
