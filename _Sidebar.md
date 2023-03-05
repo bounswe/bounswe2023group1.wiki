@@ -10,6 +10,6 @@
 * [Furkan Bülbül](Furkan-Bülbül)
 
 # Meetings
-* [Meeting 1]()
+* [Meeting 1 (05.03.2023)](Meeting-1)
 
 [Meeting Notes Template](Meeting-Notes-Template)
