@@ -145,3 +145,30 @@ ax.legend(title='Fruit color')
 
 plt.show()
 ```
+
+***
+
+## [FFmpeg](https://github.com/FFmpeg/FFmpeg) 
+_prepared by Cem Sarpkaya_
+
+### Introduction 
+
+FFmpeg is a set of very sophisticated command-line tools for manipulating media files.
+
+### Pros
+
+- Easy to use. It can be used to cut a portion of a video, or apply a filter to it with just a single, short command.
+- Very fast and efficient.
+- Excellent documentation on their [website](https://ffmpeg.org/ffmpeg.html). It is complete and easy to navigate, with the most frequent use cases seperated.
+
+### Cons
+
+- I don't really have much experience with it, but it seems to me complex manipulations require a great amount of knowledge about the tool itself, and are hard to do by hand.
+
+### Example
+My favorite use case from the page https://ffmpeg.org/faq.html#How-do-I-encode-movie-to-single-pictures_003f:
+```
+ffmpeg -i movie.mpg movie%d.jpg
+```
+
+This command extracts (and encodes) every single frame from the file `movie.mpg`, and saves them in the same directory.
