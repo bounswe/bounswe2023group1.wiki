@@ -172,3 +172,50 @@ ffmpeg -i movie.mpg movie%d.jpg
 ```
 
 This command extracts (and encodes) every single frame from the file `movie.mpg`, and saves them in the same directory.
+
+***
+
+## [Python Telegram API](https://github.com/python-telegram-bot/python-telegram-bot)  <img src="https://user-images.githubusercontent.com/83069560/223225008-4ddc0f4c-ad2d-4e88-a66d-67aa70debd47.png" width="200" height="200" align="right">
+
+
+_prepared by Harun Reşid Ergen_  
+
+### Introduction
+The TelegramBot API is a Python package used for developing bots on the Telegram messaging platform. It offers a simple yet powerful interface for creating and managing bots, as well as interacting with users through messaging.
+
+### Pros
+- Easy-to-use interface: The TelegramBot API provides a straightforward interface for developers to create Telegram bots. It offers various methods for handling messages, including text, images, and audio, making it easy to develop a wide range of bot functionalities.
+- Support for various message types: The API supports various types of messages, including text, images, audio, and video, allowing developers to create bots with rich media content.
+- Continuously updated: The TelegramBot API is continuously updated with new features and improvements, ensuring that developers have access to the latest tools and functionality.
+- Large community: The TelegramBot API has a large and active community of developers, making it easy to find support and resources when needed.
+
+### Cons
+- Limited functionality: While the TelegramBot API offers a range of features for creating and managing bots, it might not be suitable for very complex bot functionalities. Developers might need to set up additional libraries or tools to handle more advanced features.
+- Dependence on third-party libraries: Developers might need to install and set up third-party libraries or tools to handle certain features, such as database management or natural language processing.
+- Potential downtime: The TelegramBot API might be subject to occasional downtime or technical issues, which can affect the reliability of bots built on the platform.
+
+### Example
+``` python
+'''When the /start command is given, this basic Telegram bot responds with the message 
+"I'm a bot, please talk to me!" to greet the user and initiate the conversation.'''
+
+import logging
+from telegram import Update
+from telegram.ext import ApplicationBuilder, ContextTypes, CommandHandler
+
+logging.basicConfig(
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
+    level=logging.INFO
+)
+
+async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    await context.bot.send_message(chat_id=update.effective_chat.id, text="I'm a bot, please talk to me!")
+
+if __name__ == '__main__':
+    application = ApplicationBuilder().token('TOKEN').build()
+    
+    start_handler = CommandHandler('start', start)
+    application.add_handler(start_handler)
+    
+    application.run_polling()
+```
