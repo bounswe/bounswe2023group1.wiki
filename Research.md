@@ -31,3 +31,39 @@ mean = np.mean(arr)
 # Print the mean
 print(mean)
 ```
+
+***
+
+## [mpi4py](https://github.com/mpi4py/mpi4py) 
+_prepared by Volkan Öztürk_
+
+### Introduction 
+
+Mpi4py is a Python package for developing MPI programs with Python. (MIMD type parallel algorithms according to Flynn's Taxonomy.) It enables to exploit multiple processors to design and run programs with Python scripts.
+
+### Pros
+
+- It is easy to use. Mpi4py provides simple Python interface for MPI. So, for a developer, it is easy to design parallel algorithms with Python.
+- New communicators can be easily created with ```COMM_WORLD```.
+- Blocking/Nonblocking and One/Two Sided communications are all supported by the package.
+
+### Cons
+
+- It requires a background on parallel algorithms topic to use mpi4py package comfortably.
+- Communications types are not very well explained in the documentation, could have been enhanced with some examples.
+- There is not any trivial debugging tool provided by the package.
+
+### Example
+``` python
+
+# Basic code with mpi4py. Every processor prints their own rank respectively.
+
+from mpi4py import MPI
+
+comm = MPI.COMM_WORLD # Communicator instance
+world_size = comm.Get_size() # Number of processors
+rank = comm.Get_rank() # Rank of the processor
+
+print("Hello from rank:", rank)
+
+```
