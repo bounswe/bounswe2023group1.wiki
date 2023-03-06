@@ -106,3 +106,42 @@ Also, to easily test the API, I created a react app and used @react-google-maps/
 ### Example
 <img src="https://user-images.githubusercontent.com/42305974/223183713-9fed7ee5-e2c9-49bf-b9a6-e0ae68e22c93.png" width="900">
 
+***
+## [Matplotlib](https://github.com/matplotlib/matplotlib)
+_prepared by Çağrı Gülbeycan_
+### Introduction
+
+Matplotlib is one of the best Data Visualization libraries used in Python. Although it is a Python library, it can also be used in some other programming languages like R. It is an open-source library with more than 1200 contributors on March 2023.  
+
+### Pros
+
+- Matplotlib offers a wide range of options for visualizing data such as scatter plots, bar plots, histograms, heatmaps, 3-D, and more.
+- It is easy to learn Matplotlib. Besides, there are many online resources on the web to learn how to use Matplotlib
+- It also has a good [website](https://matplotlib.org/) to see more examples, tutorials, and additional functionalities of Matplotlib.
+
+### Cons
+
+- Generally, it is thought that using Matplotlib is not the ideal way of creating very complex plots. The main reason is that it requires more manual configurations compared to some other libraries such as Plotly.
+- Matplotlib would probably not be the best option for creating interactive (Interactivity allows users to interact with the visualizations by performing actions like zooming, panning, hovering, selecting, and updating data in real-time.) plots for one's project.
+
+### Example
+Here is an [example](https://github.com/matplotlib/matplotlib) from the [website](https://matplotlib.org/) of Matplotlib:
+
+``` python
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots()
+
+fruits = ['apple', 'blueberry', 'cherry', 'orange']
+counts = [40, 100, 30, 55]
+bar_labels = ['red', 'blue', '_red', 'orange']
+bar_colors = ['tab:red', 'tab:blue', 'tab:red', 'tab:orange']
+
+ax.bar(fruits, counts, label=bar_labels, color=bar_colors)
+
+ax.set_ylabel('fruit supply')
+ax.set_title('Fruit supply by kind and color')
+ax.legend(title='Fruit color')
+
+plt.show()
+```
