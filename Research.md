@@ -87,3 +87,22 @@ Tensorflow is an open-source framework developed by Google to built Machine-Lear
 
 * Repository has a great number of issues and pull requests, therefore tracking the community activity is challenging.
 * It does not guarantee backward compatible APIs other than Python and C++.
+
+***
+
+## [Google Maps Services API](https://github.com/googlemaps/google-maps-services-java) 
+_prepared by Muhammet Ali Topcu_
+
+### Introduction 
+
+In our Disaster Response Project, it is very likely that we will need to use maps. So, I decided to inspect Google Maps Services API and many other APIs, too. 
+
+### Details
+
+Google Maps API has many APIs such as Directions API which provides routes between places and Geocoding API that finds the location's latitude and longitude from given location string. To be able to use Google Maps Services API, we first need a Google Cloud account to get API key. With this key, it is possible that we can access Google Maps Web Services from our future server and clients. I followed the documentation from Google Maps to understand the working of some components such as Marker, Directions and how to call Maps Service API. 
+
+Also, to easily test the API, I created a react app and used @react-google-maps/api package that I installed from npm package manager. This repository & package is good to use Google Maps with React.js but its documentation is not much explanatory. Here is the link for that package: [React Google Maps API](https://github.com/JustFly1984/react-google-maps-api)
+
+### Example
+<img src="https://user-images.githubusercontent.com/42305974/223183713-9fed7ee5-e2c9-49bf-b9a6-e0ae68e22c93.png" width="900">
+
