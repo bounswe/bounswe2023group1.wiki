@@ -67,3 +67,23 @@ rank = comm.Get_rank() # Rank of the processor
 print("Hello from rank:", rank)
 
 ```
+
+
+## [TensorFlow](https://github.com/kubernetes/kubernetes)
+_prepared by Furkan Bülbül_
+
+### Introduction
+
+Tensorflow is an open-source framework developed by Google to built Machine-Learning models. Initially, it was used as an internal tool at Google. After years now, it has been open-source and many people contribute the project.
+
+### Pros
+
+
+* Repository has a great documentation about how to contribute and open an issue.
+* Provides stable Python and C++ APIs, also encourages the community to develop and maintain for other languages.
+* Has many [resources](https://github.com/tensorflow/tensorflow#resources) and [courses](https://github.com/tensorflow/tensorflow#cources) that are useful to learn TensorFlow. 
+
+### Cons
+
+* Repository has a great number of issues and pull requests, therefore tracking the community activity is challenging.
+* It does not guarantee backward compatible APIs other than Python and C++.
