@@ -8,9 +8,9 @@ The Python package NumPy is used for numerical computation, data analysis, and s
 
 ### Pros
 
-- NumPy offers a wide variety of mathematical functions for working with arrays and matrices. 
-- NumPy arrays are particularly efficient for conducting mathematical operations on massive amounts of data.
-- NumPy works nicely with SciPy and Matplotlib, two major Python libraries for scientific computing.
+- NumPy offers a wide variety of mathematical functions. 
+- NumPy arrays are particularly efficient.
+- NumPy works nicely with Python libraries for scientific computing.
 
 ### Cons
 
@@ -19,4 +19,15 @@ The Python package NumPy is used for numerical computation, data analysis, and s
 - For particularly big datasets, NumPy arrays can be memory-intensive.
 
 ### Example
+``` python
+import numpy as np
 
+# Create a 2x3 array with random values
+arr = np.random.rand(2, 3)
+
+# Calculate the mean of the array
+mean = np.mean(arr)
+
+# Print the mean
+print(mean)
+```
