@@ -248,22 +248,23 @@ Terraform is an open-source infrastructure as code tool that is widely used for 
 ### Example
 ``` HCL
 provider "aws" {
-			access_key = "ACCESS_KEY"
-			secret_key = "SECRET_KEY"
-			region     = "us-west-2"
+	access_key = "ACCESS_KEY"
+	secret_key = "SECRET_KEY"
+	region     = "us-west-2"
 		}
 
-		resource "aws_instance" "example" {
-			ami           = "ami-0c55b159cbfafe1f0"
-			instance_type = "t2.micro"
-			key_name      = "example_key"
+resource "aws_instance" "example" {
+	ami           = "ami-0c55b159cbfafe1f0"
+	instance_type = "t2.micro"
+	key_name      = "example_key"
+                }
 
 ```
 
-### Usage Image
+### Usage
 
 Here is an example of Terraform being used to manage AWS infrastructure:
-src="https://www.hashicorp.com/resources/terraform-diagrams/aws/aws-infrastructure.png"
+src="https://developer.hashicorp.com/terraform/tutorials/aws-get-started/aws-build"
 
 ### Socially Advantages
 
