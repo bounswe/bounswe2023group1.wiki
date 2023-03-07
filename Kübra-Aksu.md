@@ -54,7 +54,7 @@
           </li>
           <li>
             LinkedIn:
-            <a href="[(https://www.linkedin.com/in/kubra-aksu-7b70371b8/)]">[Kubra Aksu]</a>
+            <a href="[https://www.linkedin.com/in/kubra-aksu-7b70371b8/]">[Kubra Aksu]</a>
           </li>
           <li>Email: [aksukubra_4199@gmail.com]</li>
         </ul>
