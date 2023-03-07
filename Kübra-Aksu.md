@@ -40,7 +40,7 @@
         </ul>
       </section>
       <section>
-        <h2>Experience</h2>
+        <h2>Experiences</h2>
         <ul>
           <li>Westerops </li>
         </ul>
