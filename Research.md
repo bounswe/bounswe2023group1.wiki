@@ -1,35 +1,33 @@
 # Research
-## [NumPy](https://github.com/numpy/numpy) 
-_prepared by Alperen Dağı_
+## [RxJava](https://github.com/reativex/rxjava) 
+_prepared by Ilgaz Er_
 
 ### Introduction 
 
-The Python package NumPy is used for numerical computation, data analysis, and scientific computing. It offers functions for working with arrays and matrices as well as a robust N-dimensional array object.
+The Java package RxJava is a library for writing asynchronous and event-driven programs in Java. The library is built on "Observables" and "Observers" that allow users to emit, process, and subscribe to a flow of events or objects.
 
 ### Pros
 
-- NumPy offers a wide variety of mathematical functions. 
-- NumPy arrays are particularly efficient.
-- NumPy works nicely with Python libraries for scientific computing.
+- RxJava has extensive documentation, explaining all the classes and concepts in the library, using graphics as well as text. In many cases, visual documentation helps explain concepts better than the text.
+- The library offers a mix of simple and complex functionality and manages to hide away the complexity until the user requires it.
+- There is an emphasis on extendability and many other libraries, especially in the Android ecosystem, offer support for RxJava.
 
 ### Cons
 
-- NumPy has a steep learning curve for beginners.
-- NumPy's documentation might be challenging .
-- For particularly big datasets, NumPy arrays can be memory-intensive.
+- RxJava is not very intuitive, especially for programmers not used to event-driven functional programming. This makes it harder to write good RxJava code.
+- It is extremely hard to debug RxJava code, as most of the time, an event is processed by multiple threads at different points in its lifecycle. This means that you cannot follow an event end to end the way you can with imperative code.
 
 ### Example
-``` python
-import numpy as np
+``` java
+package rxjava.examples;
 
-# Create a 2x3 array with random values
-arr = np.random.rand(2, 3)
+import io.reactivex.rxjava3.core.*;
 
-# Calculate the mean of the array
-mean = np.mean(arr)
-
-# Print the mean
-print(mean)
+public class HelloWorld {
+    public static void main(String[] args) {
+        Observable.just("Hello world").subscribe(System.out::println);
+    }
+}
 ```
 
 ***
