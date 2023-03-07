@@ -34,7 +34,7 @@
         <ul>
           <li>Web Development</li>
           <li>Blockchain Programming</li>
-          <li>Network</li>
+          <li>Computer Networks</li>
           <li>Information Retrieval</li>
           <li>Deep Learning</li>
         </ul>
