@@ -1,9 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <title>About Me</title>
-  </head>
   <body>
     <header>
       <h1>About Me</h1>
@@ -46,7 +42,7 @@
       <section>
         <h2>Experience</h2>
         <ul>
-          <li>Westerops - [Position], [Duration]</li>
+          <li>Westerops </li>
         </ul>
       </section>
       <section>
