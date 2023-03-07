@@ -50,7 +50,7 @@
         <ul>
           <li>
             GitHub:
-            <a href="[https://github.com/kubraaksux]">[Your GitHub handle]</a>
+            <a href="https://github.com/kubraaksux">GitHub</a>
           </li>
           <li>
             LinkedIn:
