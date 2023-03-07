@@ -50,13 +50,15 @@
         <ul>
           <li>
             GitHub:
-            <a href="https://github.com/kubraaksux">GitHub</a>
+            <a href="https://github.com/kubraaksux">kubraaksux</a>
           </li>
           <li>
             LinkedIn:
-            <a href="[https://www.linkedin.com/in/kubra-aksu-7b70371b8/]">[Kubra Aksu]</a>
+            <a href="https://www.linkedin.com/in/kubra-aksu-7b70371b8/">Kubra Aksu</a>
           </li>
-          <li>Email: [aksukubra_4199@gmail.com]</li>
+          <li>
+            <a href="mailto:aksukubra4199@gmail.com">Email</a>
+          </li>
         </ul>
       </section>
     </main>
