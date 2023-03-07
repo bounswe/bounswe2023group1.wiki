@@ -219,3 +219,60 @@ if __name__ == '__main__':
     
     application.run_polling()
 ```
+
+## [Terraform](https://github.com/hashicorp/terraform) 
+_prepared by Kübra Aksu_
+
+### Introduction 
+
+Terraform is an open-source infrastructure as code tool that is widely used for managing cloud resources. It provides a declarative language for describing infrastructure, and a large collection of providers for different cloud platforms. Terraform enables teams to automate the provisioning and management of infrastructure, and to apply changes safely and efficiently.
+
+### Pros
+
+- Declarative syntax for describing infrastructure. 
+- Supports multiple cloud platforms and services.
+- Provides a consistent and repeatable way to manage infrastructure.
+- Allows for version control and collaboration on infrastructure code.
+- Provides a testing framework for infrastructure changes.
+
+
+### Cons
+
+- Steep learning curve for beginners.
+- Requires a deep understanding of cloud infrastructure and services.
+- May not support all features of a cloud platform or service.
+- Requires careful planning and testing for complex infrastructures.
+- May require additional tools or plugins for certain use cases.
+
+
+### Example
+``` HCL
+provider "aws" {
+			access_key = "ACCESS_KEY"
+			secret_key = "SECRET_KEY"
+			region     = "us-west-2"
+		}
+
+		resource "aws_instance" "example" {
+			ami           = "ami-0c55b159cbfafe1f0"
+			instance_type = "t2.micro"
+			key_name      = "example_key"
+
+```
+
+### Usage Image
+
+Here is an example of Terraform being used to manage AWS infrastructure:
+src="https://www.hashicorp.com/resources/terraform-diagrams/aws/aws-infrastructure.png"
+
+### Socially Advantages
+
+- Enables teams to collaborate on infrastructure code
+- Allows for version control and rollback of infrastructure changes
+- Encourages a consistent and repeatable approach to infrastructure management
+- Facilitates testing and automation of infrastructure changes
+- Improves security and compliance by reducing manual configuration and drift
+
+### Conclusion
+
+Terraform is a powerful infrastructure as code tool that provides a consistent and repeatable approach to managing cloud resources. While it does have a steep learning curve and may require careful planning and testing, Terraform enables teams to automate the provisioning and management of infrastructure, and to apply changes safely and efficiently. Its social advantages include collaboration, version control, consistency, testing, and improved security and compliance.
