@@ -30,7 +30,7 @@
 ## Discussion
 - Everyone shared their ideas and first intuitions about the project.
 - Discussed and prepared questions in a structural way for the meeting with the TA.
-- Team agreed on the necessity of some changes with the sidebar.
+- Team agreed on the necessity of some changes with the Wiki's sidebar.
 - Team agreed to edit the README file of the repository after meeting with the TA.
 - Team agreed on the necessity of some changes with the Wiki's home page.
 - Team agreed to use labels and tags with the issues.
