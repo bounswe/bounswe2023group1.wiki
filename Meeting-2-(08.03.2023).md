@@ -48,6 +48,6 @@
 | 4 | Creating and organizing labels & tags for the issues | Kübra Aksu | Alperen Dağı | 12/03 @ 23.59 | _will be opened_ |
 | 5 | Preparing template for personal information pages | Alperen Dağı | Kübra Aksu | 12/03 @ 23.59 | _will be opened_ |
 | 6 | Creating and organizing labels & tags for the issues | Kübra Aksu | Alperen Dağı | 12/03 @ 23.59 | _will be opened_ |
-| 7 | Preparing template for issues | Ilgaz Er | Cem Sarpkaya | 12/03 @ 23.59 | _will be opened _ |
+| 7 | Preparing template for issues | Ilgaz Er | Cem Sarpkaya | 12/03 @ 23.59 | _will be opened_ |
 
 
