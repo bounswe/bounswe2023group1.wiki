@@ -1,5 +1,5 @@
 # Bonjour
-<img src="https://user-images.githubusercontent.com/120525540/223129059-6a7e3b5b-775b-49c3-8aca-7da93b365ee7.jpeg" align="right" width="380">
+<img src="https://user-images.githubusercontent.com/120525540/223129059-6a7e3b5b-775b-49c3-8aca-7da93b365ee7.jpeg" align="right" width="340">
 
 I'm a junior computer engineering student @ Bogazici University.
 
