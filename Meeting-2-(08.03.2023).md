@@ -24,7 +24,7 @@
 - [x] Harun Reşid Ergen
 
 ## Agenda
-- Preparation some questions for the upcoming meeting with TA and discussing about the project.
+- Preparation of some questions for the upcoming meeting with TA and discussing about the project.
 - Discussing possible edits & adds for the GitHub repository after feedbacks from Tuesday's class.
 
 ## Discussion
