@@ -37,6 +37,7 @@
 - Team agreed on the benefit of having some templates for common tasks.
 - Team agreed to designate a _Revisioner_ role for each task in the action plan. A _Revisioner's_ role & responsibilities will be clearly defined after this trial week.
 - Tentatively, team determined _Revisioner's_ deadline to be **before the Tuesday's lecture**.
+- Team decided **not to use** issues assigned to multiple people after feedback from Tuesday's lecture.
 
 ## Action Items
 
