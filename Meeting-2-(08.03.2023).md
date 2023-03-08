@@ -1,0 +1,53 @@
+# Meeting #
+
+## Details
+
+📅 Date: 08/03/2023
+
+📍 Location: BM A3
+
+🕐 Duration: 20.00 - 21.15
+
+📝 Note Taker: Volkan Öztürk
+
+👥 Attendees:
+
+- [x] Alperen Dağı
+- [x] Çağrı Gülbeycan
+- [x] Furkan Bülbül
+- [x] Cem Sarpkaya
+- [x] Ilgaz Er
+- [x] Kübra Aksu
+- [x] Muhammet Ali Topcu
+- [x] Sezer Çot
+- [x] Volkan Öztürk
+- [x] Harun Reşid Ergen
+
+## Agenda
+- Preparation some questions for the upcoming meeting with TA and discussing about the project.
+- Discussing possible edits & adds for the GitHub repository after feedbacks from Tuesday's class.
+
+## Discussion
+- Everyone shared their ideas and first intuitions about the project.
+- Discussed and prepared questions in a structural way for the meeting with the TA.
+- Team agreed on the necessity of some changes with the sidebar.
+- Team agreed to edit the README file of the repository after meeting with the TA.
+- Team agreed on the necessity of some changes with the Wiki's home page.
+- Team agreed to use labels and tags with the issues.
+- Team agreed on the benefit of having some templates for common tasks.
+- Team agreed to designate a _Revisioner_ role for each task in the action plan. A _Revisioner's_ role & responsibilities will be clearly defined after this trial week.
+- Tentatively, team determined _Revisioner's_ deadline to be **before the Tuesday's lecture**
+
+## Action Items
+
+| # | Details | Assignee(s) | Revisioner(s) | Due | Issue
+| -- | -- | -- | -- | -- |
+| 1 | Editing the sidebar of the Wiki | Çağrı Gülbeycan | Muhammet Ali Topcu | 12/03 @ 23.59 | _will be opened _ |
+| 2 | Editing the README file of the repository | Cem Sarpkaya | Furkan Bülbül | 12/03 @ 23.59 | _will be opened _ |
+| 3 | Editing the Home page of the Wiki | Harun Reşid Ergen | Sezer Çot | 12/03 @ 23.59 | _will be opened _ |
+| 4 | Creating and organizing labels & tags for the issues | Kübra Aksu | Alperen Dağı | 12/03 @ 23.59 | _will be opened _ |
+| 5 | Preparing template for personal information pages | Alperen Dağı | Kübra Aksu | 12/03 @ 23.59 | _will be opened _ |
+| 6 | Creating and organizing labels & tags for the issues | Kübra Aksu | Alperen Dağı | 12/03 @ 23.59 | _will be opened _ |
+| 7 | Preparing template for issues | Ilgaz Er | Cem Sarpkaya | 12/03 @ 23.59 | _will be opened _ |
+
+
