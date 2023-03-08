@@ -36,12 +36,12 @@
 - Team agreed to use labels and tags with the issues.
 - Team agreed on the benefit of having some templates for common tasks.
 - Team agreed to designate a _Revisioner_ role for each task in the action plan. A _Revisioner's_ role & responsibilities will be clearly defined after this trial week.
-- Tentatively, team determined _Revisioner's_ deadline to be **before the Tuesday's lecture**
+- Tentatively, team determined _Revisioner's_ deadline to be **before the Tuesday's lecture**.
 
 ## Action Items
 
 | # | Details | Assignee(s) | Revisioner(s) | Due | Issue
-| -- | -- | -- | -- | -- |
+| -- | -- | -- | -- | -- | -- |
 | 1 | Editing the sidebar of the Wiki | Çağrı Gülbeycan | Muhammet Ali Topcu | 12/03 @ 23.59 | _will be opened _ |
 | 2 | Editing the README file of the repository | Cem Sarpkaya | Furkan Bülbül | 12/03 @ 23.59 | _will be opened _ |
 | 3 | Editing the Home page of the Wiki | Harun Reşid Ergen | Sezer Çot | 12/03 @ 23.59 | _will be opened _ |
