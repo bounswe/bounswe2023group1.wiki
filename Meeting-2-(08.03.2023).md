@@ -26,6 +26,7 @@
 ## Agenda
 - Preparation of some questions for the upcoming meeting with TA and discussing about the project.
 - Discussing possible edits & adds for the GitHub repository after feedbacks from Tuesday's class.
+- Choosing the team's Communicator.
 
 ## Discussion
 - Everyone shared their ideas and first intuitions about the project.
@@ -38,6 +39,7 @@
 - Team agreed to designate a _Revisioner_ role for each task in the action plan. A _Revisioner's_ role & responsibilities will be clearly defined after this trial week.
 - Tentatively, team determined _Revisioner's_ deadline to be **before the Tuesday's lecture**.
 - Team decided **not to use** issues assigned to multiple people after feedback from Tuesday's lecture.
+- Team chose Cem Sarpkaya as the Communicator.
 
 ## Action Items
 
