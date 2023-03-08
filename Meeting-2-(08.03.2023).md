@@ -47,7 +47,7 @@
 | -- | -- | -- | -- | -- | -- |
 | 1 | Editing the sidebar of the Wiki | Çağrı Gülbeycan | Muhammet Ali Topcu | 12/03 @ 23.59 | _will be opened_ |
 | 2 | Editing the README file of the repository | Cem Sarpkaya | Furkan Bülbül | 12/03 @ 23.59 | _will be opened_ |
-| 3 | Editing the Home page of the Wiki | Harun Reşid Ergen | Sezer Çot | 12/03 @ 23.59 | _will be opened_ |
+| 3 | Editing the Home page of the Wiki | Harun Reşid Ergen | Sezer Çot | 12/03 @ 23.59 | [#10](https://github.com/bounswe/bounswe2023group1/issues/10) |
 | 4 | Creating and organizing labels & tags for the issues | Kübra Aksu | Alperen Dağı | 12/03 @ 23.59 | _will be opened_ |
 | 5 | Preparing template for personal information pages | Alperen Dağı | Kübra Aksu | 12/03 @ 23.59 | _will be opened_ |
 | 6 | Creating and organizing labels & tags for the issues | Kübra Aksu | Alperen Dağı | 12/03 @ 23.59 | _will be opened_ |
