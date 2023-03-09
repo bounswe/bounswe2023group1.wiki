@@ -24,7 +24,7 @@ On this Wiki, you will find information about our project's team members, meetin
         <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
       </td>
       <td>
-        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/224148461-c4d096de-a362-4209-988b-3705fab42589.jpeg">
       </td>
       <td>
         <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
@@ -72,6 +72,7 @@ On this Wiki, you will find information about our project's team members, meetin
 
 ## :date: Meetings
 * [Meeting 1 (05.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-1-(05.03.2023))
+* [Meeting 2 (08.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-2-(08.03.2023))
 
 ***
 
