@@ -9,7 +9,7 @@ My name is Harun, and I am thrilled to be a part of this software development pr
 * PyTorch, TensorFlow, NumPy, Pandas
 * Deep Learning and NLP
 
-## Contact  
-:email: harun.ergen@boun.edu.tr  
-:link: [LinkedIn](https://www.linkedin.com/in/harunresidergen/)  
-:octocat: [GitHub](https://github.com/HarunErgen) 
+## Contact Information
+* harun.ergen@boun.edu.tr :email:  
+* [LinkedIn](https://www.linkedin.com/in/harunresidergen/) :link:  
+* [GitHub](https://github.com/HarunErgen) :octocat:
