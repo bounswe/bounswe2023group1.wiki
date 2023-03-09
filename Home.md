@@ -1,1 +1,93 @@
-## CMPE352 Group1
+<div align="center"><img src="https://user-images.githubusercontent.com/83069560/223895748-5a1f48fa-6997-428d-a421-8a95454d0610.png" alt="" width="150px" height="150px"><h1> CMPE352 Group 1 <br/> Disaster Response Platform </h1></div>
+
+
+***
+
+## :rescue_worker_helmet: About Us 
+Welcome to the Wiki for the Software Development of our Disaster Response Platform! Our team is composed of passionate students with a common goal of making a positive impact in disaster response efforts. We see the critical role that technology can play in mitigating the effects of disasters and are dedicated to creating a software platform that can aid responders in a variety of ways.
+
+Disasters can strike anywhere, at any time, and the impact can be devastating. Whether it's a forest fire or an earthquake, having the right tools and technology can make all the difference in saving lives and minimizing damage. Our commitment to creating a reliable, user-friendly, and effective software solution is driven by our desire to help those in need during times of crisis. Our platform will be designed with the needs of responders and disaster-affected communities in mind, and we are committed to engaging with these stakeholders throughout the development process to ensure that we are creating a tool that truly meets their needs. Ultimately, our goal is to empower responders with the information and tools they need to help those affected by disasters quickly and effectively. 
+
+On this Wiki, you will find information about our project's team members, meeting notes, milestones, and progress reports. Thank you for visiting!
+
+***
+
+## :woman_technologist: Team Members :man_technologist:
+
+<table>
+  <tbody align="center">
+    <tr>
+      <td>
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+      </td>
+      <td>
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+      </td>
+      <td>
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+      </td>
+      <td>
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+      </td>
+      <td>
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+      </td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Dağı">Alperen Dağı</a></td>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Sezer-Çot">Sezer Çot</a></td>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen">Harun Reşid Ergen</a></td>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Çağrı-Gülbeycan">Çağrı Gülbeycan</a></td>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu">Kübra Aksu</a></td>
+    </tr>
+    <tr>
+      <td>
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+      </td>
+      <td>
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+      </td>
+      <td>
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+      </td>
+      <td>
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+      </td>
+      <td>
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+      </td>
+    </tr>
+    <tr>
+    <tr>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Muhammed-Ali-Topcu">Muhammed Ali Topcu</a></td>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Volkan-Öztürk">Volkan Öztürk</a></td>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Ilgaz-Er">Ilgaz Er</a></td>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül">Furkan Bülbül</a></td>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Cem-Sarpkaya">Cem Sarpkaya</a></td>
+    </tr>
+  </tbody>
+</table>
+
+***
+
+## :date: Meetings
+* [Meeting 1 (05.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-1-(05.03.2023))
+
+***
+
+## :mag_right: Research: Favourite Repositories and APIs
+<details>
+    <summary><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research">Research page</a></summary>
+    <ul>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#rxjava">RxJava</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#mpi4py">mpi4py</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#tensorflow">TensorFlow</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#google-maps-services-api">Google Maps Services API</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#matplotlib">Matplotlib</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#ffmpeg">FFmpeg</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#python-telegram-api--">Python Telegram API</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#terraform">Terraform</a></li>
+    </ul>
+</details>
+
+***
