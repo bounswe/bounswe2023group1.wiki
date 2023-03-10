@@ -30,7 +30,7 @@ On this Wiki, you will find information about our project's team members, meetin
         <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
       </td>
       <td>
-        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+        <img width="150" height="150" src="https://avatars.githubusercontent.com/u/67320250?v=4">
       </td>
     </tr>
     <tr>
