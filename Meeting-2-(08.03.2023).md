@@ -45,11 +45,10 @@
 
 | # | Details | Assignee(s) | Revisioner(s) | Due | Issue
 | -- | -- | -- | -- | -- | -- |
-| 1 | Editing the sidebar of the Wiki | Çağrı Gülbeycan | Muhammet Ali Topcu | 12/03 @ 23.59 | _will be opened_ |
-| 2 | Editing the README file of the repository | Cem Sarpkaya | Furkan Bülbül | 12/03 @ 23.59 | _will be opened_ |
+| 1 | Editing the sidebar of the Wiki | Çağrı Gülbeycan | Muhammet Ali Topcu | 12/03 @ 23.59 | [#7](https://github.com/bounswe/bounswe2023group1/issues/7) |
+| 2 | Editing the README file of the repository | Cem Sarpkaya | Furkan Bülbül | 12/03 @ 23.59 | [#8](https://github.com/bounswe/bounswe2023group1/issues/8) |
 | 3 | Editing the Home page of the Wiki | Harun Reşid Ergen | Sezer Çot | 12/03 @ 23.59 | [#10](https://github.com/bounswe/bounswe2023group1/issues/10) |
-| 4 | Creating and organizing labels & tags for the issues | Kübra Aksu | Alperen Dağı | 12/03 @ 23.59 | _will be opened_ |
-| 5 | Preparing template for personal information pages | Alperen Dağı | Kübra Aksu | 12/03 @ 23.59 | _will be opened_ |
-| 6 | Creating and organizing labels & tags for the issues | Kübra Aksu | Alperen Dağı | 12/03 @ 23.59 | _will be opened_ |
-| 7 | Preparing template for issues | Ilgaz Er | Cem Sarpkaya | 12/03 @ 23.59 | _will be opened_ |
-| 8 | Editing the meeting notes template and publishing Meeting 2 Notes on the Wiki | Volkan Öztürk | Furkan Bülbül | 12/03 @ 23.59 | _will be opened_ |
+| 4 | Creating and organizing labels & tags for the issues | Kübra Aksu | Alperen Dağı | 12/03 @ 23.59 | [#4](https://github.com/bounswe/bounswe2023group1/issues/4) |
+| 5 | Preparing template for personal information pages | Alperen Dağı | Kübra Aksu | 12/03 @ 23.59 | [#18](https://github.com/bounswe/bounswe2023group1/issues/18) |
+| 6 | Preparing template for issues | Ilgaz Er | Cem Sarpkaya | 12/03 @ 23.59 |[#6](https://github.com/bounswe/bounswe2023group1/issues/6) |
+| 7 | Editing the meeting notes template and publishing Meeting 2 Notes on the Wiki | Volkan Öztürk | Furkan Bülbül | 12/03 @ 23.59 | _will be opened_ |
