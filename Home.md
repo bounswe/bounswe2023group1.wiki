@@ -70,13 +70,13 @@ On this Wiki, you will find information about our project's team members, meetin
 
 ***
 
-## 📅 Meetings
+## 📅  Meetings
 * [Meeting 1 (05.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-1-(05.03.2023))
 * [Meeting 2 (08.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-2-(08.03.2023))
 
 ***
 
-## 🔎 Research: Favourite Repositories and APIs
+## 🔎  Research: Favourite Repositories and APIs
 <details>
     <summary><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research">Research page</a></summary>
     <ul>
