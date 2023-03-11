@@ -3,7 +3,7 @@ I am a junior computer engineering student at Boğaziçi University. I am eager 
 
 ## Skills
 * C/C++
-* Java/Kotlin
+* Java/Kotlin/Spring Boot
 * Python
 
 ## Contact Information
