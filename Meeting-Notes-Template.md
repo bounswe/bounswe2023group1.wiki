@@ -29,9 +29,9 @@
 
 ## Action Items
 
-| # | Details | Assignee(s) | Due | Issue
-| -- | -- | -- | -- | -- |
-| 1 | Create/Research/Do ... | Jane Doe, John Doe | DD/MM @ [Time] | #link |
+| # | Details | Assignee(s) | Revisioner(s) | Due | Issue
+| -- | -- | -- | -- | -- | -- |
+| 1 | Create/Research/Do ... | Jane Doe, John Doe | Jane Doe, John Doe | DD/MM @ [Time] | #link |
 
 
 
