@@ -18,7 +18,7 @@ On this Wiki, you will find information about our project's team members, meetin
   <tbody align="center">
     <tr>
       <td>
-        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+        <img width="150" height="150" src="https://avatars.githubusercontent.com/u/111731140?s=400&u=027ee8298b5f81ade0880eaa1b429740d843a0a8&v=4">
       </td>
       <td>
         <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
