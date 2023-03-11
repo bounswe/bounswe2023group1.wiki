@@ -3,7 +3,7 @@
 
 ***
 
-## :rescue_worker_helmet: About Us 
+## ⛑ About Us 
 Welcome to the Wiki for the Software Development of our Disaster Response Platform! Our team is composed of passionate students with a common goal of making a positive impact in disaster response efforts. We see the critical role that technology can play in mitigating the effects of disasters and are dedicated to creating a software platform that can aid responders in a variety of ways.
 
 Disasters can strike anywhere, at any time, and the impact can be devastating. Whether it's a forest fire or an earthquake, having the right tools and technology can make all the difference in saving lives and minimizing damage. Our commitment to creating a reliable, user-friendly, and effective software solution is driven by our desire to help those in need during times of crisis. Our platform will be designed with the needs of responders and disaster-affected communities in mind, and we are committed to engaging with these stakeholders throughout the development process to ensure that we are creating a tool that truly meets their needs. Ultimately, our goal is to empower responders with the information and tools they need to help those affected by disasters quickly and effectively. 
@@ -12,7 +12,7 @@ On this Wiki, you will find information about our project's team members, meetin
 
 ***
 
-## :woman_technologist: Team Members :man_technologist:
+## 👩‍💻 Team Members 👨‍💻 
 
 <table>
   <tbody align="center">
@@ -70,13 +70,13 @@ On this Wiki, you will find information about our project's team members, meetin
 
 ***
 
-## :date: Meetings
+## 📅 Meetings
 * [Meeting 1 (05.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-1-(05.03.2023))
 * [Meeting 2 (08.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-2-(08.03.2023))
 
 ***
 
-## :mag_right: Research: Favourite Repositories and APIs
+## 🔎 Research: Favourite Repositories and APIs
 <details>
     <summary><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research">Research page</a></summary>
     <ul>
