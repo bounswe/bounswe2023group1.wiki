@@ -16,18 +16,6 @@
     <li><a href="Volkan-Öztürk">Volkan Öztürk</a></li>
   </ul>
 </details>
-
-<details>
-  <summary>
-    <h1>:clipboard: Templates</h1>
-  </summary>
-  <ul>
-    <li><a href="Personal-Information-Page-Template">Personal Information Page Template</a></li>
-    <li><a href="Meeting-Notes-Template">Meeting Notes Template</a></li>
-  </ul>
-</details>
-
-
 <details>
   <summary>
     <h1>:spiral_calendar: Meetings</h1>
@@ -37,7 +25,6 @@
     <li><a href="Meeting-2-(08.03.2023)">Meeting 2 (08.03.2023)</a></li>
   </ul>
 </details>
-
 <details>
     <summary>
        <h1>🔎  Research</summary></h1>
@@ -54,6 +41,15 @@
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#terraform">Terraform</a></li>
       </ul>
     </ul>
+</details>
+<details>
+  <summary>
+    <h1>:clipboard: Templates</h1>
+  </summary>
+  <ul>
+    <li><a href="Personal-Information-Page-Template">Personal Information Page Template</a></li>
+    <li><a href="Meeting-Notes-Template">Meeting Notes Template</a></li>
+  </ul>
 </details>
 
 
