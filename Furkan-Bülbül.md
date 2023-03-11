@@ -6,7 +6,7 @@ I am a junior computer engineering student at Boğaziçi University. I am eager 
 * Java/Kotlin
 * Python
 
-## Contact
+## Contact Information
 
 * [Email](furknbulbul@gmail.com)
 * [LinkedIn](https://www.linkedin.com/in/furkanbulbul/)
