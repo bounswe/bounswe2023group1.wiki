@@ -77,8 +77,8 @@ On this Wiki, you will find information about our project's team members, meetin
 *** 
 
 ## 🛣  Milestones
-* 
-* 
+* [Who We Are](https://github.com/bounswe/bounswe2023group1/milestone/1)
+* [Requirement Elicitation](https://github.com/bounswe/bounswe2023group1/milestone/2)
 
 ***
 
