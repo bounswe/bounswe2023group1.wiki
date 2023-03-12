@@ -70,6 +70,10 @@ On this Wiki, you will find information about our project's team members, meetin
 
 ***
 
+## 📅  [Communication Plan](https://github.com/bounswe/bounswe2023group1/wiki/Communication-Plan)
+
+***
+
 ## 📅  Meeting Notes of CmpE352
 * [Meeting 1 (05.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-1-(05.03.2023))
 * [Meeting 2 (08.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-2-(08.03.2023))
