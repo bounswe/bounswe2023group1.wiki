@@ -42,7 +42,7 @@ On this Wiki, you will find information about our project's team members, meetin
     </tr>
     <tr>
       <td>
-        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/42305974/224564343-d4642edd-0319-4d38-bebb-065b3bece948.jpeg">
       </td>
       <td>
         <img width="150" height="150" src="https://user-images.githubusercontent.com/120525540/224485819-3d31d363-6ae8-41d2-a387-26b805cb29cb.jpeg">
