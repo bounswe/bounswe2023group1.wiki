@@ -18,7 +18,7 @@
 </details>
 <details>
   <summary>
-    <h1>:spiral_calendar: Meetings</h1>
+    <h1>📅 Meetings</h1>
   </summary>
   <ul>
     <li><a href="Meeting-1-(05.03.2023)">Meeting 1 (05.03.2023)</a></li>
