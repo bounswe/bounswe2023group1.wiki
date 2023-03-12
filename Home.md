@@ -88,6 +88,7 @@ On this Wiki, you will find information about our project's team members, meetin
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#ffmpeg">FFmpeg</a></li>
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#python-telegram-api--">Python Telegram API</a></li>
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#terraform">Terraform</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#opencv">OpenCV</a></li>
     </ul>
 </details>
 
