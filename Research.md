@@ -66,6 +66,7 @@ print("Hello from rank:", rank)
 
 ```
 
+***
 
 ## [TensorFlow](https://github.com/kubernetes/kubernetes)
 _prepared by Furkan Bülbül_
@@ -75,7 +76,6 @@ _prepared by Furkan Bülbül_
 Tensorflow is an open-source framework developed by Google to built Machine-Learning models. Initially, it was used as an internal tool at Google. After years now, it has been open-source and many people contribute the project.
 
 ### Pros
-
 
 * Repository has a great documentation about how to contribute and open an issue.
 * Provides stable Python and C++ APIs, also encourages the community to develop and maintain for other languages.
@@ -105,6 +105,7 @@ Also, to easily test the API, I created a react app and used @react-google-maps/
 <img src="https://user-images.githubusercontent.com/42305974/223183713-9fed7ee5-e2c9-49bf-b9a6-e0ae68e22c93.png" width="900">
 
 ***
+
 ## [Matplotlib](https://github.com/matplotlib/matplotlib)
 _prepared by Çağrı Gülbeycan_
 ### Introduction
@@ -175,7 +176,6 @@ This command extracts (and encodes) every single frame from the file `movie.mpg`
 
 ## [Python Telegram API](https://github.com/python-telegram-bot/python-telegram-bot)  <img src="https://user-images.githubusercontent.com/83069560/223225008-4ddc0f4c-ad2d-4e88-a66d-67aa70debd47.png" width="200" height="200" align="right">
 
-
 _prepared by Harun Reşid Ergen_  
 
 ### Introduction
@@ -217,6 +217,8 @@ if __name__ == '__main__':
     
     application.run_polling()
 ```
+
+***
 
 ## [Terraform](https://github.com/hashicorp/terraform) 
 _prepared by Kübra Aksu_
@@ -275,6 +277,8 @@ src="https://developer.hashicorp.com/terraform/tutorials/aws-get-started/aws-bui
 ### Conclusion
 
 Terraform is a powerful infrastructure as code tool that provides a consistent and repeatable approach to managing cloud resources. While it does have a steep learning curve and may require careful planning and testing, Terraform enables teams to automate the provisioning and management of infrastructure, and to apply changes safely and efficiently. Its social advantages include collaboration, version control, consistency, testing, and improved security and compliance.
+
+***
 
 ## [OpenCV](https://github.com/opencv)
 _prepared by Sezer Çot_
