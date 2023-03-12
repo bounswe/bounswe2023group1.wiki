@@ -1,4 +1,4 @@
-# About Sezer Çot
+# About Me
 ## Introduction
 
 I am a passionate junior Computer Engineering Student at Bogazici University, based in Istanbul. I have always had an interest in technology and am dedicated to learning more about this rapidly growing field. Through my studies and personal projects, I have developed a strong foundation in programming, algorithms, and data structures.
