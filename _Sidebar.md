@@ -43,6 +43,23 @@
     </ul>
 </details>
 <details>
+<summary>
+       <h1>🛣  Milestones</h1>
+</summary>
+<ul>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/1">Who We Are</a></li>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/2">Requirement Elicitation</a></li>
+</ul>
+</details>
+<details>
+<summary>
+       <h1>☎️  Communication Plan</h1>
+</summary>
+<ul>
+<li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Communication-Plan">Communication Plan</a></li>
+</ul>
+</details>
+<details>
   <summary>
     <h1>:clipboard: Templates</h1>
   </summary>
