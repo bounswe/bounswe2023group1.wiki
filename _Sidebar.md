@@ -61,15 +61,18 @@
 </details>
 <details>
 <summary>
-       <h2>:o:  Project</h2>
+       <h2>📋 Requirements</h2>
 </summary>
 <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements">Requirements</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Questions-About-Requirements">Questions About Requirements</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Similar-Projects">Similar Projects</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Base-Features">Base Features</a></li>
   </ul>
 </details>
 <details>
   <summary>
-    <h2>:clipboard: Templates</h2>
+    <h2>:notebook: Templates</h2>
   </summary>
   <ul>
     <li><a href="Personal-Information-Page-Template">Personal Information Page Template</a></li>
