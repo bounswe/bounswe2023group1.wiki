@@ -27,7 +27,7 @@ On this Wiki, you will find information about our project's team members, meetin
         <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/224148461-c4d096de-a362-4209-988b-3705fab42589.jpeg">
       </td>
       <td>
-        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/223882891-892c5432-4f5f-49a9-a2d2-70094d118b0b.png">
+        <img width="150" height="150" src="https://user-images.githubusercontent.com/87599787/224790359-a52a8362-55fc-4c6e-b494-ebfa6a8496a2.png">
       </td>
       <td>
         <img width="150" height="150" src="https://avatars.githubusercontent.com/u/67320250?v=4">
