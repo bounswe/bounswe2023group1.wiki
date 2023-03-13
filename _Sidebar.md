@@ -1,7 +1,7 @@
 # :house: [Home](Home)
 <details>
   <summary>
-    <h1>:busts_in_silhouette: Team Members</h1>
+    <h2>:busts_in_silhouette: Team Members</h2>
   </summary>
   <ul>
     <li><a href="Alperen-Dağı">Alperen Dağı</a></li>
@@ -18,7 +18,7 @@
 </details>
 <details>
   <summary>
-    <h1>📅 Meetings</h1>
+    <h2>📅 Meetings</h2>
   </summary>
   <ul>
     <li><a href="Meeting-1-(05.03.2023)">Meeting 1 (05.03.2023)</a></li>
@@ -27,7 +27,7 @@
 </details>
 <details>
     <summary>
-       <h1>🔎  Research</summary></h1>
+       <h2>🔎  Research</summary></h2>
     <ul>
       <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research">Main Research Page</a></li>
       <ul>
@@ -44,7 +44,7 @@
 </details>
 <details>
 <summary>
-       <h1>🛣  Milestones</h1>
+       <h2>🛣  Milestones</h2>
 </summary>
 <ul>
 <li><a href="https://github.com/bounswe/bounswe2023group1/milestone/1">Who We Are</a></li>
@@ -53,15 +53,23 @@
 </details>
 <details>
 <summary>
-       <h1>☎️  Communication Plan</h1>
+       <h2>☎️  Communication Plan</h2>
 </summary>
 <ul>
 <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Communication-Plan">Communication Plan</a></li>
 </ul>
 </details>
 <details>
+<summary>
+       <h2>:o:  Project</h2>
+</summary>
+<ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements">Requirements</a></li>
+  </ul>
+</details>
+<details>
   <summary>
-    <h1>:clipboard: Templates</h1>
+    <h2>:clipboard: Templates</h2>
   </summary>
   <ul>
     <li><a href="Personal-Information-Page-Template">Personal Information Page Template</a></li>
