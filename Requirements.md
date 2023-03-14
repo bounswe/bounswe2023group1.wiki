@@ -24,7 +24,7 @@
 </ul>
 <blockquote>
 </details>
-<details><summary>1.4. Map-based operations"
+<details><summary>1.4. Map-based operations
 </summary>
 <blockquote>
 <ul>
@@ -58,14 +58,6 @@
 <blockquote>
 <ul>
 <li>1.8.1. The platform should have authentication to some extent.</li>
-</ul>
-<blockquote>
-</details>
-<details><summary>1.9. Coordination
-</summary>
-<blockquote>
-<ul>
-<li>1.9.1. The platform should ease the coordination of help to victims.</li>
 </ul>
 <blockquote>
 </details>
