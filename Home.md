@@ -1,6 +1,5 @@
 <div align="center"><img src="https://user-images.githubusercontent.com/83069560/223895748-5a1f48fa-6997-428d-a421-8a95454d0610.png" alt="" width="150px" height="150px"><h1> CMPE352 Group 1 <br/> Disaster Response Platform </h1></div>
 
-
 ***
 
 ## ⛑ About Us 
@@ -68,21 +67,30 @@ On this Wiki, you will find information about our project's team members, meetin
   </tbody>
 </table>
 
+*** 
+
+## 🛣  Milestones
+* [Who We Are](https://github.com/bounswe/bounswe2023group1/milestone/1)
+* [Requirement Elicitation](https://github.com/bounswe/bounswe2023group1/milestone/2)
+
+*** 
+
+## ☎️ Communication Plan
+* [Communication Plan and Meeting Schedule](https://github.com/bounswe/bounswe2023group1/wiki/Communication-Plan)
+
 ***
 
-## ☎️  [Communication Plan](https://github.com/bounswe/bounswe2023group1/wiki/Communication-Plan)
+## 📋 Requirements
+* [Requirements](https://github.com/bounswe/bounswe2023group1/wiki/Requirements)
+* [Questions About Requirements](https://github.com/bounswe/bounswe2023group1/wiki/Questions-About-Requirements)
+* [Similar Projects](https://github.com/bounswe/bounswe2023group1/wiki/Similar-Projects)
+* [Base Features](https://github.com/bounswe/bounswe2023group1/wiki/Base-Features)
 
 ***
 
 ## 📅  Meeting Notes of CmpE352
 * [Meeting 1 (05.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-1-(05.03.2023))
 * [Meeting 2 (08.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-2-(08.03.2023))
-
-*** 
-
-## 🛣  Milestones
-* [Who We Are](https://github.com/bounswe/bounswe2023group1/milestone/1)
-* [Requirement Elicitation](https://github.com/bounswe/bounswe2023group1/milestone/2)
 
 ***
 
@@ -101,5 +109,12 @@ On this Wiki, you will find information about our project's team members, meetin
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#opencv">OpenCV</a></li>
     </ul>
 </details>
+
+***
+
+## 📓 Templates
+* [Personal Information Page Template](https://github.com/bounswe/bounswe2023group1/wiki/Personal-Information-Page-Template)
+* [Meeting Notes Template](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-Notes-Template)
+* [Issue Template](https://github.com/bounswe/bounswe2023group1/wiki/Issue-Template)
 
 ***
