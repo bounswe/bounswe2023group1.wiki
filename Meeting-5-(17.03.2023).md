@@ -77,6 +77,3 @@ Thus, gathered information is aimed to be updated.
 | 1 | Clarification of the project scope | #link |
 
 
-
-Credit to [bounswe2022group2](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-Notes-Template) for the meeting notes template.
-
