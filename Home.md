@@ -91,6 +91,7 @@ On this Wiki, you will find information about our project's team members, meetin
 ## 📅  Meeting Notes of CmpE352
 * [Meeting 1 (05.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-1-(05.03.2023))
 * [Meeting 2 (08.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-2-(08.03.2023))
+* [Meeting 3 (15.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-3-(15.03.2023))
 
 ***
 
