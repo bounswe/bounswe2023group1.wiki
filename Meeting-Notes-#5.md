@@ -45,7 +45,7 @@ Thus, this creates the action. But action controls are not fully responsibility 
     -  Responser : Response provider
     -  Victim
 
-* User roles necessary to create the overall project structure and analysing the types and quantities of needs. It is not going to be used * for allocating personal needs one by one (actually this is not in the project scope), our aim here is to gain genaralized perspective to * authorised users such as coordinators and facilitators.
+* User roles necessary to create the overall project structure and analysing the types and quantities of needs. It is not going to be used for allocating personal needs one by one (actually this is not in the project scope), our aim here is to gain genaralized perspective to authorised users such as coordinators and facilitators.
 
   About the roles;
  - Coordinator: They are decision makers that have the control mechanism, took actions and control actions. They are from different agencies, maybe taking their power from governmental organisations or social care institutions.. To visualise it can be tough as Kızılay or Ahbap administrators in the last earthquake. They don’t have to be and don’t need to be in the field, actually at the latest scenario they were usually at Ankara. Those coordinators need to be approved at the system. 
