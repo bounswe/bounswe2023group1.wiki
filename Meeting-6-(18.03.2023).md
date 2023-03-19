@@ -24,54 +24,65 @@
 - [x] Harun Reşid Ergen
 
 ## Agenda
-1. Advice and experiences of the contact(Enes)
+
+1. Advice and experiences of the contact(Enes).
 2. Task distribution among the members of the team. 
 3. Capabilities of Coordinator, Facilitator, Responser, and Victim.
-4. 
 
 ## Discussion
 
-1. WHAT? 
-What of the project has been discussed. What? Good representation of information and information gathering
-Thus, this creates the action. But action controls are not fully responsibility of the project.
+1. Experiences from the earthquake area:
 
-2. User roles has been clarified.
+- He talked about the working principles of the area. 
+- Helpers could not take action quickly enough. 
+- There were problems in packing in the first hand.
+- Lack of categorization created some problems.
+- Not specified clothes caused delays and thus inefficiency in distribution. 
+- There was a lack of feedback from the earthquake area regarding the arrived aids. As a result of this, deciding what to send next was difficult to choose. 
+- As a result of the lack of people to take initiative in the management of the earthquake area, arrived aid could not be allocated to the places properly.  
+- Told about the operations of Bitexen in collaboration with the local authorities. 
+- The app “Afet Haritası” was not made known to the victims enough since there were power cuts and also the fact that there were many old people among the victims who are not familiar with technological devices. 
+- As a result of the lack of unity in compiling data from the earthquake area (nonsynchronous) there were difficulty in collecting data.
+- There was medication but there were not enough people to take them to those who needed them. 
+- Volunteers were not managed properly.
+- There was a lack of a translator.
+- There was a need for specific orders for the couriers.
+- Seasonal conditions should be considered. 
+- Immediate handling of the crisis was needed. 
+- Triage should be made in distributing the arrived aid to the affected regions.
+- Unity in the jargon used in expressing the needs. 
+- Using QR turned out to be insufficient. 
+- Asking for help from various places at the same time due to a lack of coordination.
 
-    Type Of User
-    -  Coordinator : Coordination
-    -  Facilitator : Information provider
-    -  Responser : Response provider
-    -  Victim
+2. Capabilities and hierarchical structure of the users have been clarified.
 
-User roles necessary to create the overall project structure and analysing the types and quantities of needs. It is not going to be used for allocating personal needs one by one (actually this is not in the project scope), our aim here is to gain genaralized perspective to authorised users such as coordinators and facilitators.
+- Victims’ capability of using the app (according to the resource used)
+- The application’s interface used by the victims should be well-designed and also clear to apply for a better response.
+- Since the responders provide resources to the victims, they don’t need authentication in the app.
+- Facilitators must be approved by the coordinators.
+- The coordinator must be approved by the admins.
+- Admins are among the team that produces the product or app.
+
+3. How to edit and work on the `Requirements Page` has become clear.
+  
+- The number of assigners and revisioner in issues were discussed. 
+- The redundancy in label and tag is discussed.
+- Since there would be many revisions, it was decided to use a draft for the requirements. 
+- Alperen Dagi shared the requirements draft. 
+
+4. It is discussed whether Map-Based Operations should be in the system or user requirement. It is decided to be in the system requirement.
+
 ***
 
+## Task Table
 
-  About the roles;
- - Coordinator: They are decision makers that have the control mechanism, took actions and control actions. They are from different agencies, maybe taking their power from governmental organisations or social care institutions.. To visualise it can be tough as Kızılay or Ahbap administrators in the last earthquake. They don’t have to be and don’t need to be in the field, actually at the latest scenario they were usually at Ankara. Those coordinators need to be approved at the system. 
- - Facilitator: Information providers. Those people are the responsers/helpers at the field. They also need to be registered. But their register is not restricted as coordinators. Their first priority task from the project perspective is information gathering. They also took actions. Also at that place, social media should be considered. Facilitators should be enable to extract data from social media. (Social media extraction user role is open to discussion for the next meeting. Considering the main role of facilitators are information gathering, this action seems relevant but personally I don’t think that this is suitable for real scenarios.)
- - Responser : Resource providers. 
- - Victims : They need to be able to report their needs and locations.
-
-***
-Our mainly focus at the project is describing and reporting events and needs. It doesn’t have to write the prescription. We are going to leave it to Ahbap, Kızılay, kriz masası and also to common sense.
-One of the significant part of the project is feedback mechanisms. They should be quick and dynamic:
-- Quick update
-- Quick actions
- 
-Thus, gathered information is aimed to be updated.
-
-
-
-
-
-
-
-
-## Action Items
-
-| # | Details | Issue
-| -- | -- | -- |
-| 1 | Clarification of the project scope | #link |
+| Who | Task |
+| -- | -- |
+| Sezer | Multi-Hazard Support |
+| Harun | Event Creation, Action Creation, and Action Tracking |
+| Cem | Security and Privacy  |
+| Volkan and Çağrı | User Reqiurements |
+| Alperen| Resource Management |
+| Kübra | Assigning Mockup Topics to the Pairs and Creating the Glossary |
 
 
