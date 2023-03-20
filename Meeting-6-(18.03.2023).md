@@ -28,6 +28,7 @@
 1. Advice and experiences of the contact(Enes).
 2. Task distribution among the members of the team. 
 3. Capabilities of Coordinator, Facilitator, Responser, and Victim.
+4. Efficiency of the Revisioner role.
 
 ## Discussion
 
@@ -71,18 +72,22 @@
 - Alperen Dagi shared the requirements draft. 
 
 4. It is discussed whether Map-Based Operations should be in the system or user requirement. It is decided to be in the system requirement.
+5. Team agreed to continue with the Revisioner role mechanism in a more flexible way.
 
 ***
 
-## Task Table
+## Action Items
 
-| Who | Task |
-| -- | -- |
-| Sezer | Multi-Hazard Support |
-| Harun | Event Creation, Action Creation, and Action Tracking |
-| Cem | Security and Privacy  |
-| Volkan and Çağrı | User Reqiurements |
-| Alperen| Resource Management |
-| Kübra | Assigning Mockup Topics to the Pairs and Creating the Glossary |
-
+| # | Details | Assignee(s) | Revisioner(s) | Due | Issue
+| -- | -- | -- | -- | -- | -- |
+| 1 | **Requirements:** Multi-Hazar Support | Sezer Çot | Voluntarily | 21/03 @ 10.59 | [#62](https://github.com/bounswe/bounswe2023group1/issues/62) |
+| 2 | **Requirements:** Event Creation, Action Creation, and Action Tracking | Harun Reşid Ergen | Voluntarily | 21/03 @ 10.59 | [#65](https://github.com/bounswe/bounswe2023group1/issues/65) |
+| 3 | **Requirements:** Security and Privacy | Cem Sarpkaya | Voluntarily | 21/03 @ 10.59 | [#63](https://github.com/bounswe/bounswe2023group1/issues/63) |
+| 4 | **Requirements:** User Requirements | Volkan Öztürk & Çağrı Gülbeycan | Voluntarily | 21/03 @ 10.59 | [#66](https://github.com/bounswe/bounswe2023group1/issues/66) |
+| 5 | **Requirements:** Resource Management | Alperen Dağı | Voluntarily | 21/03 @ 10.59 | [#67](https://github.com/bounswe/bounswe2023group1/issues/67) |
+| 6 | **Requirements:** Glossary | Kübra Aksu | Voluntarily | 21/03 @ 10.59 |[#73](https://github.com/bounswe/bounswe2023group1/issues/73) |
+| 7 | MOCK-UP 1 | - | Voluntarily | 21/03 @ 10.59 |[#68](https://github.com/bounswe/bounswe2023group1/issues/68) |
+| 8 | MOCK-UP 2 | Furkan Bülbül & Alperen Dağı | Voluntarily | 21/03 @ 10.59 |[#69](https://github.com/bounswe/bounswe2023group1/issues/69) |
+| 9 | MOCK-UP 3 | Ilgaz Er & Muhammed Ali Topcu | Voluntarily | 21/03 @ 10.59 |[#70](https://github.com/bounswe/bounswe2023group1/issues/70) |
+| 10 | MOCK-UP 4 | Kübra Aksu | Voluntarily | 21/03 @ 10.59 |[#71](https://github.com/bounswe/bounswe2023group1/issues/71) |
 
