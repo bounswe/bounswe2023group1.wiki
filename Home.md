@@ -88,6 +88,14 @@ On this Wiki, you will find information about our project's team members, meetin
 
 ***
 
+## 🎥 Mockups & User Scenarios
+* [Responder](https://github.com/bounswe/bounswe2023group1/wiki/Responder)
+* [Facilitator](https://github.com/bounswe/bounswe2023group1/wiki/Facilitator)
+* [Coordinator](https://github.com/bounswe/bounswe2023group1/wiki/Coordinator)
+* [Victim](https://github.com/bounswe/bounswe2023group1/wiki/Victim)
+
+***
+
 ## 📅  Meeting Notes of CmpE352
 * [Meeting 1 (05.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-1-(05.03.2023))
 * [Meeting 2 (08.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-2-(08.03.2023))
