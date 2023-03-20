@@ -67,3 +67,10 @@ Since Mehmet also provides his service as a resource, he also must be validated.
 <li> 1.1.1.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks. </li>
 <li> 1.1.1.2.12 Coordinators shall be able to add due date information for the tasks they create. If a task is not accomplished by the due date, the coordinator can remove the assignee(s) from the task. </li>
 </ul>
+
+# Mockups
+![p1](https://user-images.githubusercontent.com/42305974/226482323-59b1fd98-b4da-439c-a18d-fa4f0b910478.png)
+![p2](https://user-images.githubusercontent.com/42305974/226482326-7fea25bd-7142-4fa6-8168-31ba7ce2fa38.png)
+![p3](https://user-images.githubusercontent.com/42305974/226482330-8f303468-4583-4cc8-af4d-b688f5614c64.png)
+![p4](https://user-images.githubusercontent.com/42305974/226482332-751d8d2b-31e7-4747-891a-46b2ccc7085b.png)
+
