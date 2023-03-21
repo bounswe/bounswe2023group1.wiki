@@ -9,6 +9,12 @@
     > - 1.1.1.1.2 Victim shall have an easy to use interface.
     > - 1.1.1.1.3 Victim shall be able to see important locations. (Help centers, soup kitchens etc.)
     > - 1.1.1.1.4 Victim shall be able to get notifications & directions whenever any kind of help is available for him/her.
+    > - 1.1.1.1.5 The platform must be multilingual to provide use for multi-national people. 
+    > - 1.1.1.1.6 The platform must have a translation feature that allows for semantic matching of needs.
+    > - 1.1.1.1.7 The platform must display contact information for aid organizations.
+    > - 1.1.1.1.8 The platform must allow users to filter aid organizations by proximity to their location.
+    > - 1.1.1.1.9 The platform must allow people to enter requests and report needs for many who may not know how to use platform. And must allow users to edit their entries and see the history of an entry.
+    > - 1.1.1.1.10 The platform must allow people to prioritize urgent needs such as medications for chronic diseases.
 
   - 1.1.1.2 Coordinator
     > - 1.1.1.2.1 The coordinator role shall only be assigned by admins and other coordinators. However, the approval of at least one of the admins is required if a coordinator wants to assign the coordinator role to a user.
