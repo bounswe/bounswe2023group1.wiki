@@ -4,7 +4,9 @@
 
 **Date**: 2023/03/21
 
-**Prepared by**:
+**Prepared by** : 
+
+   [Group 1](https://github.com/bounswe/bounswe2023group1)
 * [Alperen Dağı](Alperen-Dağı)
 * [Cem Sarpkaya](Cem-Sarpkaya)
 * [Çağrı Gülbeycan](Çağrı-Gülbeycan)
