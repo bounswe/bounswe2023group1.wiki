@@ -80,6 +80,7 @@
        <h2>:movie_camera: Mockups & User Scenarios</h2>
 </summary>
 <ul>
+    <li><a href="https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl">Mockups on Figma</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Responder">Responder</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Facilitator">Facilitator</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Coordinator">Coordinator</a></li>
