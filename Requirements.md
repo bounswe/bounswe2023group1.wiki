@@ -1,10 +1,10 @@
 
 # Software Requirements Specification for Disaster Response Platform
-Version: 0.1
+**Version**: 0.1
 
-Date: 2023/03/21
+**Date**: 2023/03/21
 
-Prepared by:
+**Prepared by**:
 * [Alperen Dağı](Alperen-Dağı)
 * [Cem Sarpkaya](Cem-Sarpkaya)
 * [Çağrı Gülbeycan](Çağrı-Gülbeycan)
@@ -16,7 +16,11 @@ Prepared by:
 * [Sezer Çot](Sezer-Çot)
 * [Volkan Öztürk](Volkan-Öztürk)
 
-Revision History
+**Prepared for**:
+
+Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2023
+
+**Revision History**
 
 | Name| Date | Reason for Change | Version
 | -- | -- | -- | -- |
