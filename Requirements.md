@@ -1,5 +1,26 @@
 
-# Requirements
+# Software Requirements Specification for Disaster Response Platform
+Version: 0.1
+
+Date: 2023/03/21
+
+Prepared by:
+* [Alperen Dağı](Alperen-Dağı)
+* [Cem Sarpkaya](Cem-Sarpkaya)
+* [Çağrı Gülbeycan](Çağrı-Gülbeycan)
+* [Furkan Bülbül](Furkan-Bülbül)
+* [Harun Reşid Ergen](Harun-Reşid-Ergen)
+* [Ilgaz Er](Ilgaz-Er)
+* [Kübra Aksu](Kübra-Aksu)
+* [Muhammet Ali Topcu](Muhammet-Ali-Topcu)
+* [Sezer Çot](Sezer-Çot)
+* [Volkan Öztürk](Volkan-Öztürk)
+
+Revision History
+
+| Name| Date | Reason for Change | Version
+| -- | -- | -- | -- |
+| 1 | 2023/03/21 | Adding initial version | 0.1 |
 
 ## 1. Functional Requirements
 ### 1.1 User Requirements
