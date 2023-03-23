@@ -52,5 +52,3 @@ Info
 | 1 | Review mock-ups and requirements | Everyone | - | 26/03 @ 15:00 | [#82](https://github.com/bounswe/bounswe2023group1/issues/82)|
 
 
-
-Credit to [bounswe2022group2](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-Notes-Template) for the meeting notes template.
