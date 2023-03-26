@@ -48,11 +48,11 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
     > - 1.1.1.2.2 Coordinators shall be unassigned by admins only.
     > - 1.1.1.2.3 Coordinators shall be able to ban a user if this user is not a coordinator or admin.
     > - 1.1.1.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.
-    > - 1.1.1.2.5 Coordinators shall be able to publish, delete, or update calls for needs. These calls might or might not be eligible for being partially responded to.
+    > - 1.1.1.2.5 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.  
     > - 1.1.1.2.6 Coordinators shall be able to view all user profiles, actions, calls, and information provided by facilitators.
     > - 1.1.1.2.7 Coordinators shall be able to view, delete or reply to the requests of the victims.
     > - 1.1.1.2.8 Coordinators shall be able to share information and update information shared by themselves.
-    > - 1.1.1.2.9 Coordinators shall be able to delete, update, or (verify?) information shared by facilitators.
+    > - 1.1.1.2.9 Coordinators shall be able to delete or update information shared by facilitators.
     > - 1.1.1.2.10 Coordinators shall be able to view, delete or reply to problems reported by responders.
     > - 1.1.1.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks.
     > - 1.1.1.2.12 Coordinators shall be able to add due date information for the tasks they create. If a task is not accomplished by the due date, the coordinator can remove the assignee(s) from the task.
@@ -71,19 +71,17 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
     > - 1.1.1.3.10 Facilitator should verify low-scale action requests that are sent by Responders.
 
   - 1.1.1.4 Responder
-    > - 1.1.1.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about their skills, expertise, or facilities to their profiles to be used later in need for verification. Some information must be provided for specific tasks. Driver license for a driving task can be given as an example for such a case.
+    > - 1.1.1.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about resources they can provide to their profiles to be used later
     > - 1.1.1.4.2 Everyone who wants to help shall be able to be a responder after providing sufficient information to the system. “Sufficient information” shall consist of standard information such as contact information and information change according to the type of resource(s) that the responder wants to provide. 
     > - 1.1.1.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator
     > - 1.1.1.4.4 Responders shall be able to comment using the sections on the windows provided for their actions.
     > - 1.1.1.4.5 Responders shall be able to update the statuses of their tasks. The statuses are: not started, in progress, and completed.
     > - 1.1.1.4.6 Responders shall be able to share their current location information on the map.
     > - 1.1.1.4.7 Responders shall be able to accomplish their tasks using 3rd party applications unless otherwise stated by the coordinator of the task as long as they provide the necessary information such as order number, tracking number, etc.
-    > - 1.1.1.4.8 Responders shall be able to claim for completing the tasks posted by the coordinators in the "calls for help" section to meet the needs of the victims.
-    > - 1.1.1.4.9 Responders shall be able to provide all or some of the needs of victims if the "eligible for partial providing" option is selected by the coordinator of the announcement on the "calls for help section".
-    > - 1.1.1.4.10 Responders shall be able to view all information provided by facilitators.
-    > - 1.1.1.4.11 Responders shall be able to search and filter among the information provided by facilitators.
-    > - 1.1.1.4.12 Responders shall be able to report a problem during an action.
-    > - 1.1.1.4.13 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.  
+    > - 1.1.1.4.8 Responders shall be able to view all information provided by facilitators.
+    > - 1.1.1.4.9 Responders shall be able to search and filter among the information provided by facilitators.
+    > - 1.1.1.4.10 Responders shall be able to report a problem during an action.
+    > - 1.1.1.4.11 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.  
 
 ### 1.2 System Requirements
 
