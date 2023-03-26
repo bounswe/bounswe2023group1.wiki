@@ -66,8 +66,12 @@ Mehmet completed his profile and he also selected what services he can provide (
 </ul>
 
 # Mockups
-![p1](https://user-images.githubusercontent.com/42305974/226482323-59b1fd98-b4da-439c-a18d-fa4f0b910478.png)
-![p2](https://user-images.githubusercontent.com/42305974/226482326-7fea25bd-7142-4fa6-8168-31ba7ce2fa38.png)
-![p3](https://user-images.githubusercontent.com/42305974/226482330-8f303468-4583-4cc8-af4d-b688f5614c64.png)
-![p4](https://user-images.githubusercontent.com/42305974/226482332-751d8d2b-31e7-4747-891a-46b2ccc7085b.png)
+<img src="https://user-images.githubusercontent.com/42305974/227810061-73976df4-ca79-486b-8aba-6ee5b794dfa9.png" width="1000">
+<img src="https://user-images.githubusercontent.com/42305974/227810181-f2db81bc-e883-470a-bf21-7208d6f5a11b.png" width="1000">
+<img src="https://user-images.githubusercontent.com/42305974/227810064-6a305591-4f94-4962-b146-ac6111347a1b.png" width="1000">
 
+<img src="https://user-images.githubusercontent.com/42305974/227810153-ac94059f-9a17-488a-8bd4-4c266356195c.png" width="1000">
+<img src="https://user-images.githubusercontent.com/42305974/227810161-a81a499d-1a64-4c12-8006-6646b2af3f71.png" width="1000">
+<img src="https://user-images.githubusercontent.com/42305974/227810158-b39c624e-1e72-4558-85a8-152c29acc5e3.png" width="1000">
+<img src="https://user-images.githubusercontent.com/42305974/227810157-e20f48cc-3dd7-45ed-96a0-8cb307535c9b.png" width="1000">
+<img src="https://user-images.githubusercontent.com/42305974/227810156-eb1408a1-2ac0-4245-9de9-69c054626ad9.png" width="1000">
