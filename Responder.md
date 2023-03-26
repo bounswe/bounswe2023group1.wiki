@@ -16,7 +16,7 @@
 </th>
 <th>
    <h2>Mehmet</h2>
-   <p>Mehmet is a 30 years old truck driver living in Üsküdar, Istanbul. He is a helpful person. After an earthquake happened in Kahramanmaraş, he decided to take action and he discovered our Disaster Response Platform and signed up immediately, completed his profile and thus validated himself. So, he is ready to help. </p>
+   <p>Mehmet is a 30 years old truck driver living in Üsküdar, Istanbul. He is a helpful person. After an earthquake happened in Kahramanmaraş, he decided to take action and he discovered our Disaster Response Platform and signed up immediately and completed his profile. So, he is ready to help. </p>
 </th>
 </tr>
 </thead>
@@ -29,16 +29,15 @@
 Since Ahmet provides resources, he added necessary information to the system so that coordinators can be aware of him. He added information about himself and his company. The information he provides includes his real name and surname, place of residence, phone number, e-mail address,  name of his company, location of his company, the contact information of people responsible for communication during a disaster on behalf of his company, and detailed information of resources that company is ready to provide (in this case Transportation/Bus and Transportation/Truck) such as the number, capacity, license plate of his trucks and busses, So, he is already signed in to the platform and validated by the coordinators.
 </li>
 <li>
-Since Mehmet also provides his service as a resource, he also must be validated. After he signed up, he is validated by his driver's license and he is ready to help. Mehmet completed his profile and he also selected what services he can provide (in this case, he can serve the disaster region as Transportation/Truck Driver.).
+Mehmet completed his profile and he also selected what services he can provide (in this case, he can serve the disaster region as Transportation/Truck Driver.).
 </li>
 </ol>
 
 # Scenario 
 <ol>
-<li> After seeing the needs of the region shared by the coordinators, Ahmet sees a call for 10 trucks. He claims to provide the need. </li>
-<li> Ahmet sees that the coordinator approved Ahmet' s claim. </li>
-<li> Ahmet shares his transportation company location (he entered this information before since he has already registered to the platform) and everyone sees the action and its location. </li>
-<li> After 2 hours Mehmet's profile has been verified, he gets a notification that one of the coordinators wants to assign him a task. He sees that he must go to Ümraniye where Ahmet' s company is located and get one of his trucks. Then, he must drive to Kadıköy Anadolu High School where he gets boxes of aid collected by philanthropists. There is also the name and contact information of a responsible person. He must find that person when he arrives at the location. Then he must drive to Hatay Science School where earthquake victims stay. There is also contact information for a responsible person whom Mehmet must find after arriving in Hatay. Mehmet accepts the task. </li>
+<li> Ahmet sees a task assigned by the coordinators to provide 10 trucks. </li>
+<li> Ahmet approves to do the task. </li>
+<li> After 2 hours Mehmet completed his profile, he gets a notification that one of the coordinators wants to assign him a task. He sees that he must go to Ümraniye where Ahmet' s company is located and get one of his trucks. Then, he must drive to Kadıköy Anadolu High School where he gets boxes of aid collected by philanthropists. There is also the name and contact information of a responsible person. He must find that person when he arrives at the location. Then he must drive to Hatay Science School where earthquake victims stay. There is also contact information for a responsible person whom Mehmet must find after arriving in Hatay. Mehmet accepts the task. </li>
 <li> After Mehmet's approval, one truck is reserved for him for some time. If he couldn't appear at the truck company's location before due time, his truck could be requested by some other helpful truck drivers. </li>
 <li> After Mehmet went out from his house to go to Ümraniye, he changes the status of the action from "not started" to "in progress" </li>
 <li> Mehmet appears at the company's location before due time and he is again validated as a truck driver there. </li>
@@ -52,16 +51,14 @@ Since Mehmet also provides his service as a resource, he also must be validated.
 
 # Addressed requirements
 <ul>
-<li> 1.1.1.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about their skills, expertise, or facilities to their profiles to be used later in need for verification. Some information must be provided for specific tasks. Driver license for a driving task can be given as an example for such a case. </li>
+<li> 1.1.1.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about resources they can provide to their profiles to be used later </li>
 <li> 1.1.1.4.2 Everyone who wants to help shall be able to be a responder after providing sufficient information to the system. “Sufficient information” shall consist of standard information such as contact information and information change according to the type of resource(s) that the responder wants to provide. </li>
 <li> 1.1.1.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator </li>
 <li> 1.1.1.4.4 Responders shall be able to comment using the sections on the windows provided for their actions. </li>
 <li> 1.1.1.4.5 Responders shall be able to update statuses of their tasks. The statuses are: not started, in progress, and completed. </li>
 <li> 1.1.1.4.6 Responders shall be able to share their current location information on the map. </li>
-<li> 1.1.1.4.8 Responders shall be able to claim for completing the tasks posted by the coordinators in the "calls for help" section to meet the needs of the victims. </li>
-<li> 1.1.1.4.9 Responders shall be able to provide all or some of the needs of victims if the "eligible for partial providing" option is selected by the coordinator of the announcement on the "calls for help section". </li>
-<li> 1.1.1.4.12 Responders shall be able to report a problem during an action. </li>
-<li> 1.1.1.4.13 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for an action in order to track the series of actions.  </li>
+<li> 1.1.1.4.10 Responders shall be able to report a problem during an action. </li>
+<li> 1.1.1.4.11 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for an action in order to track the series of actions.  </li>
 <li> 1.1.1.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.</li>
 <li> 1.1.1.2.10 Coordinators shall be able to view, delete or reply to problems reported by responders. </li>
 <li> 1.1.1.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks. </li>
