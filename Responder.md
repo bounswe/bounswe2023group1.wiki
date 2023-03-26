@@ -51,7 +51,7 @@ Mehmet completed his profile and he also selected what services he can provide (
 
 # Addressed requirements
 <ul>
-<li> 1.1.1.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about resources they can provide to their profiles to be used later </li>
+<li> 1.1.1.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about resources they can provide to their profiles to be used later. </li>
 <li> 1.1.1.4.2 Everyone who wants to help shall be able to be a responder after providing sufficient information to the system. “Sufficient information” shall consist of standard information such as contact information and information change according to the type of resource(s) that the responder wants to provide. </li>
 <li> 1.1.1.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator </li>
 <li> 1.1.1.4.4 Responders shall be able to comment using the sections on the windows provided for their actions. </li>
