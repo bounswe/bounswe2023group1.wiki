@@ -79,7 +79,7 @@
 | 3 | Responder mockup/scenario | Çağrı Gülbeycan & Muhammed Ali Topcu | Voluntarily | 28/03 @ 11.00 |[#70](https://github.com/bounswe/bounswe2023group1/issues/70) |
 | 4 | Victim mockup/scenario| Kübra Aksu & Cem Sarpkaya | Voluntarily | 28/03 @ 11.00 |[#71](https://github.com/bounswe/bounswe2023group1/issues/71) |
 | 5 |Glossary | Volkan Öztürk | Voluntarily | 28/03 @ 11:00 | [#73](https://github.com/bounswe/bounswe2023group1/issues/73) |
-| 6 |Resolving requirement conflicts | Volkan Öztürk | Voluntarily | 28/03 @ 11:00 | #link |
+| 6 |Resolving requirement conflicts | Volkan Öztürk | Voluntarily | 28/03 @ 11:00 | [#88](https://github.com/bounswe/bounswe2023group1/issues/88) |
 
 
 
