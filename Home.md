@@ -104,6 +104,7 @@ On this Wiki, you will find information about our project's team members, meetin
 * [Meeting 5 (17.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-5-(17.03.2023))
 * [Meeting 6 (18.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-6-(18.03.2023))
 * [Meeting 7 (22.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-7-(22.03.2023))
+* [Meeting 8 (25.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-8-(25.03.2023))
 
 ***
 
