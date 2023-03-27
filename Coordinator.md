@@ -16,10 +16,15 @@
 
 # Preconditions
 1. Ayşe was registered to the system before the disaster occurred.
+
 2. A governmental or non-governmental organization nominated Ayşe to become a coordinator.
+
 3. Administrators confirmed Ayşe’s appointment as coordinator.
+
 4. Ayşe was familiar with the system before the disaster.
+
 5. Ayşe should also be familiar with the conditions on the ground also through other means.
+
 6. Ayşe has reliable internet access.
 
 
@@ -31,7 +36,8 @@
 5. Ayşe matches a driver with an available truck and creates an action for the driver to go and get the truck. She fills the required fields of the action creation such as type of action, location, urgency, time frame, etc. This action appears as a path to Ayşe on the map (driver to truck), and she can track this action and monitor its progress until it is completed. 
 
 6. After the driver obtains the truck, she creates a path for the driver to take the tents in the collection center in Ankara and send them to the aid center in the disaster area in Kahramanmaraş, and gives this task to the truck driver. Instead of assigning these actions to the driver one by one, it creates an action chain that assigns them all. The final stage of this action chain, the necessary resources to reach the help center, must be approved by the facilitator there.
-7.After the facilitator receives the tents and confirms the shipment is complete, the chain of actions are tagged as completed.
+
+7. After the facilitator receives the tents and confirms the shipment is complete, the chain of actions are tagged as completed.
 
 
 # Mockups
