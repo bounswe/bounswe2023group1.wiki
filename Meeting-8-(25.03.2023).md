@@ -82,6 +82,3 @@
 | 6 |Resolving requirement conflicts | Volkan Öztürk | Voluntarily | 28/03 @ 11:00 | [#88](https://github.com/bounswe/bounswe2023group1/issues/88) |
 
 
-
-
-Credit to [bounswe2022group2](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-Notes-Template) for the meeting notes template.
