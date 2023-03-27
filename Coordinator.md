@@ -2,8 +2,8 @@
 <table>
 <thead>
 <tr>
-<th>
-   <img src="https://user-images.githubusercontent.com/83069560/228071883-affe3c4d-a55b-4d27-9bb9-99f3255766b8.jpg" width="500">
+<th width="300">
+   <img src="https://user-images.githubusercontent.com/83069560/228071883-affe3c4d-a55b-4d27-9bb9-99f3255766b8.jpg">
 </th>
 <th>
    <h2>Ayşe</h2>
