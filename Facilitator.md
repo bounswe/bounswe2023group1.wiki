@@ -5,7 +5,7 @@
 <tr>
 <th>
    <h2>Zeynep</h2>
-   <p>Zeynep is a university student in Istanbul. Her family resides in Hatay. So, when the earthquake happened, she was devastated. Thankfully, she contacted her family and found out they were fine. However, she has many relatives in Hatay. She wanted to help her family, friends, and the people of her city. She has many contacts in the region and she hears a lot about the people’s needs. The first that came to her mind is a disaster response platform developed by her friends to meet her relatives’ needs.
+   <p>Zeynep is a university student in Istanbul. Her family resides in Hatay. So, when the earthquake happened, she was devastated. Thankfully, she contacted her family and found out they were fine. However, she has many relatives in Hatay. She wanted to help her family, friends, and the people of her city. She has many contacts in the region and she went to the disaster region. The first that came to her mind is a disaster response platform developed by her friends to meet her relatives’ needs.
 </p>
 </th>
 </tr>
