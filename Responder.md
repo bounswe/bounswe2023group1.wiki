@@ -41,7 +41,7 @@ Mehmet completed his profile and he also selected what services he can provide (
 <li> After Mehmet's approval, one truck is reserved for him for some time. If he couldn't appear at the truck company's location before due time, his truck could be requested by some other helpful truck drivers. </li>
 <li> After Mehmet went out from his house to go to Ümraniye, he changes the status of the action from "not started" to "in progress" </li>
 <li> Mehmet appears at the company's location before due time and he is again validated as a truck driver there. </li>
-<li> After a while, Mehmet goes to Kadiköy where the aid is prepared to be sent. All aids were categorized and collected (For example, trousers are collected according to their size.). </li>
+<li> After a while, Mehmet goes to Kadıköy where the aid is prepared to be sent. All aids were categorized and collected (For example, trousers are collected according to their size.). </li>
 <li> After truck is loaded, Mehmet ticks the box to inform coordinators that his truck is ready to go with 15 packages each containing a certain number of materials (For example 2 packages of trousers each are classified according to the gender and size.). </li>
 <li> When one of the coordinators sees his action, this coordinator gives him necessary information about where he should drive, they offer him and after he accepts, he starts driving. </li>
 <li> While driving, he may encounter some transportation difficulties (For example, a road may have become unusable due to the disaster.). To inform the coordinators he could report a problem. </li>
@@ -59,6 +59,7 @@ Mehmet completed his profile and he also selected what services he can provide (
 <li> 1.1.1.4.6 Responders shall be able to share their current location information on the map. </li>
 <li> 1.1.1.4.10 Responders shall be able to report a problem during an action. </li>
 <li> 1.1.1.4.11 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for an action in order to track the series of actions.  </li>
+<li> 1.1.1.4.12 Responders shall be able to see their current and previous tasks. If a responder rejects a task, the status of this task will be “rejected” automatically. </li>
 <li> 1.1.1.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.</li>
 <li> 1.1.1.2.10 Coordinators shall be able to view, delete or reply to problems reported by responders. </li>
 <li> 1.1.1.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks. </li>
