@@ -43,6 +43,22 @@
 
 7. After the facilitator receives the food and confirms the shipment is complete, the chain of actions are tagged as completed.
 
+# Addressed Requirements
+* 1.1.2.2.1 The coordinator role shall only be assigned by admins and other coordinators. However, the approval of at least one of the admins is required if a coordinator wants to assign the coordinator role to a user.
+* 1.1.2.2.2 Coordinators shall be unassigned by admins only.
+* 1.1.2.2.3 Coordinators shall be able to ban a user if this user is not a coordinator or admin.
+* 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.
+* 1.1.2.2.5 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.
+* 1.1.2.2.6 Coordinators shall be able to view all user profiles, actions, calls, and information provided by facilitators.
+* 1.1.2.2.7 Coordinators shall be able to view, delete or reply to the requests of the victims.
+* 1.1.2.2.8 Coordinators shall be able to share information and update information shared by themselves.
+* 1.1.2.2.9 Coordinators shall be able to delete or update information shared by facilitators.
+* 1.1.2.2.10 Coordinators shall be able to view, delete or reply to problems reported by responders.
+* 1.1.2.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks.
+* 1.1.2.2.12 Coordinators shall be able to add due date information for the tasks they create. If a task is not accomplished by the due date, the coordinator can remove the assignee(s) from the task.
 
 # Mockups
-TO-DO
+![coordinator](https://user-images.githubusercontent.com/83069560/228224981-572b395d-c9c6-41a2-b9a4-d0b86488bad7.png)
+![coordinator2](https://user-images.githubusercontent.com/83069560/228224992-91e2e7dc-4572-445f-a79c-af931c76536a.png)
+![coordinator3](https://user-images.githubusercontent.com/83069560/228224994-6dd9860a-30b8-44eb-82b8-74cd648132c7.png)
+![coordinator4](https://user-images.githubusercontent.com/83069560/228224995-24dfc2c9-51d4-4d67-8349-849ef8cfa48f.png)
