@@ -24,10 +24,10 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 **Revision History**
 
-| Name| Date | Reason for Change | Version
-| -- | -- | -- | -- |
-| 1 | 2023/03/21 | Adding initial version | 0.1 |
-| 2 | 2023/03/28 | Adding initial glossary | 0.2 |
+| Name| Date | Reason for Change | Version | Issue
+| -- | -- | -- | -- | -- |
+| 1 | 2023/03/21 | Adding initial version | 0.1 | - |
+| 2 | 2023/03/28 | Adding initial glossary | 0.2 | [73](https://github.com/bounswe/bounswe2023group1/issues/73) |
 
 ## Glossary
 
