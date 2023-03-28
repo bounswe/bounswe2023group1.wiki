@@ -27,11 +27,35 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 | Name| Date | Reason for Change | Version
 | -- | -- | -- | -- |
 | 1 | 2023/03/21 | Adding initial version | 0.1 |
+| 2 | 2023/03/28 | Adding initial glossary | 0.2 |
 
 ## Glossary
 
-- **User**: A person that can interact with the system.
-- **Account**: A unique identifier of a user on the system.
+- **Account**: A personal profile created by a user to access the system's features and services.
+- **Approval**: The process of accepting or validating a user's request or action by a coordinator or facilitator or responder.
+- **Automatic authentication**: A verification mechanism that automatically verifies a user's identity or credentials.
+- **Ban**: A feature that blocks a user from accessing the system due to non-compliance with the system's policies or inappropriate behavior, including system abuse or misinformation.
+- **Coordinator**: A user role responsible for managing and coordinating the response efforts. Coordinator is the user that has the most permissions.
+- **Due date**: A deadline set for a task to be completed.
+- **Facilitator**: A user role responsible for providing accurate information on the needs and situation of the victims and communities. Also verifies the actions that are conducted by responders.
+- **Feedback**: Comments or suggestions given by the facilitator or responder about a specific action or task.
+- **Low-scale action requests**: Requests for aid that are small in scale, such as providing food or water to an individual or family.
+- **Manual authentication**: A verification mechanism that requires a human to verify a user's identity or credentials.
+- **Multilingual**: A system or platform that supports multiple languages.
+- **Proximity filter**: A feature that allows users to filter aid organizations (possibly many more things) by their distance from the user's location.
+- **Request**: A user-generated submission that requires a response or action from another user.
+- **Responder**: A user role for individuals who provide assistance to the victims, such as delivering supplies or offering medical care.
+- **Status**: A label that indicates the current state of a task or request, such as completed, in progress, or rejected.
+- **Task**: A specific action that needs to be performed by the responders to fulfill a user's request.
+- **To-do list**: A list of tasks or actions that need to be completed, often used for tracking progress.
+- **Translation feature**: A feature that automatically translates text from one language to another.
+- **Urgent needs**: Needs that require immediate attention or assistance, such as medical emergencies or urgent food and shelter needs.
+- **User**: A user that uses the system with different purposes designated by respective role.
+- **User Interface**: The part of a system that enables users to interact with it, including screens, buttons, menus, and other visual elements.
+- **Verification mechanism**: A process to authenticate and verify the identity and credentials of the (mainly) facilitator user role.
+- **Victim**: A user role for individuals affected by a disaster (multiple disasters) that require assistance & support and possibly have some needs.
+
+
 
 ## 1. Functional Requirements
 ### 1.1 User Requirements
