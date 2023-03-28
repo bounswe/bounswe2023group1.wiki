@@ -41,7 +41,7 @@
 
 6. After the driver obtains the truck, she creates a path for the driver to take the tents in the collection center in Ankara and send them to the aid center in the disaster area in Elbistan, and gives this task to the truck driver. Instead of assigning these actions to the driver one by one, it creates an action chain that assigns them all. The final stage of this action chain, the necessary resources to reach the help center, must be approved by the facilitator there.
 
-7.After the facilitator receives the food and confirms the shipment is complete, the chain of actions are tagged as completed.
+7. After the facilitator receives the food and confirms the shipment is complete, the chain of actions are tagged as completed.
 
 
 # Mockups
