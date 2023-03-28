@@ -30,58 +30,60 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 ## 1. Functional Requirements
 ### 1.1 User Requirements
-- 1.1.1 User Roles
-  - 1.1.1.1 Victim
-    > - 1.1.1.1.1 Victim shall be able to give information about the current situation (primarily his/her needs.)
-    > - 1.1.1.1.2 Victim shall have an easy-to-use interface.
-    > - 1.1.1.1.3 Victim shall be able to see important locations. (Help centers, soup kitchens etc.)
-    > - 1.1.1.1.4 Victim shall be able to get notifications & directions whenever any kind of help is available for him/her.
-    > - 1.1.1.1.5 The platform must be multilingual to provide use for multi-national people. 
-    > - 1.1.1.1.6 The platform must have a translation feature that allows for semantic matching of needs.
-    > - 1.1.1.1.7 The platform must display contact information for aid organizations.
-    > - 1.1.1.1.8 The platform must allow users to filter aid organizations by proximity to their location.
-    > - 1.1.1.1.9 The platform must allow people to enter requests and report needs for many who may not know how to use the platform. And must allow users to edit their entries and see the history of an entry.
-    > - 1.1.1.1.10 The platform must allow people to prioritize urgent needs such as medications for chronic diseases.
+- 1.1.1 Users shall be able to create accounts on the system.
+- 1.1.2 Users shall have at least one of the roles below:
+  - 1.1.2.1 Victim
+    > - 1.1.2.1.1 Victim shall be able to give information about the current situation (primarily his/her needs.)
+    > - 1.1.2.1.2 Victim shall be able to see important locations. (Help centers, soup kitchens etc.)
+    > - 1.1.2.1.3 Victim shall be able to get notifications & directions whenever any kind of help is available for him/her.
+    > - 1.1.2.1.4 The platform must be multilingual to provide use for multi-national people. 
+    > - 1.1.2.1.5 The platform must have a translation feature that allows for semantic matching of needs.
+    > - 1.1.2.1.6 The platform must display contact information for aid organizations.
+    > - 1.1.2.1.7 The platform must allow users to filter aid organizations by proximity to their location.
+    > - 1.1.2.1.8 The platform must allow people to enter requests and report needs for many who may not know how to use the platform. And must allow users to edit their entries and see the history of an entry.
+    > - 1.1.2.1.9 The platform must allow people to prioritize urgent needs such as medications for chronic diseases.
 
-  - 1.1.1.2 Coordinator
-    > - 1.1.1.2.1 The coordinator role shall only be assigned by admins and other coordinators. However, the approval of at least one of the admins is required if a coordinator wants to assign the coordinator role to a user.
-    > - 1.1.1.2.2 Coordinators shall be unassigned by admins only.
-    > - 1.1.1.2.3 Coordinators shall be able to ban a user if this user is not a coordinator or admin.
-    > - 1.1.1.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.
-    > - 1.1.1.2.5 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.  
-    > - 1.1.1.2.6 Coordinators shall be able to view all user profiles, actions, calls, and information provided by facilitators.
-    > - 1.1.1.2.7 Coordinators shall be able to view, delete or reply to the requests of the victims.
-    > - 1.1.1.2.8 Coordinators shall be able to share information and update information shared by themselves.
-    > - 1.1.1.2.9 Coordinators shall be able to delete or update information shared by facilitators.
-    > - 1.1.1.2.10 Coordinators shall be able to view, delete or reply to problems reported by responders.
-    > - 1.1.1.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks.
-    > - 1.1.1.2.12 Coordinators shall be able to add due date information for the tasks they create. If a task is not accomplished by the due date, the coordinator can remove the assignee(s) from the task.
+  - 1.1.2.2 Coordinator
+    > - 1.1.2.2.1 The coordinator role shall only be assigned by admins and other coordinators. However, the approval of at least one of the admins is required if a coordinator wants to assign the coordinator role to a user.
+    > - 1.1.2.2.2 Coordinators shall be unassigned by admins only.
+    > - 1.1.2.2.3 Coordinators shall be able to ban a user if this user is not a coordinator or admin.
+    > - 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.
+    > - 1.1.2.2.5 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.  
+    > - 1.1.2.2.6 Coordinators shall be able to view all user profiles, actions, calls, and information provided by facilitators.
+    > - 1.1.2.2.7 Coordinators shall be able to view, delete or reply to the requests of the victims.
+    > - 1.1.2.2.8 Coordinators shall be able to share information and update information shared by themselves.
+    > - 1.1.2.2.9 Coordinators shall be able to delete or update information shared by facilitators.
+    > - 1.1.2.2.10 Coordinators shall be able to view, delete or reply to problems reported by responders.
+    > - 1.1.2.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks.
+    > - 1.1.2.2.12 Coordinators shall be able to add due date information for the tasks they create. If a task is not accomplished by the due date, the coordinator can remove the assignee(s) from the task.
 
-  - 1.1.1.3 Facilitator
-    > - 1.1.1.3.1 Anyone can apply for a facilitator role.
-    > - 1.1.1.3.2 Facilitator role shall require an additional verification mechanism.
-    > - 1.1.1.3.3 Facilitator role shall be given by: system by automatic authentication OR coordinator by manual authentication OR admins by manual authentication.
-    > - 1.1.1.3.4 Facilitators shall enter information that encompasses the needs of a single person but also a community.
-    > - 1.1.1.3.5 Facilitator should approve & verify the Victim’s requests that are larger than the needs of X many people, to prevent abuse.
-    > - 1.1.1.3.6 Facilitator shall easily update information that is related to the current situation & needs of people. The information should be trackable.
-    > - 1.1.1.3.7 Facilitator shall give feedback about any ongoing actions that are sent by the coordinators.
-    > - 1.1.1.3.8 Facilitator shall not change any ongoing actions that are sent by the coordinators.
-    > - 1.1.1.3.9 Facilitator shall not assign any actions to the Responders.
-    > - 1.1.1.3.9 Facilitator should give suggested actions to the Coordinators.
-    > - 1.1.1.3.10 Facilitator should verify low-scale action requests that are sent by Responders.
-    >- 1.1.1.4.12 Responders shall be able to see their current and previous tasks. If a responder rejects a task, the status of this task will be “rejected” automatically.  
-  - 1.1.1.4 Responder
-    > - 1.1.1.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about resources they can provide to their profiles to be used later
-    > - 1.1.1.4.2 Everyone who wants to help shall be able to be a responder after providing sufficient information to the system. “Sufficient information” shall consist of standard information such as contact information and information change according to the type of resource(s) that the responder wants to provide. 
-    > - 1.1.1.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator
-    > - 1.1.1.4.4 Responders shall be able to comment using the sections on the windows provided for their actions.
-    > - 1.1.1.4.5 Responders shall be able to update the statuses of their tasks. The statuses are: not started, in progress, and completed.
-    > - 1.1.1.4.6 Responders shall be able to share their current location information on the map.
-    > - 1.1.1.4.7 Responders shall be able to accomplish their tasks using 3rd party applications unless otherwise stated by the coordinator of the task as long as they provide the necessary information such as order number, tracking number, etc.
-    > - 1.1.1.4.8 Responders shall be able to view all information provided by facilitators.
-    > - 1.1.1.4.9 Responders shall be able to search and filter among the information provided by facilitators.
-    > - 1.1.1.4.10 Responders shall be able to report a problem during an action.
-    > - 1.1.1.4.11 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.  
+  - 1.1.2.3 Facilitator
+    > - 1.1.2.3.1 Anyone can apply for a facilitator role.
+    > - 1.1.2.3.2 Facilitator role shall require an additional verification mechanism.
+    > - 1.1.2.3.3 Facilitator role shall be given by: system by automatic authentication OR coordinator by manual authentication OR admins by manual authentication.
+    > - 1.1.2.3.4 Facilitators shall enter information that encompasses the needs of a single person but also a community.
+    > - 1.1.2.3.5 Facilitator should approve & verify the Victim’s requests that are larger than the needs of X many people, to prevent abuse.
+    > - 1.1.2.3.6 Facilitator shall easily update information that is related to the current situation & needs of people. The information should be trackable.
+    > - 1.1.2.3.7 Facilitator shall give feedback about any ongoing actions that are sent by the coordinators.
+    > - 1.1.2.3.8 Facilitator shall not change any ongoing actions that are sent by the coordinators.
+    > - 1.1.2.3.9 Facilitator shall not assign any actions to the Responders.
+    > - 1.1.2.3.9 Facilitator should give suggested actions to the Coordinators.
+    > - 1.1.2.3.10 Facilitator should verify low-scale action requests that are sent by Responders.
+    >- 1.1.2.4.12 Responders shall be able to see their current and previous tasks. If a responder rejects a task, the status of this task will be “rejected” automatically.  
+  - 1.1.2.4 Responder
+    > - 1.1.2.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about resources they can provide to their profiles to be used later
+    > - 1.1.2.4.2 Everyone who wants to help shall be able to be a responder after providing sufficient information to the system. “Sufficient information” shall consist of standard information such as contact information and information change according to the type of resource(s) that the responder wants to provide. 
+    > - 1.1.2.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator
+    > - 1.1.2.4.4 Responders shall be able to comment using the sections on the windows provided for their actions.
+    > - 1.1.2.4.5 Responders shall be able to update the statuses of their tasks. The statuses are: not started, in progress, and completed.
+    > - 1.1.2.4.6 Responders shall be able to share their current location information on the map.
+    > - 1.1.2.4.7 Responders shall be able to accomplish their tasks using 3rd party applications unless otherwise stated by the coordinator of the task as long as they provide the necessary information such as order number, tracking number, etc.
+    > - 1.1.2.4.8 Responders shall be able to view all information provided by facilitators.
+    > - 1.1.2.4.9 Responders shall be able to search and filter among the information provided by facilitators.
+    > - 1.1.2.4.10 Responders shall be able to report a problem during an action.
+    > - 1.1.2.4.11 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.  
+
+- 1.1.3 Users shall be able to give permission for their sensitive information to be accessible.
 
 ### 1.2 System Requirements
 
@@ -150,11 +152,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
     > - 1.2.6.2.1. The system shall provide a feature to generate reports on the overall progress of the disaster response efforts, including completed and pending actions, as well as their impact on the affected population.
 
 
-
-
 ## 2. Non Functional Requirements
 ### 2.1 Security and Privacy
-- 2.1.1. Data protection regulations
-  > 2.1.1.1 The platform should prioritize and comply with data protection regulations such as GDPR/KVKK
-- 2.1.2. Personal information protection and confidentiality
-  > 2.1.2.1 Personal information and contact details of individuals affected by the disaster should be protected and kept confidential.
+- 2.1.1 Each user shall have one and only one account.
+- 2.1.2 Any sensitive information shall be accessible by other users only when the owner of that information gives permission.
