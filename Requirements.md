@@ -28,9 +28,14 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 | -- | -- | -- | -- |
 | 1 | 2023/03/21 | Adding initial version | 0.1 |
 
+## Glossary
+
+- **User**: A person that can interact with the system.
+- **Account**: A unique identifier of a user on the system.
+
 ## 1. Functional Requirements
 ### 1.1 User Requirements
-- 1.1.1 Users shall be able to create accounts on the system.
+- 1.1.1 Users shall be able to create an account on the system.
 - 1.1.2 Users shall have at least one of the roles below:
   - 1.1.2.1 Victim
     > - 1.1.2.1.1 Victim shall be able to give information about the current situation (primarily his/her needs.)
