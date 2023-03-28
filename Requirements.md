@@ -1,8 +1,8 @@
 
 # Software Requirements Specification for Disaster Response Platform
-**Version**: 0.1
+**Version**: 0.2
 
-**Date**: 2023/03/21
+**Date**: 2023/03/28
 
 **Prepared by** : 
 
