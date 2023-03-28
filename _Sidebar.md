@@ -53,8 +53,12 @@
        <h2>🛣  Milestones</h2>
 </summary>
 <ul>
-<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/1">Who We Are</a></li>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/4">Diagrams</a></li>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/3">MOCK-UP</a></li>
 <li><a href="https://github.com/bounswe/bounswe2023group1/milestone/2">Requirement Elicitation</a></li>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/1">Who We Are</a></li>
+
+
 </ul>
 </details>
 <details>
