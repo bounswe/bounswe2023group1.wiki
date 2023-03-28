@@ -30,14 +30,18 @@
 
 # Scenario 
 1. Ayşe logs into the Disaster Response Platform and navigates to the dashboard where she can see the list of responders and their resources. 
+
 2. Ayşe approves a facilitator request from an aid center located in the disaster area, granting the user "Facilitator" authority. With this new role, the user can make large-scale requests based on the latest information from the region, helping to coordinate a more effective response effort. Now, Ayşe can see the demands of this facilitator on the dashboard.
-3. A facilitator makes an urgent request for 300 tents to be delivered to the aid center. Ayşe receives the request and quickly locates available tents by filtering the resources on the platform's map and dashboard to prepare an action plan immediately.
-4. Ayşe checks the dashboard and finds 300 available tents located at a resource collection point in Ankara. Using the resource filtering feature, she tries to locate available buses, trucks, or other transportation means that can be used to pick up the tents and deliver them to the aid center. At that moment, the truck with a driver could not be found, but truck owners looking for a driver and drivers looking for a truck appear on the dashboard.
+
+3. A facilitator makes an urgent request for 600 boxes of food to be delivered to an aid center in Elbistan. Ayşe receives the request and quickly locates available food resources by filtering the resources on the platform's map and dashboard.
+
+4. Ayşe checks the dashboard and finds 600 available boxes of food located at a resource collection point in Ankara. She then creates an action using this resource. Then, she tries to locate an available actor with a suitable vehicle that can pick up the food and deliver them to the aid center. She cannot find a truck with a driver, but truck owners looking for a driver and drivers looking for a truck appear on the dashboard.
+
 5. Ayşe matches a driver with an available truck and creates an action for the driver to go and get the truck. She fills the required fields of the action creation such as type of action, location, urgency, time frame, etc. This action appears as a path to Ayşe on the map (driver to truck), and she can track this action and monitor its progress until it is completed. 
 
-6. After the driver obtains the truck, she creates a path for the driver to take the tents in the collection center in Ankara and send them to the aid center in the disaster area in Kahramanmaraş, and gives this task to the truck driver. Instead of assigning these actions to the driver one by one, it creates an action chain that assigns them all. The final stage of this action chain, the necessary resources to reach the help center, must be approved by the facilitator there.
+6. After the driver obtains the truck, she creates a path for the driver to take the tents in the collection center in Ankara and send them to the aid center in the disaster area in Elbistan, and gives this task to the truck driver. Instead of assigning these actions to the driver one by one, it creates an action chain that assigns them all. The final stage of this action chain, the necessary resources to reach the help center, must be approved by the facilitator there.
 
-7. After the facilitator receives the tents and confirms the shipment is complete, the chain of actions are tagged as completed.
+7.After the facilitator receives the food and confirms the shipment is complete, the chain of actions are tagged as completed.
 
 
 # Mockups
