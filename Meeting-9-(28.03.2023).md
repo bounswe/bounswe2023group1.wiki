@@ -40,6 +40,6 @@
 | -- | -- | -- | -- | -- | -- |
 | 1 | Use case scenarios of the coordinator role | Kübra Aksu, Cem Sarpkaya, Furkan Bülbül |  | 3/4 @ [23.59] |  |
 | 2 | Use case scenarios of the facilitator role | Volkan Öztürk, Sezer Çot, Harun Reşid Ergen |  | 3/4 @ [23.59] |  |
-| 3 | Use case scenarios of the responder role | Çağrı Gülbeycan, Muhammet Ali Topcu |  | 3/4 @ [23.59] |  |
-| 4 | Use case scenarios of the victim role | Ilgaz Er, Alperen Dağı |  | 3/4 @ [23.59] |  |
+| 3 | Use case scenarios of the victim role | Çağrı Gülbeycan, Muhammet Ali Topcu |  | 3/4 @ [23.59] |  |
+| 4 | Use case scenarios of the responder role | Ilgaz Er, Alperen Dağı |  | 3/4 @ [23.59] |  |
 | 5 | "Admin" role and its specifications | Volkan Öztürk |  | 3/4 @ [23.59] |  |
