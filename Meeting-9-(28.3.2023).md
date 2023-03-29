@@ -1,0 +1,45 @@
+# Meeting #
+
+## Details
+
+📅 Date: 28/3/2023
+
+📍 Location: BM A6
+
+🕐 Duration: 18.45 - 19.30
+
+📝 Note Taker: Cem Sarpkaya
+
+👥 Attendees:
+
+- [x] Alperen Dağı
+- [x] Çağrı Gülbeycan
+- [x] Furkan Bülbül
+- [x] Cem Sarpkaya
+- [x] Ilgaz Er
+- [x] Kübra Aksu
+- [x] Muhammet Ali Topcu
+- [x] Sezer Çot
+- [x] Volkan Öztürk
+- [x] Harun Reşid Ergen
+
+## Agenda
+
+- Contemplating use case scenarios
+- How to proceed with the construction of class and sequence diagrams
+
+## Discussion
+
+- Decided to add an "admin" role and specify it in the requirements.
+
+- Decided to divide into groups to work on use case scenarios, each group being responsible with the scenarios of a user role.
+
+## Action Items
+
+| # | Details | Assignee(s) | Revisioner(s) | Due | Issue
+| -- | -- | -- | -- | -- | -- |
+| 1 | Use case scenarios of the coordinator role | Kübra Aksu, Cem Sarpkaya, Furkan Bülbül |  | 3/3 @ [23.59] |  |
+| 2 | Use case scenarios of the facilitator role | Volkan Öztürk, Sezer Çot, Harun Reşid Ergen |  | 3/3 @ [23.59] |  |
+| 3 | Use case scenarios of the responder role | Çağrı Gülbeycan, Muhammet Ali Topcu |  | 3/3 @ [23.59] |  |
+| 4 | Use case scenarios of the victim role | Ilgaz Er, Alperen Dağı |  | 3/3 @ [23.59] |  |
+| 5 | "Admin" role and its specifications | Volkan Öztürk |  | 3/3 @ [23.59] |  |
