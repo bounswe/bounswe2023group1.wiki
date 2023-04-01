@@ -91,6 +91,7 @@ On this Wiki, you will find information about our project's team members, meetin
 ***
 
 ## 🎥 Mockups & User Scenarios
+* [Mockups on Figma](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl)
 * [Responder](https://github.com/bounswe/bounswe2023group1/wiki/Responder)
 * [Facilitator](https://github.com/bounswe/bounswe2023group1/wiki/Facilitator)
 * [Coordinator](https://github.com/bounswe/bounswe2023group1/wiki/Coordinator)
