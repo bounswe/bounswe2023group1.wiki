@@ -1,6 +1,6 @@
 
 # Software Requirements Specification for Disaster Response Platform
-**Version**: 0.2
+**Version**: 0.2.1
 
 **Date**: 2023/03/28
 
@@ -113,7 +113,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
     > - 1.1.2.4.10 Responders shall be able to report a problem during an action.
     > - 1.1.2.4.11 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.
     >- 1.1.2.4.12 Responders shall be able to see their current and previous tasks. If a responder rejects a task, the status of this task will be “rejected” automatically. 
-   - 1.1.2.5 Admin
+  - 1.1.2.5 Admin
     > - 1.1.2.5.1 Admins shall assign coordinator role to designated users.
     > - 1.1.2.5.2 Admins shall delete the user roles if there are any abuse or misusage related with that user. (Including coordinators.)
     > - 1.1.2.5.3 Admins shall see any bug reports about the system and respond & fix it.
