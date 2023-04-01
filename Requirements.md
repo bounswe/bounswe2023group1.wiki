@@ -28,10 +28,12 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 | -- | -- | -- | -- | -- |
 | 1 | 2023/03/21 | Adding initial version | 0.1 | - |
 | 2 | 2023/03/28 | Adding initial glossary | 0.2 | [73](https://github.com/bounswe/bounswe2023group1/issues/73) |
+| 3 | 2023/04/02 | Adding user role: admin | 0.2.1 | [66](https://github.com/bounswe/bounswe2023group1/issues/66) |
 
 ## Glossary
 
 - **Account**: A personal profile created by a user to access the system's features and services.
+- **Admin**: A user role responsible for the maintaining the system.
 - **Approval**: The process of accepting or validating a user's request or action by a coordinator or facilitator or responder.
 - **Automatic authentication**: A verification mechanism that automatically verifies a user's identity or credentials.
 - **Ban**: A feature that blocks a user from accessing the system due to non-compliance with the system's policies or inappropriate behavior, including system abuse or misinformation.
@@ -111,6 +113,15 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
     > - 1.1.2.4.10 Responders shall be able to report a problem during an action.
     > - 1.1.2.4.11 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.
     >- 1.1.2.4.12 Responders shall be able to see their current and previous tasks. If a responder rejects a task, the status of this task will be “rejected” automatically. 
+   - 1.1.2.5 Admin
+    > - 1.1.2.5.1 Admins shall assign coordinator role to designated users.
+    > - 1.1.2.5.2 Admins shall delete the user roles if there are any abuse or misusage related with that user. (Including coordinators.)
+    > - 1.1.2.5.3 Admins shall see any bug reports about the system and respond & fix it.
+    > - 1.1.2.5.4 Admins shall not delete any admin roles.
+    > - 1.1.2.5.5 Admins shall help to the coordinators whenever technical assistance is needed.
+    > - 1.1.2.5.6 Admins shall manually verify any document that requires verification, whenever needed.
+    > - 1.1.2.5.7 Admins should dynamically provide new additions to the system according to user needs & feedbacks.
+    > - 1.1.2.5.8 Admin role shall only be given by the project owners.
 
 - 1.1.3 Users shall be able to give permission for their sensitive information to be accessible.
 
