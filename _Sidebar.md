@@ -91,6 +91,7 @@
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Facilitator">Facilitator</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Coordinator">Coordinator</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Victim">Victim</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Admin">Admin</a></li>
   </ul>
 </details>
 <details>
