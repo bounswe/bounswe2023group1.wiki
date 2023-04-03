@@ -96,6 +96,7 @@ On this Wiki, you will find information about our project's team members, meetin
 * [Facilitator](https://github.com/bounswe/bounswe2023group1/wiki/Facilitator)
 * [Coordinator](https://github.com/bounswe/bounswe2023group1/wiki/Coordinator)
 * [Victim](https://github.com/bounswe/bounswe2023group1/wiki/Victim)
+* [Admin](https://github.com/bounswe/bounswe2023group1/wiki/Admin)
 
 ***
 
