@@ -122,6 +122,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
     > - 1.1.2.5.6 Admins shall manually verify any document that requires verification, whenever needed.
     > - 1.1.2.5.7 Admins should dynamically provide new additions to the system according to user needs & feedbacks.
     > - 1.1.2.5.8 Admin role shall only be given by the project owners.
+    > - 1.1.2.5.9 Admin shall send notifications to other admins.
 
 - 1.1.3 Users shall be able to give permission for their sensitive information to be accessible.
 
