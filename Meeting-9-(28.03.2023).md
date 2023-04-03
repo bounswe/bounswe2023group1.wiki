@@ -42,4 +42,5 @@
 | 2 | Use case scenarios of the facilitator role | Volkan Öztürk, Sezer Çot, Harun Reşid Ergen | Voluntarily | 03/04 @ 23.59 | [#90](https://github.com/bounswe/bounswe2023group1/issues/90) |
 | 3 | Use case scenarios of the victim role | Çağrı Gülbeycan, Muhammet Ali Topcu | Voluntarily | 03/04 @ 23.59 | [#94](https://github.com/bounswe/bounswe2023group1/issues/94) |
 | 4 | Use case scenarios of the responder role | Ilgaz Er, Alperen Dağı | Voluntarily | 03/04 @ 23.59 |  |
-| 5 | "Admin" role and its specifications | Volkan Öztürk | Voluntarily | 03/04 @ 23.59 | [#93](https://github.com/bounswe/bounswe2023group1/issues/93) |
+| 5 | "Admin" role and its specifications | Volkan Öztürk | Voluntarily | 03/04 @ 23.59 | [#66](https://github.com/bounswe/bounswe2023group1/issues/66) |
+| 6 | "Admin" role scenario & MOCKUP | Volkan Öztürk | Voluntarily | 03/04 @ 23.59 | [#93](https://github.com/bounswe/bounswe2023group1/issues/93) |
