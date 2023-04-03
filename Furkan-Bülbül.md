@@ -8,7 +8,7 @@ I am a junior computer engineering student at Boğaziçi University. I am eager 
 
 ## Contact Information
 
-* [Email](furknbulbul@gmail.com)
+* [Email](furknblbl@gmail.com)
 * [LinkedIn](https://www.linkedin.com/in/furkanbulbul/)
 * [Github](https://github.com/furknbulbul)
 
