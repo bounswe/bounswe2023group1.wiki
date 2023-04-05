@@ -77,11 +77,7 @@
 
 | # | Details | Assignee(s) | Revisioner(s) | Due | Issue
 | -- | -- | -- | -- | -- | -- |
-| 1 | Changes in requirements  | Alperen Dağı | Voluntarily | 06/04 @ 23.59 | [#112](https://github.com/bounswe/bounswe2023group1/issues/112) |
-| 2 | Changes in requirements | Çağrı Gülbeycan | Voluntarily | 06/04 @ 23.59 | [#113](https://github.com/bounswe/bounswe2023group1/issues/113) |
-| 3 | Changes in requirements | Harun Reşid Ergen | Voluntarily | 06/04 @ 23.59 | [#114](https://github.com/bounswe/bounswe2023group1/issues/114) |
-| 4 | Changes in requirements | Furkan Bülbül| Voluntarily | 06/04 @ 23.59 | [#115](https://github.com/bounswe/bounswe2023group1/issues/115) |
-| 5 | Changes in requirements | Kübra Aksu| Voluntarily | 06/04 @ 23.59 | [#116](https://github.com/bounswe/bounswe2023group1/issues/116) |
-| 6 | Changes in glossary | Volkan Öztürk| Voluntarily | 06/04 @ 23.59 | [#117](https://github.com/bounswe/bounswe2023group1/issues/117) |
+| 1 | Changes in requirements  | Alperen Dağı, Çağrı Gülbeycan, Harun Reşid Ergen, Furkan Bülbül, Kübra Aksu | Voluntarily | 06/04 @ 23.59 | [#88](https://github.com/bounswe/bounswe2023group1/issues/88) |
+| 2 | Changes in glossary | Volkan Öztürk | Voluntarily | 06/04 @ 23.59 | [#113](https://github.com/bounswe/bounswe2023group1/issues/113) |
 
 
