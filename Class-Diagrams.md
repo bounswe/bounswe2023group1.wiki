@@ -1,0 +1,3 @@
+Here, you can find a detailed description of the system's classes, their attributes, and their methods, as well as the relationships between them, all presented in a clear and concise manner through the use of a graphical representation of the system's static structure.
+
+### ...
