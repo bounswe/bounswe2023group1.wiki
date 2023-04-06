@@ -16,6 +16,7 @@
     <li><a href="Volkan-Öztürk">Volkan Öztürk</a></li>
   </ul>
 </details>
+
 <details>
   <summary>
     <h2>📅 Meetings</h2>
@@ -33,6 +34,7 @@
     <li><a href="Meeting-10-(04.04.2023)">Meeting 10 (04.04.2023)</a></li>
   </ul>
 </details>
+
 <details>
     <summary>
        <h2>🔎  Research</summary></h2>
@@ -50,6 +52,7 @@
       </ul>
     </ul>
 </details>
+
 <details>
 <summary>
        <h2>🛣  Milestones</h2>
@@ -63,6 +66,7 @@
 
 </ul>
 </details>
+
 <details>
 <summary>
        <h2>☎️  Communication Plan</h2>
@@ -95,6 +99,18 @@
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Admin">Admin</a></li>
   </ul>
 </details>
+
+<details>
+<summary>
+       <h2>:bar_chart: Diagrams </h2>
+</summary>
+<ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Use-Case-Diagrams">Use Case Diagrams</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Class-Diagrams">Class Diagrams</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Sequence-Diagrams">Sequence Diagrams</a></li>
+  </ul>
+</details>
+
 <details>
   <summary>
     <h2>:notebook: Templates</h2>
