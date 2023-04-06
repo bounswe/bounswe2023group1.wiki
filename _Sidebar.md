@@ -1,7 +1,8 @@
 # :house: [Home](Home)
+
 <details>
   <summary>
-    <h2>:busts_in_silhouette: Team Members</h2>
+    <h2>👥 Team Members</h2>
   </summary>
   <ul>
     <li><a href="Alperen-Dağı">Alperen Dağı</a></li>
@@ -36,6 +37,63 @@
 </details>
 
 <details>
+<summary>
+       <h2>🛣  Milestones</h2>
+</summary>
+<ul>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/4">Diagrams</a></li>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/3">MOCK-UP</a></li>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/2">Requirement Elicitation</a></li>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/1">Who We Are</a></li>
+</ul>
+</details>
+
+<details>
+<summary>
+       <h2>📋 Requirements</h2>
+</summary>
+<ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements">Requirements</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Questions-About-Requirements">Questions About Requirements</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Similar-Projects">Similar Projects</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Base-Features">Base Features</a></li>
+  </ul>
+</details>
+<details>
+<summary>
+       <h2>🎥 Mockups & User Scenarios</h2>
+</summary>
+<ul>
+    <li><a href="https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl">Mockups on Figma</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Responder">Responder</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Facilitator">Facilitator</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Coordinator">Coordinator</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Victim">Victim</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Admin">Admin</a></li>
+  </ul>
+</details>
+
+<details>
+<summary>
+       <h2>📊 Diagrams </h2>
+</summary>
+<ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Use-Case-Diagrams">Use Case Diagrams</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Class-Diagrams">Class Diagrams</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Sequence-Diagrams">Sequence Diagrams</a></li>
+  </ul>
+</details>
+
+<details>
+<summary>
+       <h2>☎️  Communication Plan</h2>
+</summary>
+<ul>
+<li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Communication-Plan">Communication Plan</a></li>
+</ul>
+</details>
+
+<details>
     <summary>
        <h2>🔎  Research</summary></h2>
     <ul>
@@ -54,66 +112,8 @@
 </details>
 
 <details>
-<summary>
-       <h2>🛣  Milestones</h2>
-</summary>
-<ul>
-<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/4">Diagrams</a></li>
-<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/3">MOCK-UP</a></li>
-<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/2">Requirement Elicitation</a></li>
-<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/1">Who We Are</a></li>
-
-
-</ul>
-</details>
-
-<details>
-<summary>
-       <h2>☎️  Communication Plan</h2>
-</summary>
-<ul>
-<li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Communication-Plan">Communication Plan</a></li>
-</ul>
-</details>
-<details>
-<summary>
-       <h2>📋 Requirements</h2>
-</summary>
-<ul>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements">Requirements</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Questions-About-Requirements">Questions About Requirements</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Similar-Projects">Similar Projects</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Base-Features">Base Features</a></li>
-  </ul>
-</details>
-<details>
-<summary>
-       <h2>:movie_camera: Mockups & User Scenarios</h2>
-</summary>
-<ul>
-    <li><a href="https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl">Mockups on Figma</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Responder">Responder</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Facilitator">Facilitator</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Coordinator">Coordinator</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Victim">Victim</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Admin">Admin</a></li>
-  </ul>
-</details>
-
-<details>
-<summary>
-       <h2>:bar_chart: Diagrams </h2>
-</summary>
-<ul>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Use-Case-Diagrams">Use Case Diagrams</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Class-Diagrams">Class Diagrams</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Sequence-Diagrams">Sequence Diagrams</a></li>
-  </ul>
-</details>
-
-<details>
   <summary>
-    <h2>:notebook: Templates</h2>
+    <h2>📓 Templates</h2>
   </summary>
   <ul>
     <li><a href="Personal-Information-Page-Template">Personal Information Page Template</a></li>
