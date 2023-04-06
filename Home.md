@@ -77,11 +77,6 @@ On this Wiki, you will find information about our project's team members, meetin
 
 *** 
 
-## ☎️ Communication Plan
-* [Communication Plan and Meeting Schedule](https://github.com/bounswe/bounswe2023group1/wiki/Communication-Plan)
-
-***
-
 ## 📋 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2023group1/wiki/Requirements)
 * [Questions About Requirements](https://github.com/bounswe/bounswe2023group1/wiki/Questions-About-Requirements)
@@ -100,6 +95,14 @@ On this Wiki, you will find information about our project's team members, meetin
 
 ***
 
+
+## 📊 Diagrams
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2023group1/wiki/Use-Case-Diagrams)
+* [Class Diagrams](https://github.com/bounswe/bounswe2023group1/wiki/Class-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2023group1/wiki/Sequence-Diagrams)
+
+***
+
 ## 📅  Meeting Notes of CmpE352
 * [Meeting 1 (05.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-1-(05.03.2023))
 * [Meeting 2 (08.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-2-(08.03.2023))
@@ -111,6 +114,11 @@ On this Wiki, you will find information about our project's team members, meetin
 * [Meeting 8 (25.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-8-(25.03.2023))
 * [Meeting 9 (28.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-9-(28.03.2023))
 * [Meeting 10 (04.04.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-10-(04.04.2023))
+
+***
+
+## ☎️ Communication Plan
+* [Communication Plan and Meeting Schedule](https://github.com/bounswe/bounswe2023group1/wiki/Communication-Plan)
 
 ***
 
