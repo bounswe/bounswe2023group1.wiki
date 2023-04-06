@@ -1,0 +1,3 @@
+Here, you can find a detailed description of the sequence of events and messages that occur within the system, along with the graphical representation of the timing and flow of these interactions.
+
+### ...
