@@ -1,0 +1,3 @@
+Use Case Diagrams provide you a clear understanding of the system's requirements, and how the different components of the system interact with each other. Here, you can find a detailed description of the different actors, actions, and interactions that occur within the system, along with the graphical representation of the system's functionality.
+
+### ...
