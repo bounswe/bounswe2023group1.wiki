@@ -86,4 +86,14 @@ Zeynep tracked down all requests -including created by others- that she could, a
 </ul>
 
 # Mockups
-TODO
+
+![map-first](https://user-images.githubusercontent.com/85035781/230622354-9bd96d23-deeb-4cb6-afbb-4bd7f77e48f8.png)<br>
+![map-requests](https://user-images.githubusercontent.com/85035781/230621750-e06e062d-163f-4de4-ac82-618a145fe22b.png)<br>
+![map- notifications](https://user-images.githubusercontent.com/85035781/230621746-59cf4d49-c760-4aae-ba94-bf3f3f28cc79.png)<br>
+![enter location for new request](https://user-images.githubusercontent.com/85035781/230621743-164d81df-4084-4bf4-b3a1-0b7ffb27e56c.png)<br>
+![select resources for request](https://user-images.githubusercontent.com/85035781/230621725-802df5a4-8dbf-4797-8761-f827e17919dc.png)<br>
+
+
+
+
+
