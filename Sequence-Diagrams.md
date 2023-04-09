@@ -2,37 +2,37 @@ Here, you can find a detailed description of the sequence of events and messages
 
 ### Diagrams
 <p>#1 Responder completes an action in a Task and Facilitator verifies the action.</p>
-<img src="https://user-images.githubusercontent.com/120525540/230784492-6a944c0a-d698-4623-8a98-8f34fe159954.png" align="left" width="400"><br><br><br><br><br><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/120525540/230784492-6a944c0a-d698-4623-8a98-8f34fe159954.png" width="400"><br>
 
 <p>#2 Facilitator combines different requests for aggregation of the requests.</p>
-<img src="https://user-images.githubusercontent.com/120525540/230784573-6c6f7e45-4440-425e-b8e7-281ab397c1a6.png" align="left" width="400"><br><br><br><br><br><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/120525540/230784573-6c6f7e45-4440-425e-b8e7-281ab397c1a6.png" width="400"><br>
 
 <p>#3 Facilitator creates a request, coordinator creates a task to meet the request and assignee accepts it.</p>
-<img src="https://user-images.githubusercontent.com/120525540/230785945-fba88baa-e6fd-4454-a578-d7c328c87326.png" align="left" width="400" height="200"><br><br><br><br><br><br><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/120525540/230785945-fba88baa-e6fd-4454-a578-d7c328c87326.png" width="400" height="200"><br>
 
 <p>#4 A victim creates a requests and displays it.</p>
-<img src="https://user-images.githubusercontent.com/120525540/230786069-d0cbe70d-f653-4f21-9548-a87b01f94e7e.png" align="left" width="400"><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/120525540/230786069-d0cbe70d-f653-4f21-9548-a87b01f94e7e.png" width="400"><br>
 
 <p>#5 Coordinator filters the requests by food in a specified location.</p>
-<img src="https://user-images.githubusercontent.com/120525540/230786062-d2a1a6d2-1902-40d2-9151-e9ad4e4a6200.png" align="left" width="400"><br><br><br><br><br><br><br><br><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/120525540/230786062-d2a1a6d2-1902-40d2-9151-e9ad4e4a6200.png" width="400"><br>
 
 <p>#6 A user wants to see his/her location.</p>
-<img src="https://user-images.githubusercontent.com/120525540/230786066-86c04cac-d106-48a4-ba25-b790dacae731.png" align="left" width="400"><br><br><br><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/120525540/230786066-86c04cac-d106-48a4-ba25-b790dacae731.png" width="400"><br>
 
 <p>#7 A victim views a requests and updates it.</p>
-<img src="https://user-images.githubusercontent.com/42305974/230794417-ef0c6a0a-c4d5-4838-a425-827ccc7910ea.png" align="left" width="600"><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/42305974/230794417-ef0c6a0a-c4d5-4838-a425-827ccc7910ea.png" width="600"><br>
 
 <p>#8 A user views notifications</p>
-<img src="https://user-images.githubusercontent.com/42305974/230794449-051d660e-ea83-4e60-817a-4b5cd8438fe1.png" align="left" width="600"><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/42305974/230794449-051d660e-ea83-4e60-817a-4b5cd8438fe1.png" width="600"><br>
 
 <p>#9 A victim creates an info.</p>
-<img src="https://user-images.githubusercontent.com/42305974/230794480-47bc828a-7e15-4bed-8eed-a5721b1f0d0d.png" align="left" width="600"><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/42305974/230794480-47bc828a-7e15-4bed-8eed-a5721b1f0d0d.png" width="600"><br>
 
 <p>#10 A user views and edits his/her profile.</p>
-<img src="https://user-images.githubusercontent.com/42305974/230794497-0a2e3e8a-682c-4e84-88ef-daa99e4bd6df.png" align="left" width="600"><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/42305974/230794497-0a2e3e8a-682c-4e84-88ef-daa99e4bd6df.png" width="600"><br>
 
 <p>#11 A user logs in.</p>
-<img src="https://user-images.githubusercontent.com/42305974/230794512-e6a99cf0-566e-4ab6-8177-32f1d6c97e7a.png" align="left" width="600"><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/42305974/230794512-e6a99cf0-566e-4ab6-8177-32f1d6c97e7a.png" width="600"><br>
 
 <p>#12 A user logs out.</p>
-<img src="https://user-images.githubusercontent.com/42305974/230794525-4db9d943-1092-4f6d-a8b8-971a51915f4e.png" align="left" width="600"><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/42305974/230794525-4db9d943-1092-4f6d-a8b8-971a51915f4e.png" width="600"><br>
