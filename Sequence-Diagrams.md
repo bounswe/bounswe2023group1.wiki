@@ -36,3 +36,16 @@ Here, you can find a detailed description of the sequence of events and messages
 
 <p>#12 A user logs out.</p>
 <img src="https://user-images.githubusercontent.com/42305974/230794525-4db9d943-1092-4f6d-a8b8-971a51915f4e.png" width="600"><br>
+
+<p>#13 A facilitator creates request.</p>
+<img src="https://user-images.githubusercontent.com/85035781/230796847-f116b855-c064-494a-b3ef-82d1a6724d04.png"
+" width="600"><br>
+
+<p>#14 A coordinator find resource for highly urgent request.</p>
+<img src="https://user-images.githubusercontent.com/85035781/230796847-f116b855-c064-494a-b3ef-82d1a6724d04.png"
+ width="600"><br>
+
+<p>#15 A coordinator makes an info public.</p>
+<img width="600" src="https://user-images.githubusercontent.com/85035781/230796956-b986a2d1-bce8-49a8-af02-1d5dab6ebf0a.png"><br>
+
+
