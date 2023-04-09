@@ -86,7 +86,7 @@
 
 <details>
 <summary>
-       <h2>📊 Milestone 1 </h2>
+       <h2>📈 Milestone 1 Report</h2>
 </summary>
 <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report">Milestone 1 Report</a></li>
