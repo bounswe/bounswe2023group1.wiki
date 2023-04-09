@@ -25,10 +25,9 @@ Since Buğra worked in the development in project for a long time he knows the s
 <ol>
 <li> Buğra enters the system as admin with the given information. </li>
 <li> One of the project owners calls to Buğra and asks for some statistics about the system. </li>
-<li> Buğra looks at the live statistics in the home page, and informs the project owner accordingly. </li>
-<li> Coordinator Kıvanç gets a phone call from one of the friends that is in the disaster area. He tells him that he want to contribute as facilitator but he does not have any document that are eligible for neither automatic nor manual authentication. Thus, only one of the admins can assign him as facilitator. Kıvanç gets his credentials via phone and writes them in a text file. Then, he opens a request with this issue and sends it to the one of the currently active admins, to Buğra. </li>
-<li> Buğra sees the request that is sent by the Kıvanç. he opens it and reads carefully. He looks the text file that the Kıvanç is provided. He confirms the authenticity of the Kıvanç's friend. Buğra assigns him as facilitator. He closes the request with the necessary comment. </li>
-<li> Kıvanç's friend gets a notification about its approval as a facilitator role. He starts to help immediately. </li>
+<li> Buğra looks at the live statistics in the bug reports page, and informs the project owner accordingly. </li>
+<li> Admin Buğra gets a phone call from one of his closest friends named Yaren that is in the disaster area and continues her work as a volunteer. She tells him that she wants to contribute as facilitator but she does not have any document that are eligible for automatic authentication. Thus, she needs to be assigned manually as a facilitator. Buğra gets her credentials via phone and writes them in a text file. Then, Buğra assigns her as a facilitator </li>
+<li> Buğras's friend Yaren gets a notification about its approval as a facilitator role. She starts to help using the platform immediately. </li>
 <li> One of the project owners calls Buğra and says that the upcoming meeting is postponed one hour. He wants from Buğra to send notification tot he active admins about this issue in the case that they have not seen the mail that is sent by the project owner. </li>
 <li> Buğra opens notification page and sends a notification to the all active admins. </li>
 <li> One of the project owners again calls Buğra and wants a user to be assigned as a coordinator. </li>
@@ -37,10 +36,11 @@ Since Buğra worked in the development in project for a long time he knows the s
 
 # Addressed requirements
 <ul>
-<li> - 1.1.2.5.1 Admins shall assign coordinator role to designated users. </li>
-<li> - 1.1.2.5.6 Admins shall manually verify any document that requires verification, whenever needed. </li>
-<li> - 1.1.2.5.8 Admin role shall only be given by the project owners. </li>
-<li> - 1.1.2.5.9 Admin shall send notifications to other admins. </li>
+<li> 1.1.2.5.1 Admins shall be able to assign coordinator and facilitator roles to designated users. </li>
+<li> 1.1.2.5.3 Admins shall see any bug reports about the system and respond & fix it. </li>
+<li> 1.1.2.5.6 Admins should dynamically provide new additions to the system according to user needs and feedback. </li>
+<li> 1.1.2.5.7 Admin role shall only be given by the project owners. </li>
+<li> 1.1.2.5.8 Admin shall send notifications to other admins. </li>
 </ul>
 
 # Mockups
