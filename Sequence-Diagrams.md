@@ -19,6 +19,20 @@ Here, you can find a detailed description of the sequence of events and messages
 <p>#6 A user wants to see his/her location.</p>
 <img src="https://user-images.githubusercontent.com/120525540/230786066-86c04cac-d106-48a4-ba25-b790dacae731.png" align="left" width="400"><br><br><br><br><br><br><br>
 
+<p>#7 A victim views a requests and updates it.</p>
+<img src="https://user-images.githubusercontent.com/42305974/230794417-ef0c6a0a-c4d5-4838-a425-827ccc7910ea.png" align="left" width="600"><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
+<p>#8 A user views notifications</p>
+<img src="https://user-images.githubusercontent.com/42305974/230794449-051d660e-ea83-4e60-817a-4b5cd8438fe1.png" align="left" width="600"><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
+<p>#9 A victim creates an info.</p>
+<img src="https://user-images.githubusercontent.com/42305974/230794480-47bc828a-7e15-4bed-8eed-a5721b1f0d0d.png" align="left" width="600"><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
+<p>#10 A user views and edits his/her profile.</p>
+<img src="https://user-images.githubusercontent.com/42305974/230794497-0a2e3e8a-682c-4e84-88ef-daa99e4bd6df.png" align="left" width="600"><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<p>#11 A user logs in.</p>
+<img src="https://user-images.githubusercontent.com/42305974/230794512-e6a99cf0-566e-4ab6-8177-32f1d6c97e7a.png" align="left" width="600"><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<p>#12 A user logs out.</p>
+<img src="https://user-images.githubusercontent.com/42305974/230794525-4db9d943-1092-4f6d-a8b8-971a51915f4e.png" align="left" width="600"><br><br><br><br><br><br><br><br><br><br><br><br><br>
