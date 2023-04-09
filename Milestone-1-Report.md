@@ -1,6 +1,57 @@
+# CMPE352 BOUNSWE2023 GROUP 1
+###  Fundamentals of Software Engineering (Spring 2023)
+
+# GROUP 1 Contributors: 
+
+* [Alperen Dağı](https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report/Alperen-Da%C4%9F%C4%B1)
+* [Cem Sarpkaya](https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report/Cem-Sarpkaya)
+* [Çağrı Gülbeycan](https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report/%C3%87a%C4%9Fr%C4%B1-G%C3%BClbeycan)
+* [Furkan Bülbül](https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report/Furkan-B%C3%BClb%C3%BCl)
+* [Harun Reşid Ergen](https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report/Harun-Re%C5%9Fid-Ergen)
+* [Ilgaz Er](https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report/Ilgaz-Er)
+* [Kübra Aksu](https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report/K%C3%BCbra-Aksu)
+* [Muhammet Ali Topcu](https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report/Muhammet-Ali-Topcu)
+* [Sezer Çot](https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report/Sezer-%C3%87ot)
+* [Volkan Öztürk](https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report/Volkan-%C3%96zt%C3%BCrk)
+
+### Table of Contents
+
+* [Executive Summary]
+* [List and Status of Deliverables]
+* [Evaluation of Deliverable Status and Impact on Project Plan]
+* [Evaluation of Tools and Processes]
+* [Individual Contribution Reports]
+
+### Executive Summary
+
+Our group has successfully completed the required deliverables for the Milestone 1 deadline. We have experienced a few challenges and adjustments during the process, but overall, the project is on track, and our team is confident in moving forward. The main adjustments include the addition of a new feature and a slight reorganization of responsibilities based on individual strengths.
+
+### List and Status of Deliverables
+
+1. Project Repository: Updated and well-maintained wiki pages and issue tracking.
+2. Requirements: Software Requirement Specification, Scenarios, and Mockups.
+3. Software Design Documents: UML use case, class, and sequence diagrams.
+4. Project Plan: RAM (Responsibility Assignment Matrix) and Communication Plan.
+5. Milestone Report: This document.
+
+### Evaluation of Deliverable Status and Impact on Project Plan
+
+All deliverables for Milestone 1 have been completed on time, with only minor adjustments to our initial project plan. The addition of a new feature required some reallocation of resources, but the impact on the project timeline is negligible. The team's ability to adapt to changes and effectively communicate has helped mitigate potential issues.
+
+### Evaluation of Tools and Processes
+
+Our team utilized various tools and processes to manage the project:
+
+GitHub: We used GitHub for issue tracking, discussions and collaboration on project documents. It has proven to be an effective tool for managing our project.
+Discord: Our primary communication platform. It has allowed for quick and easy communication among team members and facilitated efficient problem-solving.
+Google Drive: Used for sharing and collaborating on documents and diagrams. It has been a useful platform for organizing our files and collaborating in real-time.
+Figma: It was easy to use and advantageous for collaborative work. We created our mockups and also our design artifacts on Figma.
+These tools and processes have contributed to our project's success thus far, and we will continue to use them as we move forward.
+
+### Project Deliverables
 
 <details>
-  <summary><h3>&nbsp;Software Requirement Specification</summary>
+  <summary><h3>&nbsp;Requirements: Software Requirement Specification</summary>
 
 ### Glossary
 * Account: A personal profile created by a user to access the system's features and services.
@@ -184,22 +235,22 @@
 
 
 <details>
-  <summary><h3>&nbsp;Mockups</summary>
+  <summary><h3>&nbsp;Requirements: Mockups</summary>
 
 </details>
 
 <details>
-  <summary><h3>&nbsp;Use Case Diagram</summary>
+  <summary><h3>&nbsp;Software Design: Use Case Diagram</summary>
 
 </details>
 
 <details>
-  <summary><h3>&nbsp;Class Diagram</summary>
+  <summary><h3>&nbsp;Software Design: Class Diagram</summary>
 
 </details>
 
 <details>
-  <summary><h3>&nbsp;Sequence Diagram</summary>
+  <summary><h3>&nbsp;Software Design: Sequence Diagram</summary>
 
 </details>
 
@@ -207,6 +258,9 @@
   <summary><h3>&nbsp;Milestone Report</summary>
 This section includes Project plan, RAM (responsibility assignment matrix), and Communication plan.
 </details>
+
+### Individual Reports
+
 
 
 
