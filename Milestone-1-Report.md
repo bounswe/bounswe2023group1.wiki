@@ -422,9 +422,10 @@ Muhammet Ali Topcu
         <details>
           <summary>1.1.2.1 Victim</summary>
 
-        * 1.1.2.1.1 Victim shall be able to give information about the current situation (primarily his/her needs.)
-        * 1.1.2.1.2 Victim shall be able to see important locations. (Help centers, soup kitchens etc.)
-        * 1.1.2.1.3 Victim shall be able to get notifications & directions whenever any kind of help is available for him/her.
+        * 1.1.2.1.1 Everyone shall be able to be a victim after providing sufficient information to the system.
+        * 1.1.2.1.2 Victim shall be able to give information about the current situation (primarily his/her needs.)
+        * 1.1.2.1.3 Victim shall be able to see important locations. (Help centers, soup kitchens etc.)
+        * 1.1.2.1.4 Victim shall be able to get notifications and directions whenever any kind of help is available for him/her.
  
         </details>
         <details>
@@ -434,21 +435,21 @@ Muhammet Ali Topcu
         * 1.1.2.2.2 Coordinators shall be unassigned by admins only.
         * 1.1.2.2.3 Coordinators shall be able to suspend a user if this user is not a coordinator or admin.
         * 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.
-        * 1.1.2.2.5 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.
-        * 1.1.2.2.6 Coordinators shall be able to view all user profiles, actions, and information provided by facilitators.
-        * 1.1.2.2.7 Coordinators shall be able to view, delete or reply to the requests
-        * 1.1.2.2.8 Coordinators shall be able to share information and update information shared by themselves.
-        * 1.1.2.2.9 Coordinators shall be able to delete or update information shared by facilitators.
-        * 1.1.2.2.10 Coordinators shall be able to view, delete or reply to reported problems.
-        * 1.1.2.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks.
-        * 1.1.2.2.12 Coordinators shall be able to remove the assignee(s) from the task.
+        * 1.1.2.2.5 Coordinators shall be able to create tasks consisting of to-do action lists that can be marked as completed by responders, allowing for easy progress tracking of the tasks
+        * 1.1.2.2.6 Coordinator shall be able to remove the assignee(s) from the task.
+        * 1.1.2.2.7 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.
+        * 1.1.2.2.8 Coordinators shall be able to view all user profiles, actions, and information provided by facilitators.
+        * 1.1.2.2.9 Coordinators shall be able to view, delete or reply to the requests.
+        * 1.1.2.2.10 Coordinators shall be able to share information and update information shared by themselves.
+        * 1.1.2.2.11 Coordinators shall be able to delete or update information shared by facilitators.
+        * 1.1.2.2.12 Coordinators shall be able to view, delete or reply to reported problems.
         * 1.1.2.2.13 Coordinators shall be able to send requests to the admins.
 
         </details>
         <details>
           <summary>1.1.2.3 Facilitator</summary>
 
-        * 1.1.2.3.1 Anyone can apply for a facilitator role.
+        * 1.1.2.3.1 Responders and victims can apply for a facilitator role.
         * 1.1.2.3.2 Facilitator role shall require an additional verification mechanism.
         * 1.1.2.3.3 The facilitator role shall be granted through automatic authentication by the system, or through manual authentication by a coordinator or an admin.
         * 1.1.2.3.4 Facilitators shall be able to create requests.
@@ -456,9 +457,8 @@ Muhammet Ali Topcu
         * 1.1.2.3.6 Facilitators should be able to view the needs of the victims and include the victims' needs in the facilitators' requests.
         * 1.1.2.3.7 Facilitator shall be able to update requests. Updates should be trackable.
         * 1.1.2.3.8 Facilitator shall be able to give feedback about any ongoing actions that are sent by the coordinators.
-        * 1.1.2.3.9 Facilitator should give suggested actions to the Coordinators.
-        * 1.1.2.3.10 Facilitator should verify action requests that are sent by Responders.
-        * 1.1.2.3.11 Facilitator shall be able to share information and update information shared by themselves.
+        * 1.1.2.3.9 Facilitators should verify action requests that are sent by responders.
+        * 1.1.2.3.10 Facilitators shall be able to share information and update information shared by themselves.
 
         </details>
         <details>
@@ -470,7 +470,7 @@ Muhammet Ali Topcu
         * 1.1.2.4.4 Responders shall be able to comment using the sections on the windows provided for their actions.
         * 1.1.2.4.5 Responders shall be able to update the statuses of their tasks. The statuses are: not started, in progress, and completed.
         * 1.1.2.4.6 Responders shall be able to view all information provided by facilitators.
-        * 1.1.2.4.7 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.
+        * 1.1.2.4.7 Responders shall be able to tick boxes in a to-do list if a to-do list is provided by coordinators for action in order to track the series of actions.
         * 1.1.2.4.8 Responders shall be able to see their current and previous tasks.
 
         </details>
@@ -597,12 +597,22 @@ Muhammet Ali Topcu
 
 <ol>
 <li>
-Since Ahmet provides resources, he added necessary information to the system so that coordinators can be aware of him. He added information about himself and his company. The information he provides includes his real name and surname, place of residence, phone number, e-mail address,  name of his company, location of his company, the contact information of people responsible for communication during a disaster on behalf of his company, and detailed information of resources that company is ready to provide (in this case Transportation/Bus and Transportation/Truck) such as the number, capacity, license plate of his trucks and busses, So, he is already signed in to the platform and validated by the coordinators.
+Since Ahmet provides resources, he added necessary information to the system so that coordinators can be aware of him. He added information about himself and his company. The information he provides includes his real name and surname, place of residence, phone number, e-mail address,  name of his company, location of his company, the contact information of people responsible for communication during a disaster on behalf of his company, and detailed information of resources that company is ready to provide (in this case Transportation/Bus and Transportation/Truck) such as the number, capacity, license plate of his trucks and busses, So, he is already signed in to the platform.
 </li>
 <li>
 Mehmet completed his profile and he also selected what services he can provide (in this case, he can serve the disaster region as Transportation/Truck Driver.).
 </li>
 </ol>
+
+### Addressed Requirements for Responder
+* 1.1.2.4.1 Responder shall provide the necessary resources. Responders shall be able to add information about resources they can provide to their profiles to be used later
+* 1.1.2.4.2 Everyone shall be able to be a responder after providing sufficient information to the system.
+* 1.1.2.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator.
+* 1.1.2.4.4 Responders shall be able to comment using the sections on the windows provided for their actions.
+* 1.1.2.4.5 Responders shall be able to update the statuses of their tasks. The statuses are: not started, in progress, and completed.
+* 1.1.2.4.6 Responders shall be able to view all information provided by facilitators.
+* 1.1.2.4.7 Responders shall be able to tick boxes in a to-do list if a to-do list is provided by coordinators for action in order to track the series of actions.
+* 1.1.2.4.8 Responders shall be able to see their current and previous tasks.
 
 ### Scenario 
 <ol>
@@ -620,23 +630,6 @@ Mehmet completed his profile and he also selected what services he can provide (
 <li> So, Mehmet completes his action and informs the platform about it. </li>
 </ol>
 
-### Addressed requirements
-<ul>
-<li> 1.1.2.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about resources they can provide to their profiles to be used later. </li>
-<li> 1.1.2.4.2 Everyone who wants to help shall be able to be a responder after providing sufficient information to the system. “Sufficient information” shall consist of standard information such as contact information and information change according to the type of resource(s) that the responder wants to provide. </li>
-<li> 1.1.2.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator </li>
-<li> 1.1.2.4.4 Responders shall be able to comment using the sections on the windows provided for their actions. </li>
-<li> 1.1.2.4.5 Responders shall be able to update statuses of their tasks. The statuses are: not started, in progress, and completed. </li>
-<li> 1.1.3. Users shall be able to view the map and share their current location information on the map. </li>
-<li> 1.1.5. Users shall be able to report a warning about current disasters. </li>
-<li> 1.1.2.4.7 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.  </li>
-<li> 1.1.2.4.8 Responders shall be able to see their current and previous tasks. If a responder rejects a task, the status of this task will be “rejected” automatically. </li>
-<li> 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.</li>
-<li> 1.1.2.2.10 Coordinators shall be able to view, delete or reply to reported problems. </li>
-<li> 1.1.2.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks. </li>
-<li> 1.1.2.2.12 Coordinators shall be able to remove the assignee(s) from the task. </li>
-</ul>
-
 ### Mockups
 <img src="https://user-images.githubusercontent.com/42305974/227810061-73976df4-ca79-486b-8aba-6ee5b794dfa9.png" width="1000">
 <img src="https://user-images.githubusercontent.com/42305974/227810181-f2db81bc-e883-470a-bf21-7208d6f5a11b.png" width="1000">
@@ -653,6 +646,7 @@ Mehmet completed his profile and he also selected what services he can provide (
 
 <details>
   <summary><h3> Scenario 2 : Facilitator </summary>
+
 
 ### User Profile
 <table>
@@ -675,18 +669,29 @@ Mehmet completed his profile and he also selected what services he can provide (
 
 <ol>
 <li>
-Since Zeynep needs to enter requests from a variety of people, she signed up the system to enter the info she had. She entered her detailed information to be validated by the platform (by automation or by the coordinators).
-
+Since Zeynep needs to enter requests from a variety of people, she signed up the system to enter the info she had. She entered her detailed information to be validated by the platform (by admins or by the coordinators).
 </li>
 <li>
 She was supposed to create requests for the victims in the disaster area. Since the coordinators should allocate effort to meet exact needs in the area, she entered the detailed request including the type, location, number of people in need, categorization of material if needed.
 </li>
 </ol>
 
+### Addressed Requirements for Facilitator
+* 1.1.2.3.1 Responders and victims can apply for a facilitator role.
+* 1.1.2.3.2 Facilitator role shall require an additional verification mechanism.
+* 1.1.2.3.3 The facilitator role shall be granted through automatic authentication by the system, or through manual authentication by a coordinator or an admin.
+* 1.1.2.3.4 Facilitators shall be able to create requests.
+* 1.1.2.3.5 Facilitators shall be able to create resources.
+* 1.1.2.3.6 Facilitators should be able to view the needs of the victims and include the victims' needs in the facilitators' requests.
+* 1.1.2.3.7 Facilitator shall be able to update requests. Updates should be trackable.
+* 1.1.2.3.8 Facilitator shall be able to give feedback about any ongoing actions that are sent by the coordinators.
+* 1.1.2.3.9 Facilitators should verify action requests that are sent by responders.
+* 1.1.2.3.10 Facilitators shall be able to share information and update information shared by themselves.
+
 ### Scenario 
 <ol>
 <li> She reached out to as many people as she could. Also, after a while, the people started to contact Zeynep. </li>
-<li> She first called her family and wanted to learn about their needs. Her family lives in the city center and their house seems fine but they do not want to go inside. While her family informs Zeynep, they did not only convey their need but also their neighbors'. Zeynep entered the info that has types of shelter, clothing, food, medicine requests, and number of people in need. She also had the information of categorization of types like woman-man clothing, baby food. Event though some of the request types were greater than the threshold, she approved it through her family. After all, she was able to enter all information in detail including location.
+<li> She first called her family and wanted to learn about their needs. Her family lives in the city center and their house seems fine but they do not want to go inside. While her family informs Zeynep, they did not only convey their need but also their neighbors'. Zeynep entered the info that has types of shelter, clothing, food, medicine requests, and number of people in need. She also had the information of categorization of types like woman-man clothing, baby food. After all, she was able to enter all information in detail including location.
 <ol>
 
 <li>Coordinators assigned responders to provide resources for their need. </li>
@@ -713,7 +718,6 @@ Coordinator found the medicine and a responder -carrier- to take medicine to the
 The carrier got on his way to take medicine to her grandfather. However, the described road was unusable. The feedback from the carrier was added to the current situation of the request. The status was changed from ‘in progress’ to ‘blocked’ as the help could not be delivered since the road was unusable to the village.
 </li>
 
-<li>Zeynep suggest a new action to a coordinator the repair the road.</li>
 <li>Coordinator assigned resources to make the road usable again and medicine along with other possible help was delivered.
 </li>
 </ol> </li>
@@ -722,21 +726,6 @@ Zeynep tracked down all requests -including created by others- that she could, a
 
 </li>
 </ol>
-
-### Addressed requirements
-<ul>
-<li> 1.1.2.3.1 Anyone can apply for a facilitator role. </li>
-<li> 1.1.2.3.2 Facilitator role shall require an additional verification mechanism. </li>
-<li> 1.1.2.3.3 The facilitator role shall be granted through automatic authentication by the system, or through manual authentication by a coordinator or an admin. </li>
-<li> 1.1.2.3.4 Facilitators shall be able to create requests. </li>
-<li> 1.1.2.3.5 Facilitators shall be able to create resources. </li>
-<li> 1.1.2.3.6 Facilitators should be able to view the needs of the victims and include the victims' needs in the facilitators' requests. </li>
-<li> 1.1.2.3.7 Facilitator shall be able to update requests. Updates should be trackable. </li>
-<li> 1.1.2.3.8 Facilitator shall be able to give feedback about any ongoing actions that are sent by the coordinators. </li>
-<li> 1.1.2.3.9 Facilitator should give suggested actions to the Coordinators. </li>
-<li> 1.1.2.3.10 Facilitator should verify action requests that are sent by Responders. </li>
-<li> 1.1.2.3.11 Facilitator shall be able to share information and update information shared by themselves. </li>
-</ul>
 
 ### Mockups
 
@@ -781,11 +770,25 @@ Zeynep tracked down all requests -including created by others- that she could, a
 
 6. Ayşe has reliable internet access.
 
+### Addressed Requirements for Coordinator
+* 1.1.2.2.1 Coordinators shall be assigned by admins.
+* 1.1.2.2.2 Coordinators shall be unassigned by admins only.
+* 1.1.2.2.3 Coordinators shall be able to suspend a user if this user is not a coordinator or admin.
+* 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.
+* 1.1.2.2.5 Coordinators shall be able to create tasks consisting of to-do action lists that can be marked as completed by responders, allowing for easy progress tracking of the tasks
+* 1.1.2.2.6 Coordinator shall be able to remove the assignee(s) from the task.
+* 1.1.2.2.7 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.
+* 1.1.2.2.8 Coordinators shall be able to view all user profiles, actions, and information provided by facilitators.
+* 1.1.2.2.9 Coordinators shall be able to view, delete or reply to the requests.
+* 1.1.2.2.10 Coordinators shall be able to share information and update information shared by themselves.
+* 1.1.2.2.11 Coordinators shall be able to delete or update information shared by facilitators.
+* 1.1.2.2.12 Coordinators shall be able to view, delete or reply to reported problems.
+* 1.1.2.2.13 Coordinators shall be able to send requests to the admins.
 
 ### Scenario 
 1. Ayşe logs into the Disaster Response Platform and navigates to the dashboard where she can see the list of responders and their resources. 
 
-2. Ayşe approves a facilitator request from an aid center located in the disaster area, granting the user "Facilitator" authority. With this new role, the user can make large-scale requests based on the latest information from the region, helping to coordinate a more effective response effort. Now, Ayşe can see the demands of this facilitator on the dashboard.
+2. Ayşe approves a facilitator request from an aid center located in the disaster area, granting the user "Facilitator" authority. With this new role, the user can create requests on behalf of victims based on the latest information from the region, helping to coordinate a more effective response effort. Now, Ayşe can see the demands of this facilitator on the dashboard.
 
 3. A facilitator makes an urgent request for 600 boxes of food to be delivered to an aid center in Elbistan. Ayşe receives the request and quickly locates available food resources by filtering the resources on the platform's map and dashboard.
 
@@ -793,29 +796,16 @@ Zeynep tracked down all requests -including created by others- that she could, a
 
 5. Ayşe matches a driver with an available truck and creates an action for the driver to go and get the truck. She fills the required fields of the action creation such as type of action, location, urgency, time frame, etc. This action appears as a path to Ayşe on the map (driver to truck), and she can track this action and monitor its progress until it is completed. 
 
-6. After the driver obtains the truck, she creates a path for the driver to take the tents in the collection center in Ankara and send them to the aid center in the disaster area in Elbistan, and gives this task to the truck driver. Instead of assigning these actions to the driver one by one, it creates an action chain that assigns them all. The final stage of this action chain, the necessary resources to reach the help center, must be approved by the facilitator there.
+6. After the driver obtains the truck, she creates a path for the driver to take the tents in the collection center in Ankara and send them to the aid center in the disaster area in Elbistan, and gives this task to the truck driver. Instead of assigning these actions to the driver one by one, it creates a to-do list that assigns them all. After the all actions in the to-do list are checked by the driver, as the final stage of the task, the facilitator from the aid center must confirm that the necessary resources have reached the area and that the task has been completed.
 
-7. After the facilitator receives the food and confirms the shipment is complete, the chain of actions are tagged as completed.
-
-### Addressed Requirements
-* 1.1.2.2.1 The coordinator role shall only be assigned by admins and other coordinators. However, the approval of at least one of the admins is required if a coordinator wants to assign the coordinator role to a user.
-* 1.1.2.2.2 Coordinators shall be unassigned by admins only.
-* 1.1.2.2.3 Coordinators shall be able to ban a user if this user is not a coordinator or admin.
-* 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.
-* 1.1.2.2.5 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.
-* 1.1.2.2.6 Coordinators shall be able to view all user profiles, actions, calls, and information provided by facilitators.
-* 1.1.2.2.7 Coordinators shall be able to view, delete or reply to the requests of the victims.
-* 1.1.2.2.8 Coordinators shall be able to share information and update information shared by themselves.
-* 1.1.2.2.9 Coordinators shall be able to delete or update information shared by facilitators.
-* 1.1.2.2.10 Coordinators shall be able to view, delete or reply to problems reported by responders.
-* 1.1.2.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks.
-* 1.1.2.2.12 Coordinators shall be able to add due date information for the tasks they create. If a task is not accomplished by the due date, the coordinator can remove the assignee(s) from the task.
+7. After the facilitator receives the food and confirms the shipment is complete, the task is tagged as completed.
 
 ### Mockups
 ![coordinator](https://user-images.githubusercontent.com/83069560/228224981-572b395d-c9c6-41a2-b9a4-d0b86488bad7.png)
 ![coordinator2](https://user-images.githubusercontent.com/83069560/228224992-91e2e7dc-4572-445f-a79c-af931c76536a.png)
 ![coordinator3](https://user-images.githubusercontent.com/83069560/228224994-6dd9860a-30b8-44eb-82b8-74cd648132c7.png)
 ![coordinator4](https://user-images.githubusercontent.com/83069560/228224995-24dfc2c9-51d4-4d67-8349-849ef8cfa48f.png)
+
 </details>
 
 ***
@@ -823,7 +813,7 @@ Zeynep tracked down all requests -including created by others- that she could, a
 <details>
   <summary><h3> Scenario 4 : Victim </summary>
 
-# Victim
+### User Profile
 <table>
 <thead>
 <tr>
@@ -836,49 +826,40 @@ Zeynep tracked down all requests -including created by others- that she could, a
 </thead>
 </table>
 
-### 1.0 Preconditions:
+### Preconditions
+<ol>
+<li> Naila has a device with an internet connection. </li>
+<li> Naila has access to the disaster response platform website or application. </li>
+</ol>
 
-<li> 1.0.1 Naila has a device with an internet connection. </li>
-<li> 1.0.2 Naila has access to the disaster response platform website or application. </li>
+### Adressed Requirements for Victim
+* 1.1.2.1.1 Everyone shall be able to be a victim after providing sufficient information to the system.
+* 1.1.2.1.2 Victim shall be able to give information about the current situation (primarily his/her needs.)
+* 1.1.2.1.3 Victim shall be able to see important locations. (Help centers, soup kitchens etc.)
+* 1.1.2.1.4 Victim shall be able to get notifications and directions whenever any kind of help is available for him/her.
 
-### 2.0 Requirements:
+### Scenario
+<ol>
+<li> Naila opens the disaster response platform website or application on her device.</li>
+<li> Naila grants the platform permission to access her location using geolocation technology. </li>
+<li> Naila signs up for the platform, providing her information, including her language preference. </li>
+<li> The platform validates Naila's information, including her Turkish ID number. </li>
+<li> Naila is directed to the multilingual version of the platform. </li>
+<li> The platform displays a map with Naila's location and nearby aid organizations. </li>
+<li> Naila uses the platform's filter feature to display aid organizations in her vicinity. </li>
+<li> Naila views the types of aid provided by each organization and their contact information. </li>
+<li> Naila enters request by category feature of request. She can find categories suitable for her family and neighbors vital needs also specific needs such as medications for chronic diseases. </li>
+<li> Naila also can find categories for the needs of her family cows such as decoys.</li>
+<li> Naila prioritizes urgent needs such as medications for chronic diseases. </li>
+<li> Naila receives automated notifications from the platform, displaying helpful information such as the closest hospital, pharmacy, food area, and clothing sharing areas. Especially if there is new facility she should learn and see this information. </li>
+<li> Naila can edit her entry as needed, such as updating or removing request. </li>
+<li> Naila states the needs of others who may not be able to access or use the platform by updating her request.</li>
+<li> The platform is multilingual to accommodate Naila's Arabic language preference.</li>
+<li> It has a translation feature that allows for semantic matching of needs.</li>
+<li> Overall, the multilingual disaster response platform provides Naila and her family with the necessary resources and information to help them during this difficult time. By using the mapping feature, Naila is able to locate nearby aid organizations and receive the aid they need. The multilingual system and semantic matching feature ensure that she can state her needs accurately and effectively, and the history and editing features allow her to keep track of any changes made to her entries. </li>  
+<ul/>   
 
-<li> 2.1.1 Naila shall be able to give information about the current situation, including her family's primary needs. </li>
-<li> 2.1.2 Naila shall be able to see important locations, such as help centers and soup kitchens, on a map. </li>
-<li> 2.1.3 Naila shall be able to receive notifications and directions whenever any kind of help is available for her and her family. </li>
-
-### 3.0 Actions:
-<ul>
-`3.1 Accessing the platform:`
-<li> 3.1.1 Naila opens the disaster response platform website or application on her device. </li>
-`3.2 Granting location access:`
-<li> 3.2.1 Naila grants the platform permission to access her location using geolocation technology. </li>
-`3.3 Signing up and multilingual support:`
-<li> 3.3.1 Naila signs up for the platform, providing her information, including her language preference. </li>
-<li> 3.3.2 The platform validates Naila's information, including her Turkish ID number. </li>
-<li> 3.3.3 Naila is directed to the multilingual version of the platform. </li>
-`3.4 Mapping and aid organization information:`
-<li> 3.4.1 The platform displays a map with Naila's location and nearby aid organizations. </li>
-<li> 3.4.2 Naila uses the platform's filter feature to display aid organizations in her vicinity. </li>
-<li> 3.4.3 Naila views the types of aid provided by each organization and their contact information. </li>
-`3.5 Reporting needs:`
-<li> 3.5.1 Naila enters request by category feature of request. She can find categories suitable for her family and neighbors vital needs also specific needs such as medications for chronic diseases. </li>
-<li> 3.5.2 Naila also can find categories for the needs of her family cows such as decoys.</li>
-<li> 3.5.3 Naila prioritizes urgent needs such as medications for chronic diseases. </li>
-`3.6 Notifications and directions:`
-<li> 3.6.1  Naila receives automated notifications from the platform, displaying helpful information such as the closest hospital, pharmacy, food area, and clothing sharing areas. Especially if there is new facility she should learn and see this information. </li>
-`3.7 Editing and history:`
-<li> 3.7.1 Naila can edit her entry as needed, such as updating or removing request. </li>
-`3.8 Reporting needs of others:`
-<li> 3.8.1 Naila states the needs of others who may not be able to access or use the platform by updating her request.</li>
-`3.9 Multilingual support:`
-<li> 3.9.1 The platform is multilingual to accommodate Naila's Arabic language preference.</li>
-<li> 3.9.2 It has a translation feature that allows for semantic matching of needs.</li>
-`Overall`
-<li> Overall, the multilingual disaster response platform provides Naila and her family with the necessary resources and information to help them during this difficult time. By using the mapping feature, Naila is able to locate nearby aid organizations and receive the aid they need. The multilingual system and semantic matching feature ensure that she can state her needs accurately and effectively, and the history and editing features allow her to keep track of any changes made to her entries.
- </li>
-</ul>
-
+### Mockups
 
 ![victim profile](https://user-images.githubusercontent.com/67320250/230902992-9b5887b7-7ebe-4411-a105-1d4aec056cb2.png)
 ![update request](https://user-images.githubusercontent.com/67320250/230903069-5f058b06-7aee-4cd3-a585-20956ccb20c4.png)
