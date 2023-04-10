@@ -5,7 +5,6 @@ _prepared by Alperen Dağı_
 ### Introduction 
 
 The Python package NumPy is used for numerical computation, data analysis, and scientific computing. It offers functions for working with arrays and matrices as well as a robust N-dimensional array object.
-The Java package RxJava is a library for writing asynchronous and event-driven programs in Java. The library is built on "Observables" and "Observers" that allow users to emit, process, and subscribe to a flow of events or objects.
 
 ### Pros
 
