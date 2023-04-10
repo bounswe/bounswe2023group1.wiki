@@ -5,10 +5,10 @@
 -	Researching a GitHub Repository or an API.
 -	Creating the sidebar and designing the sidebar.
 -	Determining requirements of coordinator and responder.
--	Creating mockup for the responder role.
+-	Creating mock-up for the responder role.
 -	Creating use case diagram of the Victim role.
 -	Taking notes for meeting 7.
--	Detecting inconsistencies between Mockup, Requirements and Use Case Diagrams for the Admin Role.
+-	Detecting inconsistencies between Mock-up, Requirements and Use Case Diagrams for the Admin Role.
 -	Creating sequence the diagram of creating a new information for a victim.
 -	Creating sequence the diagram of viewing notifications.
 -	Creating sequence the diagram of viewing and updating a request for a victim.
