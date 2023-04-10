@@ -24,9 +24,9 @@
 - [ ] Harun Reşid Ergen
 
 ## Agenda
-Milestone Deficiencies
-Class Diagram Revision
-Sequence Diagram Planning and Work Share
+* Milestone Deficiencies
+* Class Diagram Revision
+* Sequence Diagram Planning and Work Share
 
 ## Discussion
 
