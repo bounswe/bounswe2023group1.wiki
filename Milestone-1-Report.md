@@ -84,9 +84,8 @@
       *  3.4.1 Use Case Diagrams
       *  3.4.2 Class Diagrams
       *  3.4.3 Sequence Diagrams
-   *  3.5. Project Plan
-   *  3.6. RAM (Responsibility Assignment Matrix)
-   *  3.7. Communication Plan
+   *  3.5. Project Plan & RAM (Responsibility Assignment Matrix)
+   *  3.6. Communication Plan
 </details>
 
 <details>
@@ -235,13 +234,12 @@ In this part, we prepared 5 Mockups & Scenarios for each type of User: Admin, Co
 ## 3.4. Software Design Documents in UML
 In this stage of the project, we immediately scheduled a meeting since there was a lot of work to do. In the meeting, we distributed our tasks to again teams 2-3 people so that every member could work collaboratively and take part in each part of diagram creation. We firstly decided on the platform that we will use to create diagrams and opted for diagrams.net. Then, we started creating Use case diagrams for each User roles. In this part, Scenarios helped us a lot and facilitated our work. After completing the whole Use case diagram, we switched to designing Class diagram. We collaboratively worked on deciding what each class will have as methods & fields and how they will interact with each other. At the last stage, with the help of both Use Case diagram and Class diagram, each team member prepared Sequence diagrams. Although we designed all of the diagrams for now, it may be necesary to modify some parts of them in later times of the project lifespan. Also, we realized that these diagrams will help us a lot in the implementation part of the project later.
 
-## 3.5. Project Plan
-Project plan hakkında
+## 3.5. Project Plan & RAM (Responsibility Assignment Matrix)
+Project plan is created based on Responsibility Assignment Matrix. Firstly, we created a Google Spreadsheet document and inserted what we have done until now. Then, every group member filled their columns according to the responsibilities that they had since the beginning of the project. Then, we created the project plan to display the responsibilities with timeline. We used ProjectLibre application for creating the project plan. We inserted our weekly tasks, their lifetime, and the person who was responsible for that certain task. We have inserted all the tasks that we are assigned until now.
 
-## 3.6. RAM (Responsibility Assignment Matrix)
-RAM hakkında
+Project plan and RAM are useful for us to see who handled which task clearly. Actually, it would be better if we know about this earlier.
 
-## 3.7. Communication Plan
+## 3.6. Communication Plan
 In the first days of our project, we come together and meet with each other. Then, we started planning the project. We first made a decision about our communication plan. We created a WhatsApp group for instant messaging between group members. Then, we decided to hold our weekly meetings on Wednesday at 19.00 at our university. Lastly, we created a Discord server to use for online meetings and document sharing.
 
 # 4. Evaluation of Tools and Processes
