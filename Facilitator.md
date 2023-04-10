@@ -20,7 +20,7 @@
 
 <ol>
 <li>
-Since Zeynep needs to enter requests from a variety of people, she signed up the system to enter the info she had. She entered her detailed information to be validated by the platform (by automation or by the coordinators).
+Since Zeynep needs to enter requests from a variety of people, she signed up the system to enter the info she had. She entered her detailed information to be validated by the platform (by admins or by the coordinators).
 
 </li>
 <li>
@@ -46,7 +46,7 @@ She was supposed to create requests for the victims in the disaster area. Since 
 # Scenario 
 <ol>
 <li> She reached out to as many people as she could. Also, after a while, the people started to contact Zeynep. </li>
-<li> She first called her family and wanted to learn about their needs. Her family lives in the city center and their house seems fine but they do not want to go inside. While her family informs Zeynep, they did not only convey their need but also their neighbors'. Zeynep entered the info that has types of shelter, clothing, food, medicine requests, and number of people in need. She also had the information of categorization of types like woman-man clothing, baby food. Event though some of the request types were greater than the threshold, she approved it through her family. After all, she was able to enter all information in detail including location.
+<li> She first called her family and wanted to learn about their needs. Her family lives in the city center and their house seems fine but they do not want to go inside. While her family informs Zeynep, they did not only convey their need but also their neighbors'. Zeynep entered the info that has types of shelter, clothing, food, medicine requests, and number of people in need. She also had the information of categorization of types like woman-man clothing, baby food. After all, she was able to enter all information in detail including location.
 <ol>
 
 <li>Coordinators assigned responders to provide resources for their need. </li>
@@ -73,7 +73,6 @@ Coordinator found the medicine and a responder -carrier- to take medicine to the
 The carrier got on his way to take medicine to her grandfather. However, the described road was unusable. The feedback from the carrier was added to the current situation of the request. The status was changed from ‘in progress’ to ‘blocked’ as the help could not be delivered since the road was unusable to the village.
 </li>
 
-<li>Zeynep suggest a new action to a coordinator the repair the road.</li>
 <li>Coordinator assigned resources to make the road usable again and medicine along with other possible help was delivered.
 </li>
 </ol> </li>
