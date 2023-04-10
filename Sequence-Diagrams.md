@@ -16,8 +16,8 @@ Here, you can find a detailed description of the sequence of events and messages
 <p>#5 Coordinator filters the requests by food in a specified location.</p>
 <img src="https://user-images.githubusercontent.com/120525540/230786062-d2a1a6d2-1902-40d2-9151-e9ad4e4a6200.png" width="400"><br>
 
-<p>#6 A user wants to see his/her location.</p>
-<img src="https://user-images.githubusercontent.com/120525540/230786066-86c04cac-d106-48a4-ba25-b790dacae731.png" width="400"><br>
+<p>#6 A user wants to see his/her location. Then, he/she views resources, requests and facilitators on map.</p>
+<img src="https://user-images.githubusercontent.com/42305974/230925182-8ae2489b-1956-4921-89e3-96b05d82de5f.png" width="600"><br>
 
 <p>#7 A victim views a requests and updates it.</p>
 <img src="https://user-images.githubusercontent.com/42305974/230794417-ef0c6a0a-c4d5-4838-a425-827ccc7910ea.png" width="600"><br>
