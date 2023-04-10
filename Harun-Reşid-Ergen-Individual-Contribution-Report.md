@@ -39,7 +39,7 @@ _Issues:_ [#91](https://github.com/bounswe/bounswe2023group1/issues/91) [#95](ht
 _Links:_ [Class Diagrams](https://github.com/bounswe/bounswe2023group1/wiki/Class-Diagrams)
 
 - I detected inconsistencies between mockups, requirements, and use case diagrams. I prepared a report to my team to resolve those inconsistencies. I rewrote 1.2.1 Multi-hazard support.   
-_Issues:_ [#104](https://github.com/bounswe/bounswe2023group1/issues/104) [#62](https://github.com/bounswe/bounswe2023group1/issues/#62)  
+_Issues:_  [#62](https://github.com/bounswe/bounswe2023group1/issues/62) [#88](https://github.com/bounswe/bounswe2023group1/issues/88) [#104](https://github.com/bounswe/bounswe2023group1/issues/104)  
 _Links:_ [System Requirements / Multi-hazard support](https://github.com/bounswe/bounswe2023group1/wiki/Requirements#12-system-requirements)
 
 **Management related significant issues:** [#104](https://github.com/bounswe/bounswe2023group1/issues/104) [#112](https://github.com/bounswe/bounswe2023group1/issues/112) [#116](https://github.com/bounswe/bounswe2023group1/issues/116)  
