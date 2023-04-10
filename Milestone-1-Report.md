@@ -311,7 +311,7 @@ Additional information (optional):
 ***
 Alperen Dağı
 
-[Member: Alperen Dağı's Individual Report](link)
+[Member: Alperen Dağı's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Da%C4%9F%C4%B1's-Individual-Contribution-Report)
 
 Member: Alperen Dağı
 Responsibilities: 
