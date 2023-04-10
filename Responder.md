@@ -51,19 +51,19 @@ Mehmet completed his profile and he also selected what services he can provide (
 
 # Addressed requirements
 <ul>
-<li> 1.1.1.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about resources they can provide to their profiles to be used later. </li>
-<li> 1.1.1.4.2 Everyone who wants to help shall be able to be a responder after providing sufficient information to the system. “Sufficient information” shall consist of standard information such as contact information and information change according to the type of resource(s) that the responder wants to provide. </li>
-<li> 1.1.1.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator </li>
-<li> 1.1.1.4.4 Responders shall be able to comment using the sections on the windows provided for their actions. </li>
-<li> 1.1.1.4.5 Responders shall be able to update statuses of their tasks. The statuses are: not started, in progress, and completed. </li>
-<li> 1.1.1.4.6 Responders shall be able to share their current location information on the map. </li>
-<li> 1.1.1.4.10 Responders shall be able to report a problem during an action. </li>
-<li> 1.1.1.4.11 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for an action in order to track the series of actions.  </li>
-<li> 1.1.1.4.12 Responders shall be able to see their current and previous tasks. If a responder rejects a task, the status of this task will be “rejected” automatically. </li>
-<li> 1.1.1.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.</li>
-<li> 1.1.1.2.10 Coordinators shall be able to view, delete or reply to problems reported by responders. </li>
-<li> 1.1.1.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks. </li>
-<li> 1.1.1.2.12 Coordinators shall be able to add due date information for the tasks they create. If a task is not accomplished by the due date, the coordinator can remove the assignee(s) from the task. </li>
+<li> 1.1.2.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about resources they can provide to their profiles to be used later. </li>
+<li> 1.1.2.4.2 Everyone who wants to help shall be able to be a responder after providing sufficient information to the system. “Sufficient information” shall consist of standard information such as contact information and information change according to the type of resource(s) that the responder wants to provide. </li>
+<li> 1.1.2.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator </li>
+<li> 1.1.2.4.4 Responders shall be able to comment using the sections on the windows provided for their actions. </li>
+<li> 1.1.2.4.5 Responders shall be able to update statuses of their tasks. The statuses are: not started, in progress, and completed. </li>
+<li> 1.1.3. Users shall be able to view the map and share their current location information on the map. </li>
+<li> 1.1.5. Users shall be able to report a warning about current disasters. </li>
+<li> 1.1.2.4.7 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.  </li>
+<li> 1.1.2.4.8 Responders shall be able to see their current and previous tasks. If a responder rejects a task, the status of this task will be “rejected” automatically. </li>
+<li> 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.</li>
+<li> 1.1.2.2.10 Coordinators shall be able to view, delete or reply to reported problems. </li>
+<li> 1.1.2.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks. </li>
+<li> 1.1.2.2.12 Coordinators shall be able to remove the assignee(s) from the task. </li>
 </ul>
 
 # Mockups
