@@ -331,7 +331,7 @@ Additional information (optional):
 ***
 Harun Reşid Ergen
 
-[Member: Harun Reşid Ergen's Individual Report](link)
+[Member: Harun Reşid Ergen's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen-Individual-Contribution-Report)
 
 Member: Harun Reşid Ergen
 Responsibilities: 
