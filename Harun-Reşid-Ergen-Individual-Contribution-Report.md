@@ -1,7 +1,7 @@
 ## Member  
 Harun Reşid Ergen, Group 1 - Disaster Response Platform.
 
-## Responsibilities:
+## Responsibilities
 -	Creating an introduction page for myself.
 -	Researching a GitHub Repository or an API.
 -	Creating initial version of the home page. Keeping the home page up-to-date.
@@ -13,7 +13,7 @@ Harun Reşid Ergen, Group 1 - Disaster Response Platform.
 -	Creating Class Diagram.
 -	Detecting inconsistencies between Mockups, Requirements and Use Case Diagrams.
 
-## Main contributions:
+## Main contributions
 
 - I opened an introduction page on the wiki and introduced myself.  
 _Issues:_ [#15](https://github.com/bounswe/bounswe2023group1/issues/15)  
@@ -43,8 +43,8 @@ _Links:_ [Class Diagrams](https://github.com/bounswe/bounswe2023group1/wiki/Clas
 _Issues:_  [#62](https://github.com/bounswe/bounswe2023group1/issues/62) [#88](https://github.com/bounswe/bounswe2023group1/issues/88) [#104](https://github.com/bounswe/bounswe2023group1/issues/104)  
 _Links:_ [System Requirements / Multi-hazard support](https://github.com/bounswe/bounswe2023group1/wiki/Requirements#12-system-requirements), [User Requirements / 1.1.2](https://github.com/bounswe/bounswe2023group1/wiki/Requirements#11-user-requirements)
 
-## Management related significant issues:  
+## Management related significant issues  
 [#104](https://github.com/bounswe/bounswe2023group1/issues/104) [#112](https://github.com/bounswe/bounswe2023group1/issues/112) [#116](https://github.com/bounswe/bounswe2023group1/issues/116)  
 
-## Additional information:  
+## Additional information  
 I designed 2nd version of the logo.
