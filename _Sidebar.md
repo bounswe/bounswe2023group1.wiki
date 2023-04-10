@@ -52,12 +52,6 @@
             <ul>
                 <li>
                     <details>
-                        <summary>📨 Milestone 1 Deliverables </summary>
-                        <ul>
-                            <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Deliverables">Milestone 1 Deliverables</a></li>
-                        </ul>
-                    </details>
-                    <details>
                         <summary>📈 Milestone 1 Report </summary>
                         <ul>
                             <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report">Milestone 1 Report</a></li>
