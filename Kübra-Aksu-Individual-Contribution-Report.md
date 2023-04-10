@@ -1,50 +1,49 @@
 ## Member  
-Harun Reşid Ergen, Group 1 - Disaster Response Platform.
+Kübra Aksu, Group 1 - Disaster Response Platform.
 
 ## Responsibilities
--	Creating an introduction page for myself.
--	Researching a GitHub Repository or an API.
--	Creating initial version of the home page. Keeping the home page up-to-date.
--	Determining the Event Creation, Action Creation and Action Tracking requirements.
--	Creating Mockup for the Coordinator role.
--	Creating Use Case Diagram of the Facilitator role.
--	Creating Use Case Diagram of the Admin role.
--	General design and revision of the Use Case Diagrams.
--	Creating Class Diagram.
--	Detecting inconsistencies between Mockups, Requirements and Use Case Diagrams.
+-	Issue Management
+Enhanced issue management by creating and editing labels, which streamlined our workflow and made it easier for team members to track progress.
+-	Wiki Content & Documentation
+Improved the clarity and organization of the sidebar help section to facilitate navigation for users.
+Updated the readme help section to ensure users receive accurate and helpful information.
+Refined the home page help section to offer a more user-friendly experience.
+Crafted a personalized introduction page for Kübra Aksu, showcasing her skills and contributions to the project.
+Ensured all team members were represented with appropriate photos on the home page to promote a professional and cohesive group image.
+Revised the introduction page template to enhance its effectiveness and adaptability for future use.
+-	Discussions & Meetings
+Actively participated in and contributed to discussions on requirement elicitation topics, fostering collaboration and shared understanding.
+Engaged in conversations around our 15 March topics, facilitating the exchange of ideas and feedback.
+Played a key role in deciding communication plan suggestions and assisted in documenting the final communication plan to ensure smooth team coordination.
+Helped organize and participated in requirement meetings, fostering a collaborative environment and driving progress.
+Engaged in various topic discussions, contributing valuable insights and ideas.
+-	Requirements & Research
+Developed relevant questions for the requirements page to ensure comprehensive and accurate information gathering.
+Conducted research on Terraform, broadening the team's knowledge and understanding of the tool.
+Collaborated with teammates to share and revise requirements work, ensuring a well-rounded perspective and high-quality results.
+Undertook necessary research to enhance the overall quality of the project, strengthening the foundation for successful implementation.
+-	Mockups, Use Cases & Diagrams
+Expertly crafted and finalized the victim mockup, including both web and mobile versions, reflecting a thoughtful and thorough understanding of user needs.
+Diligently revised the victim's use case to ensure its accuracy and effectiveness.
+Addressed and eliminated inconsistencies in mockups and design artifacts, resulting in a polished and cohesive set of visual representations.
+Enhanced the use case diagram for the coordinator role to accurately depict their responsibilities and interactions with other actors in the system.
+Revised and refined the class diagram to ensure it accurately reflected the structure of the platform and included necessary method parameters and return types.
+Developed detailed sequence diagram scenarios to guide the team through complex interactions and processes.
+-	Demo & External Communication
+Proactively arranged and participated in a demo with Crisis Control's executive director, Vittoria Nicastro, fostering valuable connections and opening opportunities for collaboration.
+-	Milestones & Reports
+Monitored and updated milestone due dates, keeping the team on track and focused on key deliverables.
+Drafted the first version of the Milestone Report 1, incorporating input from the entire team, and added it to the wiki and sidebar.
+-	Meeting Notes
+Documented and uploaded meeting notes 11, providing a valuable resource for team members to reference.
+Documented and uploaded meeting notes 12, ensuring transparency and clear communication within the team.
+-	Issue Tracking & Communication
+Demonstrated exceptional diligence in issue tracking and revisioning, ensuring a well-organized and efficient workflow.
+Prioritized clear and effective communication among team members, fostering a collaborative and productive environment.
 
 ## Main contributions
 
-- I opened an introduction page on the wiki and introduced myself.  
-_Issues:_ [#15](https://github.com/bounswe/bounswe2023group1/issues/15)  
-_Links:_ [Harun Reşid Ergen](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Re%C5%9Fid-Ergen)
-
-- I created the initial version of our wiki's homepage and have been adding new materials to it in a timely manner to keep it up-to-date.  
-_Issues:_ [#10](https://github.com/bounswe/bounswe2023group1/issues/10) [#35](https://github.com/bounswe/bounswe2023group1/issues/35)  [#115](https://github.com/bounswe/bounswe2023group1/issues/115)  
-_Links:_ [Home](https://github.com/bounswe/bounswe2023group1/wiki)
-
-- While working on the first version of the requirements, I wrote Action Creation, Event Creation, and Action Tracking requirements.  
-_Issues:_ [#65](https://github.com/bounswe/bounswe2023group1/issues/65)  
-_Links:_ [System Requirements / Action Creation, Event Creation, Aciton Tracking](https://github.com/bounswe/bounswe2023group1/wiki/Requirements#12-system-requirements)
-
-- I participated in the mockup for the Coordinator actor of our project. I created a Coordinator user profile, pre-requisites, and a scenario. Ilgaz and I worked together as partners on this task. Following that, I identified and resolved any incompatibilities between the Mockup and Requirements.  
-_Issues:_ [#68](https://github.com/bounswe/bounswe2023group1/issues/68)   
-_Links:_ [Coordinator](https://github.com/bounswe/bounswe2023group1/wiki/Coordinator)
-
-- In the Use Case Diagram section of our project, I was responsible for the main design of the diagram. We began by dividing the actors into tasks, and my specific task was to create the use case diagram for the Facilitator actor. However, as the use cases were interconnected, I grouped them into blocks and distributed them among all the actors. Additionally, I also designed the use case diagram for the Admin actor. As the final step, I took charge of revising the Use Case Diagram with the aim of keeping an attractive and appealing design. During this process, I made sure to detect and address any conflicts that arose with the Requirements and Mockups.  
-_Issues:_ [#90](https://github.com/bounswe/bounswe2023group1/issues/90) [#112](https://github.com/bounswe/bounswe2023group1/issues/112) [#114](https://github.com/bounswe/bounswe2023group1/issues/114)  
-_Links:_ [Use Case Diagrams](https://github.com/bounswe/bounswe2023group1/wiki/Use-Case-Diagrams)
-
-- We made a start to make the Class diagrams with Alperen. As Alperen focused on constructing the classes, I took charge of categorizing the relationships between them as either Aggregation, Composition, or Association. Then, I determined whether these relationships were One-to-One, Many-to-One, or Many-to-Many. Finally, I associated the classes with each other.  
-_Issues:_ [#91](https://github.com/bounswe/bounswe2023group1/issues/91) [#95](https://github.com/bounswe/bounswe2023group1/issues/95) [#100](https://github.com/bounswe/bounswe2023group1/issues/100) [#110](https://github.com/bounswe/bounswe2023group1/issues/110)  [#116](https://github.com/bounswe/bounswe2023group1/issues/116)  
-_Links:_ [Class Diagrams](https://github.com/bounswe/bounswe2023group1/wiki/Class-Diagrams)
-
-- I detected inconsistencies between mockups, requirements, and use case diagrams. I prepared a report to my team to resolve those inconsistencies. I rewrote 1.2.1 Multi-hazard support. I made some corrections, additions and deletions in the 1.1.2 subheadings  
-_Issues:_  [#62](https://github.com/bounswe/bounswe2023group1/issues/62) [#88](https://github.com/bounswe/bounswe2023group1/issues/88) [#104](https://github.com/bounswe/bounswe2023group1/issues/104)  
-_Links:_ [System Requirements / Multi-hazard support](https://github.com/bounswe/bounswe2023group1/wiki/Requirements#12-system-requirements), [User Requirements / 1.1.2](https://github.com/bounswe/bounswe2023group1/wiki/Requirements#11-user-requirements)
-
-## Management related significant issues  
-[#104](https://github.com/bounswe/bounswe2023group1/issues/104) [#112](https://github.com/bounswe/bounswe2023group1/issues/112) [#116](https://github.com/bounswe/bounswe2023group1/issues/116)  
-
-## Additional information  
-I designed 2nd version of the logo.
+- Throughout the software development process, I have been passionately involved in various aspects of the project, ranging from issue management and content creation to discussions, research, and diagramming. My commitment to clear communication and meticulous issue tracking has played a vital role in the project's success. My efforts havehelped build a strong foundation for the project, ensuring that all team members are well-informed, engaged, and working together seamlessly.
+- I have also focused on fostering a positive and collaborative environment by actively participating in meetings, providing valuable insights, and supporting my teammates in their work. My contributions to the development of mockups, use cases, and diagrams have been crucial in creating a clear and comprehensive representation of our vision for the project.
+-Additionally, my external communication efforts have led to valuable connections and potential collaborations that could further enhance our project's success. By proactively organizing and participating in a demo with an industry expert, I have helped open new doors for our team.
+- Overall, my dedication to effective communication, issue tracking, and high-quality contributions in various aspects of the project has played a vital role in ensuring the project's success. My ongoing commitment to collaboration and continuous improvement will continue to drive the project forward as we work towards our goals.
