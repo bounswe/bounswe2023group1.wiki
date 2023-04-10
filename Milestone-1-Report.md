@@ -889,6 +889,11 @@ Since Buğra worked in the development in project for a long time he knows the s
 <img width="1253" alt="image" src="https://user-images.githubusercontent.com/85035781/230995610-eefddbb2-fd50-4d93-965e-cfb14e0a7dff.png">
 <img width="1090" alt="image" src="https://user-images.githubusercontent.com/85035781/230995740-5634d17d-c137-4f88-a08f-5f5441416b0b.png">
 <img width="810" alt="image" src="https://user-images.githubusercontent.com/85035781/230995827-9a50abb8-a6ab-44bd-bc20-b5e0679c0ab4.png" height="600">
+<img width="601" alt="image" src="https://user-images.githubusercontent.com/85035781/230998221-e262e398-2907-4cd1-a383-7f8dcfedc5d7.png">
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/85035781/230998313-0c809720-9398-454d-837b-70cf6255df28.png">
+<img width="754" alt="image" src="https://user-images.githubusercontent.com/85035781/230998349-66622e9b-8977-4c55-94eb-36dfcc536246.png">
+<img width="903" alt="image" src="https://user-images.githubusercontent.com/85035781/230998363-7a099862-8b4b-48da-9121-67d6f6b3c5a0.png">
+
 
 </details>
 
