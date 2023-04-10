@@ -140,6 +140,7 @@
     <ul>
       <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research">Main Research Page</a></li>
       <ul>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#numpy">Numpy</a></li>
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#rxjava">RxJava</a></li>
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#mpi4py">mpi4py</a></li>
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#tensorflow">TensorFlow</a></li>
