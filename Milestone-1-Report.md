@@ -888,9 +888,8 @@ Since Buğra worked in the development in project for a long time he knows the s
 <img width="1254" alt="image" src="https://user-images.githubusercontent.com/85035781/230995543-0efd984b-de52-4147-9053-18c6b6eef663.png">
 <img width="1253" alt="image" src="https://user-images.githubusercontent.com/85035781/230995610-eefddbb2-fd50-4d93-965e-cfb14e0a7dff.png">
 <img width="1090" alt="image" src="https://user-images.githubusercontent.com/85035781/230995740-5634d17d-c137-4f88-a08f-5f5441416b0b.png">
-<img width="810" alt="image" src="https://user-images.githubusercontent.com/85035781/230995827-9a50abb8-a6ab-44bd-bc20-b5e0679c0ab4.png" height="600>
+<img width="810" alt="image" src="https://user-images.githubusercontent.com/85035781/230995827-9a50abb8-a6ab-44bd-bc20-b5e0679c0ab4.png" height="600">
 
-</details>
 </details>
 
 <details>
