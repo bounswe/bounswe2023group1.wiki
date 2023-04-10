@@ -34,9 +34,9 @@
     <li><a href="Meeting-9-(28.03.2023)">Meeting 9 (28.03.2023)</a></li>
     <li><a href="Meeting-10-(04.04.2023)">Meeting 10 (04.04.2023)</a></li>
     <li><a href="Meeting 11 (08.04.2023)">Meeting 11 (08.04.2023)</a></li>
+    <li><a href="Meeting 12 (09.04.2023)">Meeting 12 (09.04.2023)</a></li>
   </ul>
 </details>
-
 
 *** 
 ### **_PROJECT PLAN_**
