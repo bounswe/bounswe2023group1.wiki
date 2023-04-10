@@ -27,6 +27,20 @@
 
 6. Ayşe has reliable internet access.
 
+# Addressed Requirements for Coordinator
+* 1.1.2.2.1 Coordinators shall be assigned by admins.
+* 1.1.2.2.2 Coordinators shall be unassigned by admins only.
+* 1.1.2.2.3 Coordinators shall be able to suspend a user if this user is not a coordinator or admin.
+* 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.
+* 1.1.2.2.5 Coordinators shall be able to create tasks consisting of to-do action lists that can be marked as completed by responders, allowing for easy progress tracking of the tasks
+* 1.1.2.2.6 Coordinator shall be able to remove the assignee(s) from the task.
+* 1.1.2.2.7 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.
+* 1.1.2.2.8 Coordinators shall be able to view all user profiles, actions, and information provided by facilitators.
+* 1.1.2.2.9 Coordinators shall be able to view, delete or reply to the requests.
+* 1.1.2.2.10 Coordinators shall be able to share information and update information shared by themselves.
+* 1.1.2.2.11 Coordinators shall be able to delete or update information shared by facilitators.
+* 1.1.2.2.12 Coordinators shall be able to view, delete or reply to reported problems.
+* 1.1.2.2.13 Coordinators shall be able to send requests to the admins.
 
 # Scenario 
 1. Ayşe logs into the Disaster Response Platform and navigates to the dashboard where she can see the list of responders and their resources. 
@@ -42,20 +56,6 @@
 6. After the driver obtains the truck, she creates a path for the driver to take the tents in the collection center in Ankara and send them to the aid center in the disaster area in Elbistan, and gives this task to the truck driver. Instead of assigning these actions to the driver one by one, it creates a to-do list that assigns them all. After the all actions in the to-do list are checked by the driver, as the final stage of the task, the facilitator from the aid center must confirm that the necessary resources have reached the area and that the task has been completed.
 
 7. After the facilitator receives the food and confirms the shipment is complete, the task is tagged as completed.
-
-# Addressed Requirements
-* 1.1.2.2.1 The coordinator role shall only be assigned by admins and other coordinators. However, the approval of at least one of the admins is required if a coordinator wants to assign the coordinator role to a user.
-* 1.1.2.2.2 Coordinators shall be unassigned by admins only.
-* 1.1.2.2.3 Coordinators shall be able to ban a user if this user is not a coordinator or admin.
-* 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.
-* 1.1.2.2.5 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.
-* 1.1.2.2.6 Coordinators shall be able to view all user profiles, actions, calls, and information provided by facilitators.
-* 1.1.2.2.7 Coordinators shall be able to view, delete or reply to the requests of the victims.
-* 1.1.2.2.8 Coordinators shall be able to share information and update information shared by themselves.
-* 1.1.2.2.9 Coordinators shall be able to delete or update information shared by facilitators.
-* 1.1.2.2.10 Coordinators shall be able to view, delete or reply to problems reported by responders.
-* 1.1.2.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks.
-* 1.1.2.2.12 Coordinators shall be able to add due date information for the tasks they create. If a task is not accomplished by the due date, the coordinator can remove the assignee(s) from the task.
 
 # Mockups
 ![coordinator](https://user-images.githubusercontent.com/83069560/228224981-572b395d-c9c6-41a2-b9a4-d0b86488bad7.png)
