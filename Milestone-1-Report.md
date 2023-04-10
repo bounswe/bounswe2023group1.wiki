@@ -62,15 +62,15 @@
 <details>
       <summary>1. Executive Summary</summary>
 
-*  [1.1 Project Description](#project_description)
-*  [1.2 Project Status](#project_status)
-*  [1.3 Plans for the Future](#plans_for_future)
+*  [1.1 Project Description](#project-description)
+*  [1.2 Project Status](#project-status)
+*  [1.3 Plans for the Future](#plans-for-future)
 </details>
 
 <details>
       <summary>2. List and Status of Deliverables</summary>
 
-*  2.1.List and Status of Deliverables
+*  [2.1.List and Status of Deliverables](#list-of-deliverables)
 </details>
 
 <details>
@@ -91,14 +91,14 @@
 <details>
       <summary>4. Evaluation of Tools & Processes</summary>
 
-*  4.1. Tools
+*  [4.1. Evaluation of Tools](#eval-of-tools)
    *  4.1.1 Github
    *  4.1.2 Discord
    *  4.1.3 Whatsapp
    *  4.1.4 Diagrams.net
    *  4.1.5 Figma
    *  4.1.6 Google Docs
-*  4.2. Processes
+*  [4.2. Evaluation of Processes](#eval-of-processes)
    *  4.2.1 Weekly Team Meetings
    *  4.2.2 Customer Meetings
    *  4.2.3 Github Discussions
@@ -137,11 +137,11 @@
 
 # 1. Executive Summary
 
-## 1.1. Project Description
+## <a name="project-description">1.1. Project Description</a>
 
 Our project is Disaster Response Platform. Disasters can strike anywhere, at any time, and the impact can be devastating. Whether it's a forest fire or an earthquake, having the right tools and technology can make all the difference in saving lives and minimizing damage. Our commitment to creating a reliable, user-friendly, and effective software solution is driven by our desire to help those in need during times of crisis. Our platform will be designed with the needs of responders and disaster-affected communities in mind, and we are committed to engaging with these stakeholders throughout the development process to ensure that we are creating a tool that truly meets their needs. Ultimately, our goal is to empower responders with the information and tools they need to help those affected by disasters quickly and effectively.
 
-## 1.2. Project Status
+## <a name="project-status">1.2. Project Status</a>
 
 From the beginning of the project, we are trying our best to prepare a well-documented project repository. At the beginning, all the team members started to use GitHub repository. We firstly created our own wiki pages to provide information about us. Then, we created home page for our project and added all the works that we have done since the beginning of the project to the relevant pages. Also, we inserted relevant links to these pages to the Wiki sidebar. 
 
@@ -159,11 +159,11 @@ With our Mockups & Scenarios, we started to work on 3 kinds of diagrams: Use-cas
 
 As a final task for the Milestone 1, we created RAM (Responsibility Assignment Matrix) and our Project plan. Everyone filled boxes in the RAM table according to their work done until now. In addition, every team member prepared their Individual Project Reports.
 
-## 1.3. Plans for the Future
+## 1.3. <a name="plans-for-future">Plans for the Future</a>
 
 We are highly motivated since the beginning of the project. Since a devastating disaster happened in our country, we felt responsible to do something that can help people in the future disasters. Because of that, we tried hard to do our best until now. And from now on, we will continue to try our bests.
 
-# 2. List and Status of Deliverables
+# 2. <a name="list-of-deliverables">List and Status of Deliverables</a>
 
 <table>
   <thead align="center">
@@ -223,7 +223,7 @@ All deliverables for Milestone 1 have been completed on time, with only minor ad
 
 # 4. Evaluation of Tools and Processes
 
-## 4.1 Tools
+## <a name="eval-of-tools">4.1 Evaluation of Tools</a>
 
 GitHub: We used GitHub for issue tracking, discussions and collaboration on project documents. It has proven to be an effective tool for managing our project.
 
@@ -238,7 +238,7 @@ Google Drive: Used for sharing and collaborating on documents and diagrams. It h
 Figma: It was easy to use and advantageous for collaborative work. We created our mockups and also our design artifacts on Figma.
 These tools and processes have contributed to our project's success thus far, and we will continue to use them as we move forward.
 
-## 4.2 Processes
+## <a name="eval-of-processes">4.2 Evaluation of Processes</a>
 
 ### Project Deliverables
 
