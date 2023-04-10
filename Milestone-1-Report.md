@@ -291,9 +291,9 @@ During meetings, we distribute the tasks that we need to complete that week and 
 
 * [Harun Reşid Ergen's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen-Individual-Contribution-Report)
 
-* [Çağrı Gülbeycan's Individual Report](link)
+* [Çağrı Gülbeycan's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/%C3%87a%C4%9Fr%C4%B1-G%C3%BClbeycan-Individual-Contribution-Report)
 
-* [Volkan Öztürk's Individual Report](link)
+* [Volkan Öztürk's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Volkan-%C3%96zt%C3%BCrk-Individual-Contribution-Report)
 
 * [Cem Sarpkaya's Individual Report](link)
 
