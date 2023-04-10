@@ -70,19 +70,17 @@ Zeynep tracked down all requests -including created by others- that she could, a
 
 # Addressed requirements
 <ul>
-<li> 1.1.1.3.1 Anyone can apply for a facilitator role. </li>
-<li> 1.1.1.3.2 Facilitator role shall require additional verification mechanism.</li>
-<li> 1.1.1.3.3 Facilitator role shall be given by: system by automatic authentication OR coordinator by manual authentication OR admins by manual authentication). </li>
-<li> 1.1.1.3.4 Facilitators shall enter information that encompasses the needs of a single person but also a community. </li>
-<li>1.1.1.3.5 Facilitator should approve & verify the Victim’s requests that are larger than the needs of X many people, to prevent abuse.
-<li> 1.1.1.3.6 Facilitator shall easily update information that are related with current situation & needs of people. The information should be trackable. </li>
-<li> 1.1.1.3.7 Facilitator shall give feedback about any ongoing actions that are sent by the coordinators.
-</li>
-<li> 1.1.1.3.8 Facilitator shall not change any ongoing actions that are sent by the coordinators. </li>
-<li> 1.1.1.3.9 Facilitator shall not assign any actions to the Responders.
- </li>
-<li> 1.1.1.3.9 Facilitator should give suggested actions to the Coordinators. </li>
-
+<li> 1.1.2.3.1 Anyone can apply for a facilitator role. </li>
+<li> 1.1.2.3.2 Facilitator role shall require an additional verification mechanism. </li>
+<li> 1.1.2.3.3 The facilitator role shall be granted through automatic authentication by the system, or through manual authentication by a coordinator or an admin. </li>
+<li> 1.1.2.3.4 Facilitators shall be able to create requests. </li>
+<li> 1.1.2.3.5 Facilitators shall be able to create resources. </li>
+<li> 1.1.2.3.6 Facilitators should be able to view the needs of the victims and include the victims' needs in the facilitators' requests. </li>
+<li> 1.1.2.3.7 Facilitator shall be able to update requests. Updates should be trackable. </li>
+<li> 1.1.2.3.8 Facilitator shall be able to give feedback about any ongoing actions that are sent by the coordinators. </li>
+<li> 1.1.2.3.9 Facilitator should give suggested actions to the Coordinators. </li>
+<li> 1.1.2.3.10 Facilitator should verify action requests that are sent by Responders. </li>
+<li> 1.1.2.3.11 Facilitator shall be able to share information and update information shared by themselves. </li>
 </ul>
 
 # Mockups
