@@ -35,8 +35,7 @@
 # 3.0 Actions:
 <ul>
 `3.1 Accessing the platform:`
-<li> 3.1.1 Naila opens her device and connects to the internet. </li>
-<li> 3.1.2 Naila navigates to the disaster response platform website or opens the application. </li>
+<li> 3.1.1 Naila opens the disaster response platform website or application on her device. </li>
 `3.2 Granting location access:`
 <li> 3.2.1 Naila grants the platform permission to access her location using geolocation technology. </li>
 `3.3 Signing up and multilingual support:`
@@ -50,28 +49,20 @@
 `3.5 Reporting needs:`
 <li> 3.5.1 Naila enters requests for her family and neighbors, including their age, gender, and specific needs such as medications for chronic diseases. </li>
 <li> 3.5.2 Naila also enters that her family owns cows and needs decoys.</li>
-<li> 3.5.3 Naila receives automated notifications from the platform, displaying helpful information such as the closest hospital, pharmacy, food area, and clothing sharing areas. </li>
-`3.6 Editing and history:`
-<li> 3.6.1 Naila edits her entries as needed, such as adding or removing needs and updating information. </li>
-<li> 3.6.2 Naila views the history of an entry to track changes over time. </li>
-`3.7 Reporting needs of others:`
-<li> 3.7.1 Naila states the needs of others who may not be able to access or use the platform. </li>
-<li> 3.7.2 Naila provides as much detail as possible, including gender, age, and specific needs.</li>
-`3.8 Prioritizing urgent needs:`
-<li> 3.8.1 Naila prioritizes urgent needs such as medications for chronic diseases. </li>
-<li> 3.9.1 Naila is able to edit her entries and see the history of an entry by going to the "My Entries" tab and selecting the entry she wishes to edit or view the history of.
- </li>
-<li> 3.10.1 She is able to state the needs of her family and acquaintances by going to the "Needs" tab and selecting the "Add New Need" subtab. She inputs the necessary information such as the type of need, quantity, and urgency level. The platform's multilingual system allows her to state the needs in Arabic, and the semantic matching feature recognizes alternative terms for the same need.
- </li>
-<li> 3.11.1 Naila can view the needs she has previously entered, as well as the needs of her family and acquaintances, in the "My Needs" subtab under the "Needs" tab. This information is helpful for better understanding the types and quantities of needs in the area, and for logistic preparations of facilitators and coordinators.
- </li>
-<li> 3.12.1 In the "Urgent Needs" subtab under the "Needs" tab, Naila can state her or others' need for medication, especially if they have chronic diseases. This information is prioritized and can be quickly addressed by aid organizations in the area.
- </li>
-<li> 3.13.1 Naila can also view the history of her entries and edits by going to the "My Entries" tab and selecting the entry she wishes to view the history of. This feature allows her to keep track of any changes made to her entries over time.
- </li>
-<li> 3.14.1 Finally, Naila can receive notifications from the system that are tailored to her specific needs and location. For example, she may receive a notification when a new aid organization opens in her area, or when a specific need that she has previously stated becomes available.
- </li>
-<li> 3.15.1 Overall, the multilingual disaster response platform provides Naila and her family with the necessary resources and information to help them during this difficult time. By using the mapping feature, Naila is able to locate nearby aid organizations and receive the aid they need. The multilingual system and semantic matching feature ensure that she can state her needs accurately and effectively, and the history and editing features allow her to keep track of any changes made to her entries.
+<li> 3.5.3 Naila prioritizes urgent needs such as medications for chronic diseases. </li>
+`3.6 Notifications and directions:`
+<li> 3.6.1  Naila receives automated notifications from the platform, displaying helpful information such as the closest hospital, pharmacy, food area, and clothing sharing areas. </li>
+<li> 3.6.2 She is also able to receive directions to these locations through the platform. </li>
+`3.7 Editing and history:`
+<li> 3.7.1 Naila can edit her entry as needed, such as updating or removing request, or updating information. </li>
+<li> 3.7.2 She can view the history of an entry to track changes over time. </li>
+`3.8 Reporting needs of others:`
+<li> 3.8.1 Naila states the needs of others who may not be able to access or use the platform by updating her request.</li>
+`3.9 Multilingual support:`
+<li> 3.9.1 The platform is multilingual to accommodate Naila's Arabic language preference.</li>
+<li> 3.9.2 It has a translation feature that allows for semantic matching of needs.</li>
+`Overall`
+<li> Overall, the multilingual disaster response platform provides Naila and her family with the necessary resources and information to help them during this difficult time. By using the mapping feature, Naila is able to locate nearby aid organizations and receive the aid they need. The multilingual system and semantic matching feature ensure that she can state her needs accurately and effectively, and the history and editing features allow her to keep track of any changes made to her entries.
  </li>
 </ul>
 
