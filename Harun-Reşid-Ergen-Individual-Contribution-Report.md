@@ -17,7 +17,11 @@ Harun Reşid Ergen, Group 1 - Disaster Response Platform.
 
 - I opened an introduction page on the wiki and introduced myself.  
 _Issues:_ [#15](https://github.com/bounswe/bounswe2023group1/issues/15)  
-_Links:_ [Harun Reşid Ergen](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Re%C5%9Fid-Ergen)
+_Links:_ [Harun Reşid Ergen](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Re%C5%9Fid-Ergen-)
+
+- I made a research on Python Telegram API and created a section for our Research page.  
+_Issues:_ [#13](https://github.com/bounswe/bounswe2023group1/issues/13)  
+_Links:_ [Python Telegram API](https://github.com/bounswe/bounswe2023group1/wiki/Research#python-telegram-api--)
 
 - I created the initial version of our wiki's homepage and have been adding new materials to it in a timely manner to keep it up-to-date.  
 _Issues:_ [#10](https://github.com/bounswe/bounswe2023group1/issues/10) [#35](https://github.com/bounswe/bounswe2023group1/issues/35)  [#115](https://github.com/bounswe/bounswe2023group1/issues/115)  
