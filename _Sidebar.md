@@ -66,6 +66,7 @@
                     <details>
                         <summary>📃  Individual Contribution Reports </summary>
                         <ul>
+                            <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Dağı's-Individual-Contribution-Report">Alperen Dağı's Individual Contribution Report</a></li>
                             <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report">Kübra Aksu Individual Contribution Report</a></li>
                             <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen-Individual-Contribution-Report">Harun Reşid Ergen Individual Contribution Report</a></li>
                     </details>
