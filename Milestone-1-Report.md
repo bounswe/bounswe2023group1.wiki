@@ -108,16 +108,17 @@
 <details>
       <summary>5. Individual Contribution Reports</summary>
 
-*  5.1. Kübra Aksu's Report
-*  5.2. Furkan Bülbül's Report
-*  5.3. Sezer Çot's Report
-*  5.4. Alperen Dağı's Report
-*  5.5. Ilgaz Er's Report
-*  5.6. Harun Reşid Ergen's Report
-*  5.7. Çağrı Gülbeycan's Report
-*  5.8. Volkan Öztürk's Report
-*  5.9. Cem Sarpkaya's Report
-*  5.10. Muhammet Ali Topcu's Report
+*  [Individual Contribution Reports](#individual-reports)
+   *  5.1. Kübra Aksu's Report
+   *  5.2. Furkan Bülbül's Report
+   *  5.3. Sezer Çot's Report
+   *  5.4. Alperen Dağı's Report
+   *  5.5. Ilgaz Er's Report
+   *  5.6. Harun Reşid Ergen's Report
+   *  5.7. Çağrı Gülbeycan's Report
+   *  5.8. Volkan Öztürk's Report
+   *  5.9. Cem Sarpkaya's Report
+   *  5.10. Muhammet Ali Topcu's Report
 </details>
 
 <details>
@@ -704,7 +705,7 @@ These tools and processes have contributed to our project's success thus far, an
 This section includes Project plan, RAM (responsibility assignment matrix), and Communication plan.
 </details>
 
-### Individual Contribution Reports
+### <a name="individual-reports">Individual Contribution Reports</a>
 ***
 Kübra Aksu
 
