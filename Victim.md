@@ -47,15 +47,13 @@
 <li> 3.4.2 Naila uses the platform's filter feature to display aid organizations in her vicinity. </li>
 <li> 3.4.3 Naila views the types of aid provided by each organization and their contact information. </li>
 `3.5 Reporting needs:`
-<li> 3.5.1 Naila enters requests for her family and neighbors, including their age, gender, and specific needs such as medications for chronic diseases. </li>
-<li> 3.5.2 Naila also enters that her family owns cows and needs decoys.</li>
+<li> 3.5.1 Naila enters request by category feature of request. She can find categories suitable for her family and neighbors vital needs also specific needs such as medications for chronic diseases. </li>
+<li> 3.5.2 Naila also can find categories for the needs of her family cows such as decoys.</li>
 <li> 3.5.3 Naila prioritizes urgent needs such as medications for chronic diseases. </li>
 `3.6 Notifications and directions:`
-<li> 3.6.1  Naila receives automated notifications from the platform, displaying helpful information such as the closest hospital, pharmacy, food area, and clothing sharing areas. </li>
-<li> 3.6.2 She is also able to receive directions to these locations through the platform. </li>
+<li> 3.6.1  Naila receives automated notifications from the platform, displaying helpful information such as the closest hospital, pharmacy, food area, and clothing sharing areas. Especially if there is new facility she should learn and see this information. </li>
 `3.7 Editing and history:`
-<li> 3.7.1 Naila can edit her entry as needed, such as updating or removing request, or updating information. </li>
-<li> 3.7.2 She can view the history of an entry to track changes over time. </li>
+<li> 3.7.1 Naila can edit her entry as needed, such as updating or removing request. </li>
 `3.8 Reporting needs of others:`
 <li> 3.8.1 Naila states the needs of others who may not be able to access or use the platform by updating her request.</li>
 `3.9 Multilingual support:`
