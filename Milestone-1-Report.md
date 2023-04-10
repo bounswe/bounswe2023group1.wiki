@@ -301,7 +301,7 @@ Additional information (optional):
 ***
 Sezer Çot
 
-[Member: Sezer Çot's Individual Report](link)
+[Member: Sezer Çot's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Individual-Contribution-Report-for-Sezer-Çot)
 
 Member: Sezer Çot
 Responsibilities: 
