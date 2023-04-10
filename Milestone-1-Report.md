@@ -159,27 +159,86 @@ With our Mockups & Scenarios, we started to work on 3 kinds of diagrams: Use-cas
 
 As a final task for the Milestone 1, we created RAM (Responsibility Assignment Matrix) and our Project plan. Everyone filled boxes in the RAM table according to their work done until now. In addition, every team member prepared their Individual Project Reports.
 
-### List and Status of Deliverables
+## 1.3. Plans for the Future
 
-1. Project Repository: Updated and well-maintained wiki pages and issue tracking.
-2. Requirements: Software Requirement Specification, Scenarios, and Mockups.
-3. Software Design Documents: UML use case, class, and sequence diagrams.
-4. Project Plan: RAM (Responsibility Assignment Matrix) and Communication Plan.
-5. Milestone Report: This document.
+We are highly motivated since the beginning of the project. Since a devastating disaster happened in our country, we felt responsible to do something that can help people in the future disasters. Because of that, we tried hard to do our best until now. And from now on, we will continue to try our bests.
 
-### Evaluation of Deliverable Status and Impact on Project Plan
+# 2. List and Status of Deliverables
+
+<table>
+  <thead align="center">
+    <tr>
+      <th>Deliverable</a></td>
+      <th>Status</td>
+      <th>Due Date</td>
+    </tr>
+  </thead>
+  <tbody align="center">
+    <tr>
+      <td>Project repository: up to date wiki pages (as usual constant gardening), issue tracking</td>
+      <td>Delivered on time</td>
+      <td>Monday, April 10, 2023, 23:59 PM</td>
+    </tr>
+    <tr>
+      <td>Software Requirement Specification</td>
+      <td>Delivered on time</td>
+      <td>Monday, April 10, 2023, 23:59 PM</td>
+    </tr>
+    <tr>
+      <td>Scenarios, and Mockups</td>
+      <td>Delivered on time</td>
+      <td>Monday, April 10, 2023, 23:59 PM</td>
+    </tr>
+    <tr>
+      <td>Software design documents in UML: Use Case, Class, and Sequence Diagrams</td>
+      <td>Delivered on time</td>
+      <td>Monday, April 10, 2023, 23:59 PM</td>
+    </tr>
+    <tr>
+      <td>Project Plan</td>
+      <td>Delivered on time</td>
+      <td>Monday, April 10, 2023, 23:59 PM</td>
+    </tr>
+    <tr>
+      <td>RAM (Responsibility Assignment Matrix)</td>
+      <td>Delivered on time</td>
+      <td>Monday, April 10, 2023, 23:59 PM</td>
+    </tr>
+    <tr>
+      <td>Communication Plan</td>
+      <td>Delivered on time</td>
+      <td>Monday, April 10, 2023, 23:59 PM</td>
+    </tr>
+    <tr>
+      <td>Milestone Report 1</td>
+      <td>Delivered on time</td>
+      <td>Monday, April 10, 2023, 23:59 PM</td>
+    </tr>
+  </tbody>
+</table>
+
+# 3. Evaluation of Deliverable Status and Impact on Project Plan
 
 All deliverables for Milestone 1 have been completed on time, with only minor adjustments to our initial project plan. The addition of a new feature required some reallocation of resources, but the impact on the project timeline is negligible. The team's ability to adapt to changes and effectively communicate has helped mitigate potential issues.
 
-### Evaluation of Tools and Processes
+# 4. Evaluation of Tools and Processes
 
-Our team utilized various tools and processes to manage the project:
+## 4.1 Tools
 
 GitHub: We used GitHub for issue tracking, discussions and collaboration on project documents. It has proven to be an effective tool for managing our project.
+
 Discord: Our primary communication platform. It has allowed for quick and easy communication among team members and facilitated efficient problem-solving.
+
+Whatsapp: Used mainly for quick & instant messaging with team members, scheduling extra meetings using polls so that it will fit every member.
+
+Diagrams.net: As the name suggests, it is mainly used for creating diagrams. It was an excellent app for creating diagrams and working together with the team members at the same time since it allows co-editing.
+
 Google Drive: Used for sharing and collaborating on documents and diagrams. It has been a useful platform for organizing our files and collaborating in real-time.
+
 Figma: It was easy to use and advantageous for collaborative work. We created our mockups and also our design artifacts on Figma.
 These tools and processes have contributed to our project's success thus far, and we will continue to use them as we move forward.
+
+## 4.2 Processes
 
 ### Project Deliverables
 
