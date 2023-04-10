@@ -2,19 +2,19 @@ Here, you can find a detailed description of the sequence of events and messages
 
 ### Diagrams
 <p>#1 Responder completes an action in a Task and Facilitator verifies the action.</p>
-<img src="https://user-images.githubusercontent.com/120525540/230784492-6a944c0a-d698-4623-8a98-8f34fe159954.png" width="400"><br>
+<img src="https://user-images.githubusercontent.com/120525540/230784492-6a944c0a-d698-4623-8a98-8f34fe159954.png" width="600"><br>
 
 <p>#2 Facilitator combines different requests for aggregation of the requests.</p>
-<img src="https://user-images.githubusercontent.com/120525540/230784573-6c6f7e45-4440-425e-b8e7-281ab397c1a6.png" width="400"><br>
+<img src="https://user-images.githubusercontent.com/120525540/230784573-6c6f7e45-4440-425e-b8e7-281ab397c1a6.png" width="600"><br>
 
 <p>#3 Facilitator creates a request, coordinator creates a task to meet the request and assignee accepts it.</p>
-<img src="https://user-images.githubusercontent.com/120525540/230785945-fba88baa-e6fd-4454-a578-d7c328c87326.png" width="400" height="200"><br>
+<img src="https://user-images.githubusercontent.com/120525540/230785945-fba88baa-e6fd-4454-a578-d7c328c87326.png" width="600" height="200"><br>
 
 <p>#4 A victim creates a requests and displays it.</p>
-<img src="https://user-images.githubusercontent.com/120525540/230786069-d0cbe70d-f653-4f21-9548-a87b01f94e7e.png" width="400"><br>
+<img src="https://user-images.githubusercontent.com/120525540/230786069-d0cbe70d-f653-4f21-9548-a87b01f94e7e.png" width="600"><br>
 
 <p>#5 Coordinator filters the requests by food in a specified location.</p>
-<img src="https://user-images.githubusercontent.com/120525540/230786062-d2a1a6d2-1902-40d2-9151-e9ad4e4a6200.png" width="400"><br>
+<img src="https://user-images.githubusercontent.com/120525540/230786062-d2a1a6d2-1902-40d2-9151-e9ad4e4a6200.png" width="600"><br>
 
 <p>#6 A user wants to see his/her location. Then, he/she views resources, requests and facilitators on map.</p>
 <img src="https://user-images.githubusercontent.com/42305974/230925182-8ae2489b-1956-4921-89e3-96b05d82de5f.png" width="600"><br>
