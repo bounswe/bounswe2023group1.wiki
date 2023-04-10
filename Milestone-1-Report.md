@@ -952,6 +952,11 @@ Since Buğra worked in the development in project for a long time he knows the s
 </details>
 
 <details>
+  <summary><h3> Project Plan </summary>
+
+</details>
+
+<details>
   <summary><h3> RAM (Responsibility Assignment Matrix) </summary>
 
 |                 | Kübra Aksu | Furkan Bülbül | Sezer Çot | Alperen Dağı | Ilgaz Er | Harun Reşid Ergen | Çağrı Gülbeycan | Volkan Öztürk | Cem Sarpkaya | Muhammet Ali Topcu |
