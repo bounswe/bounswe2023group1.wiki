@@ -76,7 +76,7 @@
 <details>
       <summary>3. Evaluation of Deliverables & Its Impact on Project Plan</summary>
 
-*  3.1. Project Repository
+*  3.1. Project GitHub Repository
 *  3.2. Requirements
 *  3.3. Scenarios and Mockups
 *  3.4. Software Design Documents in UML
@@ -220,7 +220,13 @@ We are highly motivated since the beginning of the project. Since a devastating 
 
 # 3. Evaluation of Deliverable Status and Impact on Project Plan
 
-All deliverables for Milestone 1 have been completed on time, with only minor adjustments to our initial project plan. The addition of a new feature required some reallocation of resources, but the impact on the project timeline is negligible. The team's ability to adapt to changes and effectively communicate has helped mitigate potential issues.
+All deliverables for Milestone 1 have been completed on time, with only minor adjustments to our initial project plan. The addition of a new feature required some reallocation of resources, but the impact on the project timeline is negligible. The team's ability to adapt to changes and effectively communicate has helped mitigate potential issues. Also, completing each weekly tasks on time was helpful for us to process smoothly until now.
+
+## 3.1. Project GitHub Repository 
+Through the planning, design and implementation of the project, we will mainly use GitHub repository. Our repository welcomes users with README.md which includes information about the project, about the course and team members. Most of the information about the project such as templates, deliverables, reports, plans, designs can be found in our wiki page. We have created more than 40 pages to keep information properly. In addition, we used GitHub issues for work distributions and discussions for discuss certain confusions.
+
+## 3.2. Requirements
+Requirements were the essential part of the project. We elicitated requirements while meeting with our customers and these requirements laid the foundation of our project. Requirements are divided into two main parts: functional and nonfunctional. Functional requirements were related to mostly how will specific part of the system act. On the other hand, nonfunctional requirements defined how the system will provide in general. As time went by, when creating Use case diagrams, we discovered some points that need to be clarified and we reached solutions by discussing in our weekly meetings. Being on the same page with our customers are so important so that we could provide exactly what they want from us. Also, it was important for us to be on the same page among our team members. So, we tried to distribute each weekly task in a way that every member deals with a sub-type of functional requirements.
 
 # 4. Evaluation of Tools and Processes
 
