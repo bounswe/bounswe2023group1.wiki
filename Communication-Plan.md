@@ -1,6 +1,8 @@
 | Platform | Purpose(s) | Time | Participants |
 | :------- | :--------- | :--- | :----------- |
-|Face to Face|Weekly Meeting|Wednesdays at 20.00|All Group Members|
+|Face to Face|Weekly Meeting|Wednesdays at 19.00|All Group Members|
+|Discord|Online Extra Meetings & Document Sharing|Any time|All Group Members|
+|Whatsapp|Instant messaging & Decision making|Any time|All Group Members|
 
 ***
 
