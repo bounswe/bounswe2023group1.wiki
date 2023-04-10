@@ -93,6 +93,14 @@
   </ul>
 </details>
 
+<details>
+<summary>
+       <h2>📃  Individual Contribution Reports </h2>
+</summary>
+<ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report">Kübra Aksu Individual Contribution Report</a></li>
+  </ul>
+</details>
 
 <details>
 <summary>
