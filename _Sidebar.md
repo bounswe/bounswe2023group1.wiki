@@ -72,6 +72,7 @@
                             <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen-Individual-Contribution-Report">Harun Reşid Ergen Individual Contribution Report</a></li>
                             <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu-Individual-Contribution-Report">Muhammet Ali Topcu Individual Contribution Report</a></li>
                             <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Ilgaz-Er-Topcu-Individual-Contribution-Report">Ilgaz Er Individual Contribution Report</a></li>
+<li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Çağrı-Gülbeycan-Individual-Contribution-Report">Çağrı Gülbeycan Individual Contribution Report</a></li>
                     </details>
         </details>
     </li>
