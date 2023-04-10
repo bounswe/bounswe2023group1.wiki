@@ -705,7 +705,7 @@ This section includes Project plan, RAM (responsibility assignment matrix), and 
 </details>
 
 ### Individual Contribution Reports
-
+***
 Kübra Aksu
 
 [Member: Kübra Aksu's Individual Report](link)
@@ -715,7 +715,7 @@ Responsibilities:
 Main contributions: 
 Management related significant issues: 
 Additional information (optional): 
-
+***
 Furkan Bülbül
 
 [Member: Furkan Bülbül's Individual Report](link)
@@ -725,7 +725,7 @@ Responsibilities:
 Main contributions: 
 Management related significant issues: 
 Additional information (optional): 
-
+***
 Sezer Çot
 
 [Member: Sezer Çot's Individual Report](link)
@@ -735,7 +735,7 @@ Responsibilities:
 Main contributions: 
 Management related significant issues: 
 Additional information (optional): 
-
+***
 Alperen Dağı
 
 [Member: Alperen Dağı's Individual Report](link)
@@ -745,7 +745,7 @@ Responsibilities:
 Main contributions: 
 Management related significant issues: 
 Additional information (optional): 
-
+***
 Ilgaz Er
 
 [Member: Ilgaz Er's Individual Report](link)
@@ -755,7 +755,7 @@ Responsibilities:
 Main contributions: 
 Management related significant issues:
 Additional information (optional): 
-
+***
 Harun Reşid Ergen
 
 [Member: Harun Reşid Ergen's Individual Report](link)
@@ -765,7 +765,7 @@ Responsibilities:
 Main contributions: 
 Management related significant issues: 
 Additional information (optional): 
-
+***
 Çağrı Gülbeycan
 
 [Member: Çağrı Gülbeycan's Individual Report](link)
@@ -775,7 +775,7 @@ Responsibilities:
 Main contributions: 
 Management related significant issues: 
 Additional information (optional): 
-
+***
 Volkan Öztürk
 
 [Member: Volkan Öztürk's Individual Report](link)
@@ -785,7 +785,7 @@ Responsibilities:
 Main contributions: 
 Management related significant issues: 
 Additional information (optional): 
-
+***
 Muhammet Ali Topcu
 
 [Member: Muhammet Ali Topcu's Individual Report](link)
