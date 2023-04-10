@@ -40,23 +40,35 @@
 *** 
 ### **_PROJECT PLAN_**
 
-
 <details>
 <summary>
-       <h4>📈 Milestone Deliverables </h4>
+       <h4>📍 Milestones </h4>
 </summary>
 <ul>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report">Milestone 1 Report</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Deliverables">Deliverables</a></li>
-  </ul>
-</details>
-
-<details>
-<summary>
-       <h4>📃  Individual Contribution Reports </h4>
-</summary>
-<ul>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report">Kübra Aksu Individual Contribution Report</a></li>
+    <li>
+        <details>
+            <summary>❗ Milestone 1 </summary>
+            <ul>
+                <li>
+                    <details>
+                        <summary>📨 Milestone 1 Deliverables </summary>
+                        <ul>
+                            <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Deliverables">Milestone 1 Deliverables</a></li>
+                        </ul>
+                    </details>
+                    <details>
+                        <summary>📈 Milestone 1 Report </summary>
+                        <ul>
+                            <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report">Milestone 1 Report</a></li>
+                        </ul>
+                    </details>
+                    <details>
+                        <summary>📃  Individual Contribution Reports </summary>
+                        <ul>
+                            <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report">Kübra Aksu Individual Contribution Report</a></li>
+                    </details>
+        </details>
+    </li>
   </ul>
 </details>
 
