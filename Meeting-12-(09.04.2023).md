@@ -36,7 +36,7 @@ Missing and has to be done: Category enum sub titles need to be edited. Every ca
 ## Action Items
 
 | # | Details | Assignee(s) | Issue
-| -- | -- | -- | -- | -- | -- |
+| -- | -- | -- | -- | 
 | 1 | Class Diagram Update | Kübra Aksu | #link |
 | 1 | Class Diagram Update | Alperen Dağı | #link |
 | 1 | Class Diagram Update | Furkan Bülbül | #link |
