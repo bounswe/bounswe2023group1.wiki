@@ -58,7 +58,7 @@ On this Wiki, you will find information about our project's team members, meetin
     </tr>
     <tr>
     <tr>
-      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Muhammed-Ali-Topcu">Muhammed Ali Topcu</a></td>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu">Muhammet Ali Topcu</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Volkan-Öztürk">Volkan Öztürk</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Ilgaz-Er">Ilgaz Er</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül">Furkan Bülbül</a></td>
