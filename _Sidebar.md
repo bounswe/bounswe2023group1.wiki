@@ -2,7 +2,7 @@
 
 <details>
   <summary>
-    <h2>👥 Team Members</h2>
+    <h4>👥 Team Members</h4>
   </summary>
   <ul>
     <li><a href="Alperen-Dağı">Alperen Dağı</a></li>
@@ -20,7 +20,7 @@
 
 <details>
   <summary>
-    <h2>📅 Meetings</h2>
+    <h4>📅 Meetings</h4>
   </summary>
   <ul>
     <li><a href="Meeting-1-(05.03.2023)">Meeting 1 (05.03.2023)</a></li>
@@ -38,7 +38,7 @@
 
 <details>
 <summary>
-       <h2> 🛣Weekly tracking</h2>
+       <h4> 🛣Weekly tracking</h4>
 </summary>
 <ul>
 <li><a href="https://github.com/bounswe/bounswe2023group1/milestone/4">Diagrams</a></li>
@@ -50,7 +50,7 @@
 
 <details>
 <summary>
-       <h2>📋 Requirements</h2>
+       <h4>📋 Requirements</h4>
 </summary>
 <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements">Requirements</a></li>
@@ -61,7 +61,7 @@
 </details>
 <details>
 <summary>
-       <h2>🎥 Mockups & User Scenarios</h2>
+       <h4>🎥 Mockups & User Scenarios</h4>
 </summary>
 <ul>
     <li><a href="https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl">Mockups on Figma</a></li>
@@ -75,7 +75,7 @@
 
 <details>
 <summary>
-       <h2>📊 Diagrams </h2>
+       <h4>📊 Diagrams </h4>
 </summary>
 <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Use-Case-Diagrams">Use Case Diagrams</a></li>
@@ -86,7 +86,7 @@
 
 <details>
 <summary>
-       <h2>📈 Milestone Deliverables </h2>
+       <h4>📈 Milestone Deliverables </h4>
 </summary>
 <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report">Milestone 1 Report</a></li>
@@ -95,7 +95,7 @@
 
 <details>
 <summary>
-       <h2>📃  Individual Contribution Reports </h2>
+       <h4>📃  Individual Contribution Reports </h4>
 </summary>
 <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report">Kübra Aksu Individual Contribution Report</a></li>
@@ -104,7 +104,7 @@
 
 <details>
 <summary>
-       <h2>☎️  Communication Plan</h2>
+       <h4>☎️  Communication Plan</h4>
 </summary>
 <ul>
 <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Communication-Plan">Communication Plan</a></li>
@@ -113,7 +113,7 @@
 
 <details>
     <summary>
-       <h2>🔎  Research</summary></h2>
+       <h4>🔎  Research</summary></h4>
     <ul>
       <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research">Main Research Page</a></li>
       <ul>
@@ -131,7 +131,7 @@
 
 <details>
   <summary>
-    <h2>📓 Templates</h2>
+    <h4>📒 Templates</h4>
   </summary>
   <ul>
     <li><a href="Personal-Information-Page-Template">Personal Information Page Template</a></li>
