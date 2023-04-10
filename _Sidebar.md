@@ -36,16 +36,28 @@
   </ul>
 </details>
 
+
+*** 
+### PROJECT PLAN
+
+
 <details>
 <summary>
-       <h4>🛂 Weekly Milestones for Tracking</h4>
+       <h4>📈 Milestone Deliverables </h4>
 </summary>
 <ul>
-<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/4">Diagrams</a></li>
-<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/3">MOCK-UP</a></li>
-<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/2">Requirement Elicitation</a></li>
-<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/1">Who We Are</a></li>
-</ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report">Milestone 1 Report</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Deliverables">Deliverables</a></li>
+  </ul>
+</details>
+
+<details>
+<summary>
+       <h4>📃  Individual Contribution Reports </h4>
+</summary>
+<ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report">Kübra Aksu Individual Contribution Report</a></li>
+  </ul>
 </details>
 
 <details>
@@ -84,23 +96,17 @@
   </ul>
 </details>
 
-<details>
-<summary>
-       <h4>📈 Milestone Deliverables </h4>
-</summary>
-<ul>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report">Milestone 1 Report</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Deliverables">Deliverables</a></li>
-  </ul>
-</details>
 
 <details>
 <summary>
-       <h4>📃  Individual Contribution Reports </h4>
+       <h4>🛂 Weekly Milestones for Tracking</h4>
 </summary>
 <ul>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report">Kübra Aksu Individual Contribution Report</a></li>
-  </ul>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/4">Diagrams</a></li>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/3">MOCK-UP</a></li>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/2">Requirement Elicitation</a></li>
+<li><a href="https://github.com/bounswe/bounswe2023group1/milestone/1">Who We Are</a></li>
+</ul>
 </details>
 
 <details>
@@ -111,6 +117,8 @@
 <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Communication-Plan">Communication Plan</a></li>
 </ul>
 </details>
+
+***
 
 <details>
     <summary>
