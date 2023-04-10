@@ -954,6 +954,26 @@ Since Buğra worked in the development in project for a long time he knows the s
 <details>
   <summary><h3> Project Plan </summary>
 
+![352-Group1-ProjectPlan-01](https://user-images.githubusercontent.com/42305974/230995376-1a1226d9-6141-4adb-bfca-526d47860528.png)
+![352-Group1-ProjectPlan-02](https://user-images.githubusercontent.com/42305974/230995395-86929c2d-4516-442b-bf0e-62bf29426be0.png)
+![352-Group1-ProjectPlan-03](https://user-images.githubusercontent.com/42305974/230995415-e264e074-7d5b-4566-87df-49b16f0c98bd.png)
+![352-Group1-ProjectPlan-04](https://user-images.githubusercontent.com/42305974/230995422-70b01385-1eec-4ae7-8e19-b4212eaac6a9.png)
+![352-Group1-ProjectPlan-05](https://user-images.githubusercontent.com/42305974/230995434-ef60b588-6ab6-430a-a16e-32d62b14561f.png)
+![352-Group1-ProjectPlan-06](https://user-images.githubusercontent.com/42305974/230995441-041c64a5-e852-4449-977d-7e6dc2e5d5b0.png)
+![352-Group1-ProjectPlan-07](https://user-images.githubusercontent.com/42305974/230995500-dc2728b2-294e-4546-b58d-403df810b166.png)
+![352-Group1-ProjectPlan-08](https://user-images.githubusercontent.com/42305974/230995504-30bc0031-958e-49dd-9956-47189724bb77.png)
+![352-Group1-ProjectPlan-09](https://user-images.githubusercontent.com/42305974/230995514-f7f3bf75-f19d-4498-91b8-f0747a95b655.png)
+![352-Group1-ProjectPlan-10](https://user-images.githubusercontent.com/42305974/230995519-e5a5133e-74d8-4d3d-b533-60c7cc12ca1c.png)
+![352-Group1-ProjectPlan-11](https://user-images.githubusercontent.com/42305974/230995535-0d09e4f7-838f-475f-a7ab-a1e55a58823b.png)
+![352-Group1-ProjectPlan-12](https://user-images.githubusercontent.com/42305974/230995568-0f6282a3-7dcf-4561-8a33-3b6540bc4faa.png)
+![352-Group1-ProjectPlan-13](https://user-images.githubusercontent.com/42305974/230995584-934097c7-4cf7-4a78-8201-fb6c2e969c9f.png)
+![352-Group1-ProjectPlan-14](https://user-images.githubusercontent.com/42305974/230995594-dc25e263-2aa9-4005-ba5e-774770f6c51f.png)
+![352-Group1-ProjectPlan-15](https://user-images.githubusercontent.com/42305974/230995602-187f1a98-c4b2-4b65-8766-5b8be6d679c4.png)
+![352-Group1-ProjectPlan-16](https://user-images.githubusercontent.com/42305974/230995611-84a6b396-167a-4855-a891-d901b14f7e15.png)
+![352-Group1-ProjectPlan-17](https://user-images.githubusercontent.com/42305974/230995626-357dabc4-7766-4399-a59b-14df5d21da32.png)
+![352-Group1-ProjectPlan-18](https://user-images.githubusercontent.com/42305974/230995642-8a834bb6-fad8-4a44-89b7-e034b15611bf.png)
+![352-Group1-ProjectPlan-19](https://user-images.githubusercontent.com/42305974/230995657-41ee1953-f75e-455f-ad80-15a91d81d56a.png)
+![352-Group1-ProjectPlan-20](https://user-images.githubusercontent.com/42305974/230995668-5b9c2c05-9fcc-42cf-a6f0-7ff1a5eb0ea2.png)
 </details>
 
 <details>
