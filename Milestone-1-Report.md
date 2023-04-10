@@ -62,9 +62,9 @@
 <details>
       <summary>1. Executive Summary</summary>
 
-*  1.1 Project Description
-*  1.2 Project Status
-*  1.3 Plans for the Future
+*  [1.1 Project Description](#project_description)
+*  [1.2 Project Status](#project_status)
+*  [1.3 Plans for the Future](#plans_for_future)
 </details>
 
 <details>
