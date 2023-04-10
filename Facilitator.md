@@ -21,27 +21,23 @@
 <ol>
 <li>
 Since Zeynep needs to enter requests from a variety of people, she signed up the system to enter the info she had. She entered her detailed information to be validated by the platform (by admins or by the coordinators).
-
 </li>
 <li>
 She was supposed to create requests for the victims in the disaster area. Since the coordinators should allocate effort to meet exact needs in the area, she entered the detailed request including the type, location, number of people in need, categorization of material if needed.
 </li>
 </ol>
 
-# Addressed requirements
-<ul>
-<li> 1.1.2.3.1 Anyone can apply for a facilitator role. </li>
-<li> 1.1.2.3.2 Facilitator role shall require an additional verification mechanism. </li>
-<li> 1.1.2.3.3 The facilitator role shall be granted through automatic authentication by the system, or through manual authentication by a coordinator or an admin. </li>
-<li> 1.1.2.3.4 Facilitators shall be able to create requests. </li>
-<li> 1.1.2.3.5 Facilitators shall be able to create resources. </li>
-<li> 1.1.2.3.6 Facilitators should be able to view the needs of the victims and include the victims' needs in the facilitators' requests. </li>
-<li> 1.1.2.3.7 Facilitator shall be able to update requests. Updates should be trackable. </li>
-<li> 1.1.2.3.8 Facilitator shall be able to give feedback about any ongoing actions that are sent by the coordinators. </li>
-<li> 1.1.2.3.9 Facilitator should give suggested actions to the Coordinators. </li>
-<li> 1.1.2.3.10 Facilitator should verify action requests that are sent by Responders. </li>
-<li> 1.1.2.3.11 Facilitator shall be able to share information and update information shared by themselves. </li>
-</ul>
+# Addressed Requirements for Facilitator
+* 1.1.2.3.1 Responders and victims can apply for a facilitator role.
+* 1.1.2.3.2 Facilitator role shall require an additional verification mechanism.
+* 1.1.2.3.3 The facilitator role shall be granted through automatic authentication by the system, or through manual authentication by a coordinator or an admin.
+* 1.1.2.3.4 Facilitators shall be able to create requests.
+* 1.1.2.3.5 Facilitators shall be able to create resources.
+* 1.1.2.3.6 Facilitators should be able to view the needs of the victims and include the victims' needs in the facilitators' requests.
+* 1.1.2.3.7 Facilitator shall be able to update requests. Updates should be trackable.
+* 1.1.2.3.8 Facilitator shall be able to give feedback about any ongoing actions that are sent by the coordinators.
+* 1.1.2.3.9 Facilitators should verify action requests that are sent by responders.
+* 1.1.2.3.10 Facilitators shall be able to share information and update information shared by themselves.
 
 # Scenario 
 <ol>
