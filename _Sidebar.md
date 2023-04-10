@@ -90,6 +90,7 @@
 </summary>
 <ul>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report">Milestone 1 Report</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Deliverables">Deliverables</a></li>
   </ul>
 </details>
 
