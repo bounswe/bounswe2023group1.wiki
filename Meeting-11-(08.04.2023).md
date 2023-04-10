@@ -12,16 +12,16 @@
 
 👥 Attendees:
 
-- [] Alperen Dağı
-- [] Çağrı Gülbeycan
+- [ ] Alperen Dağı
+- [ ] Çağrı Gülbeycan
 - [x] Furkan Bülbül
 - [x] Cem Sarpkaya
 - [x] Ilgaz Er
 - [x] Kübra Aksu
-- [] Muhammet Ali Topcu
-- [] Sezer Çot
+- [ ] Muhammet Ali Topcu
+- [ ] Sezer Çot
 - [x] Volkan Öztürk
-- [] Harun Reşid Ergen
+- [ ] Harun Reşid Ergen
 
 ## Agenda
 Milestone Deficiencies
