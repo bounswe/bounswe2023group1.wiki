@@ -38,7 +38,7 @@
 
 <details>
 <summary>
-       <h4> 🛣Weekly Milestones for Tracking</h4>
+       <h4>🛂 Weekly Milestones for Tracking</h4>
 </summary>
 <ul>
 <li><a href="https://github.com/bounswe/bounswe2023group1/milestone/4">Diagrams</a></li>
