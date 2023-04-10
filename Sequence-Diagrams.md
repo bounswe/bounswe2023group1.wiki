@@ -45,9 +45,9 @@ Here, you can find a detailed description of the sequence of events and messages
 <img src="https://user-images.githubusercontent.com/85035781/230798947-266b3d0e-2208-4e4c-a454-3c3463a9a100.png""
  width="600"><br>
 
-
-
 <p>#15 A coordinator makes an info public.</p>
 <img width="600" src="https://user-images.githubusercontent.com/85035781/230796956-b986a2d1-bce8-49a8-af02-1d5dab6ebf0a.png"><br>
 
+<p>#16 A coordinator creates an action, sets its start and end locations and displays the path.</p>
+<img width="600" src="https://user-images.githubusercontent.com/42305974/230932159-f3bc662f-11d5-425e-b921-17ba30aeb35d.png"><br>
 
