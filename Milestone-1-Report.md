@@ -76,16 +76,17 @@
 <details>
       <summary>3. Evaluation of Deliverables & Its Impact on Project Plan</summary>
 
-*  3.1. Project GitHub Repository
-*  3.2. Requirements
-*  3.3. Scenarios and Mockups
-*  3.4. Software Design Documents in UML
-   *  3.4.1 Use Case Diagrams
-   *  3.4.2 Class Diagrams
-   *  3.4.3 Sequence Diagrams
-*  3.5. Project Plan
-*  3.6. RAM (Responsibility Assignment Matrix)
-*  3.7. Communication Plan
+*  [Evaluation of Deliverables & Its Impact on Project Plan](#eval-of-deliverables)
+   *  3.1. Project GitHub Repository
+   *  3.2. Requirements
+   *  3.3. Scenarios and Mockups
+   *  3.4. Software Design Documents in UML
+      *  3.4.1 Use Case Diagrams
+      *  3.4.2 Class Diagrams
+      *  3.4.3 Sequence Diagrams
+   *  3.5. Project Plan
+   *  3.6. RAM (Responsibility Assignment Matrix)
+   *  3.7. Communication Plan
 </details>
 
 <details>
@@ -218,7 +219,7 @@ We are highly motivated since the beginning of the project. Since a devastating 
   </tbody>
 </table>
 
-# 3. Evaluation of Deliverable Status and Impact on Project Plan
+# <a name="eval-of-deliverables">3. Evaluation of Deliverable Status and Impact on Project Plan</a>
 
 All deliverables for Milestone 1 have been completed on time, with only minor adjustments to our initial project plan. The addition of a new feature required some reallocation of resources, but the impact on the project timeline is negligible. The team's ability to adapt to changes and effectively communicate has helped mitigate potential issues. Also, completing each weekly tasks on time was helpful for us to process smoothly until now.
 
