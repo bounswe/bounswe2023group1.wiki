@@ -341,7 +341,7 @@ Additional information (optional):
 ***
 Çağrı Gülbeycan
 
-[Member: Çağrı Gülbeycan's Individual Report](link)
+[Member: Çağrı Gülbeycan's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Çağrı-Gülbeycan-Individual-Contribution-Report)
 
 Member: Çağrı Gülbeycan
 Responsibilities: 
