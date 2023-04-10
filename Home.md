@@ -126,6 +126,7 @@ On this Wiki, you will find information about our project's team members, meetin
 <details>
     <summary><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research">Research page</a></summary>
     <ul>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#numpy">Numpy</a></li>
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#rxjava">RxJava</a></li>
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#mpi4py">mpi4py</a></li>
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Research#tensorflow">TensorFlow</a></li>
