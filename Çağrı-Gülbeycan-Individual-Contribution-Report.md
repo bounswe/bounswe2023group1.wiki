@@ -58,7 +58,7 @@ I made mainly the the following contributions:
 
 
 - In the Sequence Diagram section of our project, Ali and I worked collaboratively. We were responsible for creating Sequence Diagrams of Victim role and some other sequence diagrams. We divided the work that needed to be done and worked separately. Then, we revisioned our work together and completed the diagrams.  
-_Issues:_ [#140](https://github.com/bounswe/bounswe2023group1/issues/140) [#142](https://github.com/bounswe/bounswe2023group1/issues/142)  
+_Issues:_ [#140](https://github.com/bounswe/bounswe2023group1/issues/140) [#142](https://github.com/bounswe/bounswe2023group1/issues/142) [#143](https://github.com/bounswe/bounswe2023group1/issues/143)  
 _Links:_ [Sequence Diagrams](https://github.com/bounswe/bounswe2023group1/wiki/Sequence-Diagrams)  
 **Management related significant issues:**  
 [#98](https://github.com/bounswe/bounswe2023group1/issues/98)  
