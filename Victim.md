@@ -17,10 +17,11 @@
 <li> Naila has access to the disaster response platform website or application. </li>
 </ol>
 
-# Adressed Victim Requirements
-<li> 1.1.2.1.1 Naila shall be able to give information about the current situation, including her family's primary needs. </li>
-<li> 1.1.2.1.2 Naila shall be able to see important locations, such as help centers and soup kitchens, on a map. </li>
-<li> 1.1.2.1.3 Naila shall be able to receive notifications and directions whenever any kind of help is available for her and her family. </li>
+# Adressed Requirements for Victim
+* 1.1.2.1.1 Everyone shall be able to be a victim after providing sufficient information to the system.
+* 1.1.2.1.2 Victim shall be able to give information about the current situation (primarily his/her needs.)
+* 1.1.2.1.3 Victim shall be able to see important locations. (Help centers, soup kitchens etc.)
+* 1.1.2.1.4 Victim shall be able to get notifications and directions whenever any kind of help is available for him/her.
 
 # Scenario
 <ol>
