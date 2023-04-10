@@ -30,6 +30,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 | 2 | 2023/03/28 | Adding initial glossary | 0.2 | [73](https://github.com/bounswe/bounswe2023group1/issues/73) |
 | 3 | 2023/04/02 | Adding user role: admin | 0.2.1 | [66](https://github.com/bounswe/bounswe2023group1/issues/66) |
 | 4 | 2023/04/08 | Eliminating conflicts in requirements and formalizing according to SRS, Glossary revision | 0.2.2 | [79](https://github.com/bounswe/bounswe2023group1/issues/79) [88](https://github.com/bounswe/bounswe2023group1/issues/88) [113](https://github.com/bounswe/bounswe2023group1/issues/113) |
+| 5 | 2023/04/10 | Resolving inconsistencies between mockups, use case diagrams and requirements. | 0.2.3 |[104](https://github.com/bounswe/bounswe2023group1/issues/104)|
 
 ## Glossary
 
@@ -72,26 +73,28 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 - 1.1.2 Users shall have at least one of the roles below:
 
   - 1.1.2.1 Victim
-    > - 1.1.2.1.1 Victim shall be able to give information about the current situation (primarily his/her needs.)
-    > - 1.1.2.1.2 Victim shall be able to see important locations. (Help centers, soup kitchens etc.)
-    > - 1.1.2.1.3 Victim shall be able to get notifications & directions whenever any kind of help is available for him/her.
+     > - 1.1.2.1.1 Everyone shall be able to be a victim after providing sufficient information to the system. 
+     > - 1.1.2.1.2 Victim shall be able to give information about the current situation (primarily his/her needs.)
+     > - 1.1.2.1.3 Victim shall be able to see important locations. (Help centers, soup kitchens etc.)
+     > - 1.1.2.1.4 Victim shall be able to get notifications and directions whenever any kind of help is available for him/her.
 
   - 1.1.2.2 Coordinator
-    > - 1.1.2.2.1 Coordinators shall be assigned by admins.
+     > - 1.1.2.2.1 Coordinators shall be assigned by admins.
     > - 1.1.2.2.2 Coordinators shall be unassigned by admins only.
     > - 1.1.2.2.3 Coordinators shall be able to suspend a user if this user is not a coordinator or admin.
     > - 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.
-    > - 1.1.2.2.5 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.  
-    > - 1.1.2.2.6 Coordinators shall be able to view all user profiles, actions, and information provided by facilitators.
-    > - 1.1.2.2.7 Coordinators shall be able to view, delete or reply to the requests.
-    > - 1.1.2.2.8 Coordinators shall be able to share information and update information shared by themselves.
-    > - 1.1.2.2.9 Coordinators shall be able to delete or update information shared by facilitators.
-    > - 1.1.2.2.10 Coordinators shall be able to view, delete or reply to reported problems.
-    > - 1.1.2.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks.
-    > - 1.1.2.2.12 Coordinators shall be able to remove the assignee(s) from the task.
+    > - 1.1.2.2.5 Coordinators shall be able to create tasks consisting of to-do action lists that can be marked as completed by responders, allowing for easy progress tracking of the tasks
+    > - 1.1.2.2.6 Coordinator shall be able to remove the assignee(s) from the task.
+    > - 1.1.2.2.7 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.  
+    > - 1.1.2.2.8 Coordinators shall be able to view all user profiles, actions, and information provided by facilitators.
+    > - 1.1.2.2.9 Coordinators shall be able to view, delete or reply to the requests.
+    > - 1.1.2.2.10 Coordinators shall be able to share information and update information shared by themselves.
+    > - 1.1.2.2.11 Coordinators shall be able to delete or update information shared by facilitators.
+    > - 1.1.2.2.12 Coordinators shall be able to view, delete or reply to reported problems.
     > - 1.1.2.2.13 Coordinators shall be able to send requests to the admins.
+
   - 1.1.2.3 Facilitator
-    > - 1.1.2.3.1 Anyone can apply for a facilitator role.
+     > - 1.1.2.3.1 Responders and victims can apply for a facilitator role.
     > - 1.1.2.3.2 Facilitator role shall require an additional verification mechanism.
     > - 1.1.2.3.3 The facilitator role shall be granted through automatic authentication by the system, or through manual authentication by a coordinator or an admin.
     > - 1.1.2.3.4 Facilitators shall be able to create requests.
@@ -99,9 +102,8 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
     > - 1.1.2.3.6 Facilitators should be able to view the needs of the victims and include the victims' needs in the facilitators' requests.
     > - 1.1.2.3.7 Facilitator shall be able to update requests. Updates should be trackable.
     > - 1.1.2.3.8 Facilitator shall be able to give feedback about any ongoing actions that are sent by the coordinators.
-    > - 1.1.2.3.9 Facilitator should give suggested actions to the Coordinators.
-    > - 1.1.2.3.10 Facilitator should verify action requests that are sent by Responders.
-    > - 1.1.2.3.11 Facilitator shall be able to share information and update information shared by themselves.
+    > - 1.1.2.3.9 Facilitators should verify action requests that are sent by responders.
+    > - 1.1.2.3.10 Facilitators shall be able to share information and update information shared by themselves.
 
   - 1.1.2.4 Responder
     > - 1.1.2.4.1 Responder shall provide the necessary resources. Responders shall be able to add information about resources they can provide to their profiles to be used later
@@ -110,8 +112,9 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
     > - 1.1.2.4.4 Responders shall be able to comment using the sections on the windows provided for their actions.
     > - 1.1.2.4.5 Responders shall be able to update the statuses of their tasks. The statuses are: not started, in progress, and completed.
     > - 1.1.2.4.6 Responders shall be able to view all information provided by facilitators.
-    > - 1.1.2.4.7 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.
+    > - 1.1.2.4.7 Responders shall be able to tick boxes in a to-do list if a to-do list is provided by coordinators for action in order to track the series of actions.
     > - 1.1.2.4.8 Responders shall be able to see their current and previous tasks. 
+
 
   - 1.1.2.5 Admin
     > - 1.1.2.5.1 Admins shall be able to assign coordinator and facilitator roles to designated users.
