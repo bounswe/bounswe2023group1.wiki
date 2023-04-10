@@ -704,7 +704,102 @@ These tools and processes have contributed to our project's success thus far, an
 This section includes Project plan, RAM (responsibility assignment matrix), and Communication plan.
 </details>
 
-### Individual Reports
+### Individual Contribution Reports
+
+Kübra Aksu
+
+[Member: Kübra Aksu's Individual Report](link)
+
+Member: Kübra Aksu, Group 1
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+
+Furkan Bülbül
+
+[Member: Furkan Bülbül's Individual Report](link)
+
+Member: Furkan Bülbül
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+
+Sezer Çot
+
+[Member: Sezer Çot's Individual Report](link)
+
+Member: Sezer Çot
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+
+Alperen Dağı
+
+[Member: Alperen Dağı's Individual Report](link)
+
+Member: Alperen Dağı
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+
+Ilgaz Er
+
+[Member: Ilgaz Er's Individual Report](link)
+
+Member: Ilgaz Er
+Responsibilities: 
+Main contributions: 
+Management related significant issues:
+Additional information (optional): 
+
+Harun Reşid Ergen
+
+[Member: Harun Reşid Ergen's Individual Report](link)
+
+Member: Harun Reşid Ergen
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+
+Çağrı Gülbeycan
+
+[Member: Çağrı Gülbeycan's Individual Report](link)
+
+Member: Çağrı Gülbeycan
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+
+Volkan Öztürk
+
+[Member: Volkan Öztürk's Individual Report](link)
+
+Member: Volkan Öztürk
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+
+Muhammet Ali Topcu
+
+[Member: Muhammet Ali Topcu's Individual Report](link)
+
+Member: Muhammet Ali Topcu
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+
+
+
+
+
 
 
 
