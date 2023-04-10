@@ -28,8 +28,6 @@
 
 # 2.0 Requirements:
 
-`2.1 Location access and mapping:`
-
 <li> 2.1.1 Naila shall be able to give information about the current situation, including her family's primary needs. </li>
 <li> 2.1.2 Naila shall be able to see important locations, such as help centers and soup kitchens, on a map. </li>
 <li> 2.1.3 Naila shall be able to receive notifications and directions whenever any kind of help is available for her and her family. </li>
