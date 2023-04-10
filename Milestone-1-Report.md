@@ -291,7 +291,7 @@ Additional information (optional):
 ***
 Furkan Bülbül
 
-[Member: Furkan Bülbül's Individual Report](link)
+[Member: Furkan Bülbül's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül's-Individual-Contribution-Report)
 
 Member: Furkan Bülbül
 Responsibilities: 
