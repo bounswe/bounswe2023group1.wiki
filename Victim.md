@@ -37,7 +37,6 @@
 <li> Naila prioritizes urgent needs such as medications for chronic diseases. </li>
 <li> Naila receives automated notifications from the platform, displaying helpful information such as the closest hospital, pharmacy, food area, and clothing sharing areas. Especially if there is new facility she should learn and see this information. </li>
 <li> Naila can edit her entry as needed, such as updating or removing request. </li>
-`3.8 Reporting needs of others:`
 <li> Naila states the needs of others who may not be able to access or use the platform by updating her request.</li>
 <li> The platform is multilingual to accommodate Naila's Arabic language preference.</li>
 <li> It has a translation feature that allows for semantic matching of needs.</li>
