@@ -70,5 +70,6 @@ Here, you can find a detailed description of the sequence of events and messages
 #23 This diagram shows a Responder accepting a task, updating its status, and providing feedback.
 ![230976231-ac66fa68-5fe1-47d0-83a3-33711cb78e9a](https://user-images.githubusercontent.com/67320250/230979824-3438e259-bd92-4607-8b74-08cd5a210e2d.png)
 
-#24 "Victim creates a request, which is then combined by the facilitator. The facilitator verifies an action and sets the confirmation status."
+#24 Victim creates a request, which is then combined by the facilitator. The facilitator verifies an action and sets the confirmation status.
+
 ![iq](https://user-images.githubusercontent.com/67320250/230982014-9e9d53b6-91ec-4fd5-8cf7-be2077b5e266.png)
