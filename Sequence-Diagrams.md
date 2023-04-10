@@ -38,8 +38,10 @@ Here, you can find a detailed description of the sequence of events and messages
 <img src="https://user-images.githubusercontent.com/42305974/230794525-4db9d943-1092-4f6d-a8b8-971a51915f4e.png" width="600"><br>
 
 <p>#13 A facilitator creates request.</p>
-<img src="https://user-images.githubusercontent.com/85035781/230796847-f116b855-c064-494a-b3ef-82d1a6724d04.png"
+<img src="https://user-images.githubusercontent.com/85035781/230949562-519d582a-db18-47a7-9ab3-2b48d58807f1.png"
 " width="600"><br>
+
+
 
 <p>#14 A coordinator find resource for highly urgent request.</p>
 <img src="https://user-images.githubusercontent.com/85035781/230798947-266b3d0e-2208-4e4c-a454-3c3463a9a100.png""
