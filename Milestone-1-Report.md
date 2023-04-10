@@ -452,8 +452,6 @@ These tools and processes have contributed to our project's success thus far, an
 This section includes Project plan, RAM (responsibility assignment matrix), and Communication plan.
 </details>
 
-### Individual Reports
-
 
 
 
