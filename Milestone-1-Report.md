@@ -1,5 +1,5 @@
 # Introduction
-<div align="center"><img src="https://user-images.githubusercontent.com/83069560/223895748-5a1f48fa-6997-428d-a421-8a95454d0610.png" alt="" width="150px" height="150px"><h1> CMPE352 Group 1 <br/> Disaster Response Platform </h1></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/67320250/230800991-96de2f43-065f-460f-b382-099453b2bca8.png"><h1> CMPE352 Group 1 <br/> Disaster Response Platform </h1></div>
 
 ## Contributors: 
 
