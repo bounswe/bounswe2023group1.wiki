@@ -30,25 +30,9 @@
 
 `2.1 Location access and mapping:`
 
-<li> 2.1.1 The platform must use geolocation technology to access Naila's location. </li>
-<li> 2.1.2 The platform must display her location on the map. </li>
-<li> 2.1.3 The platform must display the locations of nearby aid organisations. </li>
-<li> 2.1.4 The map visualisation must be user-friendly and easy to navigate. </li>
-
-`2.2 Multilingual support:`
-<li> 2.2.1 The platform must be multilingual to accommodate Naila's Arabic language preference. </li>
-<li> 2.2.2 The platform must have a translation feature that allows for semantic matching of needs. </li>
-
-`2.3 Aid organisation information:`
-<li> 2.3.1 The platform must display contact information for aid organisations. </li>
-<li> 2.3.2 The platform must display the types of aid provided by aid organisations. </li>
-<li> 2.3.3 The platform must allow users to filter aid organisations by proximity to their location. </li>
-
-`2.4 Request and reporting capabilities:`
-<li> 2.4.1 The platform must allow Naila to enter requests and report needs for her family and neighbors. </li>
-<li> 2.4.2 The platform must allow Naila to edit her entries and see the history of an entry. </li>
-<li> 2.4.3 The platform must allow Naila to state the needs of others who may not know how to use the platform. </li>
-<li> 2.4.4 The platform must allow Naila to prioritize urgent needs such as medications for chronic diseases. </li>
+<li> 2.1.1 Naila shall be able to give information about the current situation, including her family's primary needs. </li>
+<li> 2.1.2 Naila shall be able to see important locations, such as help centers and soup kitchens, on a map. </li>
+<li> 2.1.3 Naila shall be able to receive notifications and directions whenever any kind of help is available for her and her family. </li>
 
 # 3.0 Actions:
 <ul>
