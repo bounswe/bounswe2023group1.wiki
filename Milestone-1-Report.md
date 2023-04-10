@@ -944,10 +944,14 @@ Since Buğra worked in the development in project for a long time he knows the s
 <details>
   <summary><h3> Software Design: Use Case Diagram</summary>
 
+![Use Case Diagram drawio](https://user-images.githubusercontent.com/42305974/230898025-b7c7c309-f15d-4ed8-bc11-4b91e78209da.png)
+
 </details>
 
 <details>
   <summary><h3> Software Design: Class Diagram</summary>
+
+![classdiagram drawio](https://user-images.githubusercontent.com/42305974/230897704-70c54b98-8e07-4b55-8c6d-2678905d2a55.png)
 
 </details>
 
