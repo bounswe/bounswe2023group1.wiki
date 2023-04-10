@@ -361,15 +361,19 @@ Main contributions:
 Management related significant issues: 
 Additional information (optional): 
 ***
-Muhammet Ali Topcu
+Cem Sarpkaya
 
-[Member: Muhammet Ali Topcu's Individual Report](link)
+[Member: Cem Sarpkaya's Individual Report](link)
 
-Member: Muhammet Ali Topcu
+Member: Cem Sarpkaya
 Responsibilities: 
 Main contributions: 
 Management related significant issues: 
 Additional information (optional): 
+***
+Muhammet Ali Topcu
+
+[Member: Muhammet Ali Topcu's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu-Individual-Contribution-Report)
 
 ***
 
