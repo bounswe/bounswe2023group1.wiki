@@ -956,11 +956,10 @@ Since Buğra worked in the development in project for a long time he knows the s
 
 </details>
 
-
 <details>
   <summary><h3> RAM (Responsibility Assignment Matrix) </summary>
-    <img src="https://user-images.githubusercontent.com/83069560/230989791-bdc3503a-681f-4510-8179-91d0eecde0a5.png" alt="group1RAM - Sayfa1-1">
-    <img src="https://user-images.githubusercontent.com/83069560/230989816-9a747aab-d191-40e0-93e3-272370c6a97a.png" alt="group1RAM - Sayfa1-2">
+    <img src="https://user-images.githubusercontent.com/83069560/230993225-c7ec04c8-252b-4e6c-8ea8-93d79de1cdd8.png" alt="RAM1">
+    <img src="https://user-images.githubusercontent.com/83069560/230993203-33ce312b-9335-426b-8841-3fffb9f25ad9.png" alt="RAM2">
 </details>
 
 
