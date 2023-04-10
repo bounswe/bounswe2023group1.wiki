@@ -205,7 +205,20 @@
 </details>
 
 <details>
-  <summary><h3> Milestone Report</summary>
+  <summary><h3> RAM (Responsibility Assignment Matrix) </summary>
+
+|                 | Kübra Aksu | Furkan Bülbül | Sezer Çot | Alperen Dağı | Ilgaz Er | Harun Reşid Ergen | Çağrı Gülbeycan | Volkan Öztürk | Cem Sarpkaya | Muhammet Ali Topcu |
+| --------------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| Work package 1  | R        |          | C        |          | A        | I        |          |          |          |          |
+| Work package 2  |          | A        | I        |          |          |          | A        | R        |          |          |
+| Work package 3  |          | C        |          | R        |          | A        | I        |          |          |          |
+| Work package 4  | I        |          | A        |          | C        | R        |          |          |          |          |
+| Work package 5  |          |          |          |          |          |          |          |          |          |          |
+| Work package 6  |          |          |          |          |          |          |          |          |          |          |
+| Work package 7  |          |          |          |          |          |          |          |          |          |          |
+| Work package 8  |          |          |          |          |          |          |          |          |          |          |
+| Work package 9  |          |          |          |          |          |          |          |          |          |          |
+| Work package 10 |          |          |          |          |          |          |          |          |          |          |
 </details>
 
 
