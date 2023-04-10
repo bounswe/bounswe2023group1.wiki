@@ -566,7 +566,8 @@ Muhammet Ali Topcu
 <details>
   <summary><h3> Requirements: Scenarios & Mockups</summary>
 
-## Scenario 1 : Responder
+<details>
+  <summary><h3> Scenario 1 : Responder</summary>
 
 ### User Profiles
 <table>
@@ -646,10 +647,12 @@ Mehmet completed his profile and he also selected what services he can provide (
 <img src="https://user-images.githubusercontent.com/42305974/227810158-b39c624e-1e72-4558-85a8-152c29acc5e3.png" width="1000">
 <img src="https://user-images.githubusercontent.com/42305974/227810157-e20f48cc-3dd7-45ed-96a0-8cb307535c9b.png" width="1000">
 <img src="https://user-images.githubusercontent.com/42305974/227810156-eb1408a1-2ac0-4245-9de9-69c054626ad9.png" width="1000">
+</details>
 
 ***
 
-## Scenario 2 : Facilitator
+<details>
+  <summary><h3> Scenario 2 : Facilitator </summary>
 
 ### User Profile
 <table>
@@ -742,10 +745,12 @@ Zeynep tracked down all requests -including created by others- that she could, a
 ![map- notifications](https://user-images.githubusercontent.com/85035781/230621746-59cf4d49-c760-4aae-ba94-bf3f3f28cc79.png)<br>
 ![enter location for new request](https://user-images.githubusercontent.com/85035781/230621743-164d81df-4084-4bf4-b3a1-0b7ffb27e56c.png)<br>
 ![select resources for request](https://user-images.githubusercontent.com/85035781/230621725-802df5a4-8dbf-4797-8761-f827e17919dc.png)<br>
+</details>
 
 ***
 
-## Scenario 3 : Coordinator
+<details>
+  <summary><h3> Scenario 3 : Coordinator </summary>
 
 ### User Profiles
 <table>
@@ -811,10 +816,12 @@ Zeynep tracked down all requests -including created by others- that she could, a
 ![coordinator2](https://user-images.githubusercontent.com/83069560/228224992-91e2e7dc-4572-445f-a79c-af931c76536a.png)
 ![coordinator3](https://user-images.githubusercontent.com/83069560/228224994-6dd9860a-30b8-44eb-82b8-74cd648132c7.png)
 ![coordinator4](https://user-images.githubusercontent.com/83069560/228224995-24dfc2c9-51d4-4d67-8349-849ef8cfa48f.png)
+</details>
 
 ***
 
-## Scenario 4 : Victim
+<details>
+  <summary><h3> Scenario 4 : Victim </summary>
 
 # Victim
 <table>
@@ -871,10 +878,12 @@ Zeynep tracked down all requests -including created by others- that she could, a
 <li> Overall, the multilingual disaster response platform provides Naila and her family with the necessary resources and information to help them during this difficult time. By using the mapping feature, Naila is able to locate nearby aid organizations and receive the aid they need. The multilingual system and semantic matching feature ensure that she can state her needs accurately and effectively, and the history and editing features allow her to keep track of any changes made to her entries.
  </li>
 </ul>
+</details>
 
 ***
 
-## Scenario 5 : Admin
+<details>
+  <summary><h3> Scenario 5 : Admin </summary>
 
 ### User Profile
 <table>
@@ -928,11 +937,7 @@ Since Buğra worked in the development in project for a long time he knows the s
 <img src="https://user-images.githubusercontent.com/120525540/229390048-4d5c7b19-8056-4a14-b444-54a13545bdac.png" width="1000">
 <img src="https://user-images.githubusercontent.com/120525540/229390052-cb7401d4-7f76-4062-a7bc-e3981b00a8fe.png" width="1000">
 
-
-
-
-
-
+</details>
 
 </details>
 
