@@ -377,4 +377,309 @@ Muhammet Ali Topcu
 
 ***
 
-# <a name="deliverables" href="https://github.com/bounswe/bounswe2023group1/wiki/Deliverables">6. Project Deliverables</a>
+# <a name="deliverables">6. Project Deliverables</a>
+
+<details>
+  <summary><h3> Requirements: Software Requirement Specification</summary>
+
+### Glossary
+* Account: A personal profile created by a user to access the system's features and services.
+* Action: A specific tasks or activities that need to be taken in response to a event.
+* Admin: A user role responsible for the maintaining the system.
+* Automatic authentication: A verification mechanism that automatically verifies a user's identity or credentials.
+* Ban: A feature that blocks a user from accessing the system due to non-compliance with the system's policies or inappropriate behavior, including system abuse or misinformation.
+* Coordinator: A user role responsible for managing and coordinating the response efforts. Coordinator is the user that has the most permissions.
+* Due date: A deadline set for a task to be completed.
+* Event: A specific occurrence or situation that requires action.
+* Facilitator: A user role responsible for providing accurate information on the needs and situation of the victims and communities. Also verifies the actions that are conducted by responders.
+* Feedback: Comments or suggestions given by the facilitator or responder about a specific action or task.
+* Information: A knowledge or data that is communicated or received about a particular subject or event(A fire broke out, a hospital opened etc.).
+* Live statistics: Statistics that admins can see. They include the number of users, the number of actions completed, in-progress, on-hold, etc.
+* Manual authentication: A verification mechanism that requires a human to verify a user's identity or credentials.
+* Multilingual: A system or platform that supports multiple languages.
+* Need: A specific requirements or functionalities that are required to be included in the system.
+* Resource: Refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).
+* Request: A user-generated submission that requires a response or action from another user.
+* Responder: A user role for individuals who provide assistance to the victims, such as delivering supplies or offering medical care.
+* Status: A label that indicates the current state of a task or request, such as completed, in progress, or rejected.
+* Sufficient Information: Consists of standard information such as contact information and information change according to the type of resource(s) that the responder wants to provide.
+* Task: A specific action that needs to be performed by the responders to fulfill a user's request.
+* To-do list: A list of tasks or actions that need to be completed, often used for tracking progress.
+* Translation feature: A feature that automatically translates text from one language to another.
+* User: A user that uses the system with different purposes designated by respective role.
+* Verification mechanism: A process to authenticate and verify the identity and credentials of the (mainly) facilitator user role.
+* Verify: The process of accepting or validating a user's request or action by a coordinator or facilitator or responder.
+* Victim: A user role for individuals affected by a disaster (multiple disasters) that require assistance & support and possibly have some needs.
+
+### Requirements
+
+<details>
+      <summary>1. Functional Requirements</summary>
+
+*  1.1 User Requirements
+    * 1.1.1 Users shall be able to create an account on the system.
+    * 1.1.2 Users shall have at least one of the roles below:
+        <details>
+          <summary>1.1.2.1 Victim</summary>
+
+        * 1.1.2.1.1 Victim shall be able to give information about the current situation (primarily his/her needs.)
+        * 1.1.2.1.2 Victim shall be able to see important locations. (Help centers, soup kitchens etc.)
+        * 1.1.2.1.3 Victim shall be able to get notifications & directions whenever any kind of help is available for him/her.
+ 
+        </details>
+        <details>
+          <summary>1.1.2.2 Coordinater</summary>
+
+        * 1.1.2.2.1 Coordinators shall be assigned by admins.
+        * 1.1.2.2.2 Coordinators shall be unassigned by admins only.
+        * 1.1.2.2.3 Coordinators shall be able to suspend a user if this user is not a coordinator or admin.
+        * 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.
+        * 1.1.2.2.5 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.
+        * 1.1.2.2.6 Coordinators shall be able to view all user profiles, actions, and information provided by facilitators.
+        * 1.1.2.2.7 Coordinators shall be able to view, delete or reply to the requests
+        * 1.1.2.2.8 Coordinators shall be able to share information and update information shared by themselves.
+        * 1.1.2.2.9 Coordinators shall be able to delete or update information shared by facilitators.
+        * 1.1.2.2.10 Coordinators shall be able to view, delete or reply to reported problems.
+        * 1.1.2.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks.
+        * 1.1.2.2.12 Coordinators shall be able to remove the assignee(s) from the task.
+        * 1.1.2.2.13 Coordinators shall be able to send requests to the admins.
+
+        </details>
+        <details>
+          <summary>1.1.2.3 Facilitator</summary>
+
+        * 1.1.2.3.1 Anyone can apply for a facilitator role.
+        * 1.1.2.3.2 Facilitator role shall require an additional verification mechanism.
+        * 1.1.2.3.3 The facilitator role shall be granted through automatic authentication by the system, or through manual authentication by a coordinator or an admin.
+        * 1.1.2.3.4 Facilitators shall be able to create requests.
+        * 1.1.2.3.5 Facilitators shall be able to create resources.
+        * 1.1.2.3.6 Facilitators should be able to view the needs of the victims and include the victims' needs in the facilitators' requests.
+        * 1.1.2.3.7 Facilitator shall be able to update requests. Updates should be trackable.
+        * 1.1.2.3.8 Facilitator shall be able to give feedback about any ongoing actions that are sent by the coordinators.
+        * 1.1.2.3.9 Facilitator should give suggested actions to the Coordinators.
+        * 1.1.2.3.10 Facilitator should verify action requests that are sent by Responders.
+        * 1.1.2.3.11 Facilitator shall be able to share information and update information shared by themselves.
+
+        </details>
+        <details>
+          <summary>1.1.2.4 Responder</summary>
+
+        * 1.1.2.4.1 Responder shall provide the necessary resources. Responders shall be able to add information about resources they can provide to their profiles to be used later
+        * 1.1.2.4.2 Everyone shall be able to be a responder after providing sufficient information to the system.
+        * 1.1.2.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator.
+        * 1.1.2.4.4 Responders shall be able to comment using the sections on the windows provided for their actions.
+        * 1.1.2.4.5 Responders shall be able to update the statuses of their tasks. The statuses are: not started, in progress, and completed.
+        * 1.1.2.4.6 Responders shall be able to view all information provided by facilitators.
+        * 1.1.2.4.7 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.
+        * 1.1.2.4.8 Responders shall be able to see their current and previous tasks.
+
+        </details>
+        <details>
+          <summary>1.1.2.5 Admin</summary>
+
+        * 1.1.2.5.1 Admins shall be able to assign coordinator and facilitator roles to designated users.
+        * 1.1.2.5.2 Admins shall delete the user roles if there is any abuse or misuse related to that user.
+        * 1.1.2.5.3 Admins shall see any bug reports about the system and respond & fix it.
+        * 1.1.2.5.4 Admins shall help to the coordinators whenever technical assistance is needed.
+        * 1.1.2.5.5 Admins shall manually verify any document that requires verification whenever needed.
+        * 1.1.2.5.6 Admins should dynamically provide new additions to the system according to user needs and feedback.
+        * 1.1.2.5.7 Admin role shall only be given by the project owners.
+        * 1.1.2.5.8 Admin shall send notifications to other admins.
+        * 1.1.2.5.9 Admin shall see the live statistics of the system.
+
+        </details>
+    * 1.1.3. Users shall be able to view the map and share their current location information on the map.
+    * 1.1.4. Users shall be able to search and filter among the information provided by facilitators.
+    * 1.1.5. Users shall be able to report a warning about current disasters.
+
+* 1.2 System Requirements
+    * 1.2.1 Multi-hazard support      
+        * 1.2.1.1 The system shall provide multi-hazard support, meaning that it should be able to handle and respond to multiple types of disasters and emergencies, such as natural disasters (e.g. earthquakes, floods, hurricanes), man-made disasters (e.g. explosions, fires, terrorist attacks), and public health emergencies (e.g. pandemics, epidemics). The system must be flexible enough to accommodate different needs and response strategies depending on the type of disaster.
+    * 1.2.2. Multilingual Support
+        * 1.2.2.1. The platform must be multilingual to provide use for multinational people.
+    * 1.2.3 Resource Management
+        * 1.2.3.1. Digitized resources
+            * 1.2.3.1.2. Resources should be quantized and digitized on the system.
+        * 1.2.3.2. Categorization of resources,
+            * 1.2.3.2.1. To facilitate distribution, sent resources should be categorized in detail, including the contents of each box, quantity, shoe/clothing size, etc.
+        * 1.2.3.3. Semantic relations between resources
+            * 1.2.3.3.1. Resources should have semantic relations. For example, boots and shoes or heaters and blankets should have the same categories as they meet similar needs.
+        * 1.2.3.4. Dynamic needs
+            * 1.2.3.4.1. The platform should be flexible enough to adapt to the changing needs of disaster areas, depending on the location and stage of the disaster. This includes different needs in urban and rural areas, as well as different needs for surviving the disaster and educational needs.
+    * 1.2.4. Event Creation
+        * 1.2.4.1. Creating New Events
+            * 1.2.4.1.1. The system shall allow users to create new events to notify other users of new supplies, requests for help, or other relevant information.
+            * 1.2.4.1.2. The system shall require users to provide details such as the event type (e.g., new supply arrival, urgent medical need), the event location, and any additional relevant information.
+            * 1.2.4.1.3 The system shall allow people to prioritize events.
+            * 1.2.4.1.4. The system shall ensure that all required fields are filled in before an event can be created.
+        * 1.2.4.2. Target Audience
+            * 1.2.4.2.1. The system shall provide a feature for users to specify the target audience for the event (e.g., all users, users within a certain distance of the event location, and users with specific skills or resources).
+        * 1.2.4.3. Duration and Visibility
+            * 1.2.4.3.1. The system shall allow users to specify a duration or expiration date for the event, after which it will no longer be visible to users.
+        * 1.2.4.4. Event Filtering
+            * 1.2.4.4.1. The system shall allow users to filter events based on various criteria, such as event type, location, and target audience.
+        * 1.2.4.5. Event Categorization
+            * 1.2.4.5.1. The system shall provide a feature to categorize the events based on different types of events such as supply notifications, medical needs, etc.
+    * 1.2.5. Actions
+        * 1.2.5.1 Creating new actions
+            * 1.2.5.1.1. The system shall allow authorized users to create new actions in response to disaster events.
+            * 1.2.5.1.2. The system shall allow authorized users to provide action details such as the action type, the target group, and the due date.
+            * 1.2.5.1.3. The system shall ensure that all required fields are filled in before an action can be created.
+            * 1.2.5.1.4. The system shall provide a feature to categorize the actions based on different types of actions such as transportation, supply delivery, medical aid, etc.
+        * 1.2.5.2. Assigning tasks
+            * 1.2.5.2.1. The system shall allow authorized users to assign specific tasks to other users.
+            * 1.2.5.2.2. The system shall allow authorized users to set deadlines for task completion.
+        * 1.2.5.3. Prioritization
+            * 1.2.5.3.1. The system shall provide a feature to prioritize actions based on their urgency and impact on the affected population.
+        * 1.2.5.4. Linking Actions to Events
+            * 1.2.5.4.1. The system shall allow authorized users to link the action to the corresponding event.
+            * 1.2.5.4.2. The system shall notify users who have expressed interest in the event.
+        * 1.2.5.5 Actions Filtering
+            * 1.2.5.5.1. The system shall allow users to filter actions based on various criteria, such as action type, location, and target audience.
+    * 1.2.6. Action Tracking
+        * 1.2.6.1. Tracking action progress
+            * 1.2.6.1.1. The system shall allow authorized users to track the progress of each action and its associated tasks.
+            * 1.2.6.1.2. The system shall provide a feature to notify users when tasks are overdue or completed.
+            * 1.2.6.1.3. The system shall allow authorized users to update the status of each action and its associated tasks.
+        * 1.2.6.2. Generating reports
+            * 1.2.6.2.1. The system shall provide a feature to generate reports on the overall progress of the disaster response efforts, including completed and pending actions, as well as their impact on the affected population.
+    * 1.2.7. Map-based operations
+        * 1.2.7.1. The platform should have a map-based interface that displays the warnings, where disasters occur most, actions, events taken during the disaster,
+        * 1.2.7.2 The platform should have map can have various filtering options like location, category etc..
+        * 1.2.7.3 The platform should allow creating path on the map.
+
+</details>
+
+<details>
+      <summary>2. Non Functional Requirements</summary>
+
+*  2.1 Security and Privacy
+    *  2.1.1. Data protection regulations
+        *  2.1.1.1 The platform should prioritize and comply with data protection regulations such as GDPR/KVKK
+    *  2.1.2. Personal information protection and confidentiality
+        *  2.1.2.1 Personal information and contact details of individuals affected by the disaster should be protected and kept confidential.
+
+</details>
+</details>
+
+
+<details>
+  <summary><h3> Requirements: Scenarios & Mockups</summary>
+
+## Scenario 1 : Responder
+
+### User Profiles
+<table>
+<thead>
+<tr>
+<th>
+   <img src="https://user-images.githubusercontent.com/42305974/226458746-3cce6769-2e5c-4a9e-9333-2d74a6779a3d.jpg" width="500">
+</th>
+<th>
+   <h2>Ahmet</h2>
+   <p>Ahmet is a 34 years old businessman living in Istanbul, Turkey. He has a transportation company, located at Ümraniye, with many transportation vehicles such as trucks and buses. He is a benevolent person, that is why he registered to our Disaster Response Platform. After some time, an earthquake happened in Kahramanmaraş, Turkey. So, he is willing to help the disaster region immediately. </p>
+</th>
+</tr>
+<tr>
+<th>
+   <img src="https://user-images.githubusercontent.com/42305974/226459733-33321dbd-1dda-4525-8a59-3f77b79ab9a1.jpg" width="500">
+</th>
+<th>
+   <h2>Mehmet</h2>
+   <p>Mehmet is a 30 years old truck driver living in Üsküdar, Istanbul. He is a helpful person. After an earthquake happened in Kahramanmaraş, he decided to take action and he discovered our Disaster Response Platform and signed up immediately and completed his profile. So, he is ready to help. </p>
+</th>
+</tr>
+</thead>
+</table>
+
+### Preconditions
+
+<ol>
+<li>
+Since Ahmet provides resources, he added necessary information to the system so that coordinators can be aware of him. He added information about himself and his company. The information he provides includes his real name and surname, place of residence, phone number, e-mail address,  name of his company, location of his company, the contact information of people responsible for communication during a disaster on behalf of his company, and detailed information of resources that company is ready to provide (in this case Transportation/Bus and Transportation/Truck) such as the number, capacity, license plate of his trucks and busses, So, he is already signed in to the platform and validated by the coordinators.
+</li>
+<li>
+Mehmet completed his profile and he also selected what services he can provide (in this case, he can serve the disaster region as Transportation/Truck Driver.).
+</li>
+</ol>
+
+### Scenario 
+<ol>
+<li> Ahmet sees a task assigned by the coordinators to provide 10 trucks. </li>
+<li> Ahmet approves to do the task. </li>
+<li> After 2 hours Mehmet completed his profile, he gets a notification that one of the coordinators wants to assign him a task. He sees that he must go to Ümraniye where Ahmet' s company is located and get one of his trucks. Then, he must drive to Kadıköy Anadolu High School where he gets boxes of aid collected by philanthropists. There is also the name and contact information of a responsible person. He must find that person when he arrives at the location. Then he must drive to Hatay Science School where earthquake victims stay. There is also contact information for a responsible person whom Mehmet must find after arriving in Hatay. Mehmet accepts the task. </li>
+<li> After Mehmet's approval, one truck is reserved for him for some time. If he couldn't appear at the truck company's location before due time, his truck could be requested by some other helpful truck drivers. </li>
+<li> After Mehmet went out from his house to go to Ümraniye, he changes the status of the action from "not started" to "in progress" </li>
+<li> Mehmet appears at the company's location before due time and he is again validated as a truck driver there. </li>
+<li> After a while, Mehmet goes to Kadıköy where the aid is prepared to be sent. All aids were categorized and collected (For example, trousers are collected according to their size.). </li>
+<li> After truck is loaded, Mehmet ticks the box to inform coordinators that his truck is ready to go with 15 packages each containing a certain number of materials (For example 2 packages of trousers each are classified according to the gender and size.). </li>
+<li> When one of the coordinators sees his action, this coordinator gives him necessary information about where he should drive, they offer him and after he accepts, he starts driving. </li>
+<li> While driving, he may encounter some transportation difficulties (For example, a road may have become unusable due to the disaster.). To inform the coordinators he could report a problem. </li>
+<li> After a while, Mehmet comes to the area where the aid is collected and distributed to the victims. He calls Berke who is the responsible person to meet Mehmet. </li>
+<li> So, Mehmet completes his action and informs the platform about it. </li>
+</ol>
+
+### Addressed requirements
+<ul>
+<li> 1.1.2.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about resources they can provide to their profiles to be used later. </li>
+<li> 1.1.2.4.2 Everyone who wants to help shall be able to be a responder after providing sufficient information to the system. “Sufficient information” shall consist of standard information such as contact information and information change according to the type of resource(s) that the responder wants to provide. </li>
+<li> 1.1.2.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator </li>
+<li> 1.1.2.4.4 Responders shall be able to comment using the sections on the windows provided for their actions. </li>
+<li> 1.1.2.4.5 Responders shall be able to update statuses of their tasks. The statuses are: not started, in progress, and completed. </li>
+<li> 1.1.3. Users shall be able to view the map and share their current location information on the map. </li>
+<li> 1.1.5. Users shall be able to report a warning about current disasters. </li>
+<li> 1.1.2.4.7 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.  </li>
+<li> 1.1.2.4.8 Responders shall be able to see their current and previous tasks. If a responder rejects a task, the status of this task will be “rejected” automatically. </li>
+<li> 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.</li>
+<li> 1.1.2.2.10 Coordinators shall be able to view, delete or reply to reported problems. </li>
+<li> 1.1.2.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks. </li>
+<li> 1.1.2.2.12 Coordinators shall be able to remove the assignee(s) from the task. </li>
+</ul>
+
+### Mockups
+<img src="https://user-images.githubusercontent.com/42305974/227810061-73976df4-ca79-486b-8aba-6ee5b794dfa9.png" width="1000">
+<img src="https://user-images.githubusercontent.com/42305974/227810181-f2db81bc-e883-470a-bf21-7208d6f5a11b.png" width="1000">
+<img src="https://user-images.githubusercontent.com/42305974/227810064-6a305591-4f94-4962-b146-ac6111347a1b.png" width="1000">
+
+<img src="https://user-images.githubusercontent.com/42305974/227810153-ac94059f-9a17-488a-8bd4-4c266356195c.png" width="1000">
+<img src="https://user-images.githubusercontent.com/42305974/227810161-a81a499d-1a64-4c12-8006-6646b2af3f71.png" width="1000">
+<img src="https://user-images.githubusercontent.com/42305974/227810158-b39c624e-1e72-4558-85a8-152c29acc5e3.png" width="1000">
+<img src="https://user-images.githubusercontent.com/42305974/227810157-e20f48cc-3dd7-45ed-96a0-8cb307535c9b.png" width="1000">
+<img src="https://user-images.githubusercontent.com/42305974/227810156-eb1408a1-2ac0-4245-9de9-69c054626ad9.png" width="1000">
+
+</details>
+
+<details>
+  <summary><h3> Software Design: Use Case Diagram</summary>
+
+</details>
+
+<details>
+  <summary><h3> Software Design: Class Diagram</summary>
+
+</details>
+
+<details>
+  <summary><h3> Software Design: Sequence Diagram</summary>
+
+</details>
+
+<details>
+  <summary><h3> RAM (Responsibility Assignment Matrix) </summary>
+
+|                 | Kübra Aksu | Furkan Bülbül | Sezer Çot | Alperen Dağı | Ilgaz Er | Harun Reşid Ergen | Çağrı Gülbeycan | Volkan Öztürk | Cem Sarpkaya | Muhammet Ali Topcu |
+| --------------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| Work package 1  | R        |          | C        |          | A        | I        |          |          |          |          |
+| Work package 2  |          | A        | I        |          |          |          | A        | R        |          |          |
+| Work package 3  |          | C        |          | R        |          | A        | I        |          |          |          |
+| Work package 4  | I        |          | A        |          | C        | R        |          |          |          |          |
+| Work package 5  |          |          |          |          |          |          |          |          |          |          |
+| Work package 6  |          |          |          |          |          |          |          |          |          |          |
+| Work package 7  |          |          |          |          |          |          |          |          |          |          |
+| Work package 8  |          |          |          |          |          |          |          |          |          |          |
+| Work package 9  |          |          |          |          |          |          |          |          |          |          |
+| Work package 10 |          |          |          |          |          |          |          |          |          |          |
+</details>
+
+
+
