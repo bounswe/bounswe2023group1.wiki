@@ -956,21 +956,11 @@ Since Buğra worked in the development in project for a long time he knows the s
 
 </details>
 
+
 <details>
   <summary><h3> RAM (Responsibility Assignment Matrix) </summary>
-
-|                 | Kübra Aksu | Furkan Bülbül | Sezer Çot | Alperen Dağı | Ilgaz Er | Harun Reşid Ergen | Çağrı Gülbeycan | Volkan Öztürk | Cem Sarpkaya | Muhammet Ali Topcu |
-| --------------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
-| Work package 1  | R        |          | C        |          | A        | I        |          |          |          |          |
-| Work package 2  |          | A        | I        |          |          |          | A        | R        |          |          |
-| Work package 3  |          | C        |          | R        |          | A        | I        |          |          |          |
-| Work package 4  | I        |          | A        |          | C        | R        |          |          |          |          |
-| Work package 5  |          |          |          |          |          |          |          |          |          |          |
-| Work package 6  |          |          |          |          |          |          |          |          |          |          |
-| Work package 7  |          |          |          |          |          |          |          |          |          |          |
-| Work package 8  |          |          |          |          |          |          |          |          |          |          |
-| Work package 9  |          |          |          |          |          |          |          |          |          |          |
-| Work package 10 |          |          |          |          |          |          |          |          |          |          |
+    <img src="https://user-images.githubusercontent.com/83069560/230989791-bdc3503a-681f-4510-8179-91d0eecde0a5.png" alt="group1RAM - Sayfa1-1">
+    <img src="https://user-images.githubusercontent.com/83069560/230989816-9a747aab-d191-40e0-93e3-272370c6a97a.png" alt="group1RAM - Sayfa1-2">
 </details>
 
 
