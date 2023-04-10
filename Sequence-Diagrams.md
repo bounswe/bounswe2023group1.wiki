@@ -57,3 +57,18 @@ Here, you can find a detailed description of the sequence of events and messages
 
 #19 An admin reviews the current applicants for Coordinator and, after viewing their profile, approves the application.
 ![image](https://user-images.githubusercontent.com/7621539/230977970-d2398428-37de-4fc7-a767-37b203962e85.png)
+
+#20 The user registration process is illustrated. Two alternative outcomes are depicted depending on whether the Database successfully adds the User's information or not.
+![230958619-6b621ed7-0cb8-4916-8ca4-7d88a73987cc-2](https://user-images.githubusercontent.com/67320250/230979231-150f01d5-f671-43a1-8325-724e04a06c7a.png)
+
+#21 The process of assigning a coordinator and viewing a user's profile is depicted. 
+![230970182-f4fb8d3d-2518-4892-a379-3afd69e339be](https://user-images.githubusercontent.com/67320250/230979474-724dc953-7c32-4c10-aa23-eac97b96be39.png)
+
+#22 This sequence diagram depicts a Coordinator creating a task and assigning it to a Responder.
+![230961793-6776b06a-c24f-4f24-8f6a-792169e1f912](https://user-images.githubusercontent.com/67320250/230979671-98101ef8-ff4b-48f8-bcf3-af208541ffdc.png)
+
+#23 This diagram shows a Responder accepting a task, updating its status, and providing feedback.
+![230976231-ac66fa68-5fe1-47d0-83a3-33711cb78e9a](https://user-images.githubusercontent.com/67320250/230979824-3438e259-bd92-4607-8b74-08cd5a210e2d.png)
+
+#24 "Victim creates a request, which is then combined by the facilitator. The facilitator verifies an action and sets the confirmation status."
+![iq](https://user-images.githubusercontent.com/67320250/230982014-9e9d53b6-91ec-4fd5-8cf7-be2077b5e266.png)
