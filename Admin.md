@@ -21,6 +21,17 @@ Since Buğra worked in the development in project for a long time he knows the s
 </li>
 </ol>
 
+# Addressed Requirements for Admin
+* 1.1.2.5.1 Admins shall be able to assign coordinator and facilitator roles to designated users.
+* 1.1.2.5.2 Admins shall delete the user roles if there is any abuse or misuse related to that user.
+* 1.1.2.5.3 Admins shall see any bug reports about the system and respond & fix it.
+* 1.1.2.5.4 Admins shall help to the coordinators whenever technical assistance is needed.
+* 1.1.2.5.5 Admins shall manually verify any document that requires verification whenever needed.
+* 1.1.2.5.6 Admins should dynamically provide new additions to the system according to user needs and feedback.
+* 1.1.2.5.7 Admin role shall only be given by the project owners.
+* 1.1.2.5.8 Admin shall send notifications to other admins.
+* 1.1.2.5.9 Admin shall see the live statistics of the system.
+
 # Scenario 
 <ol>
 <li> Buğra enters the system as admin with the given information. </li>
@@ -33,15 +44,6 @@ Since Buğra worked in the development in project for a long time he knows the s
 <li> One of the project owners again calls Buğra and wants a user to be assigned as a coordinator. </li>
 <li> Buğra opens assignment page and assigns the coordinator role to the mentioned user. </li>
 </ol>
-
-# Addressed requirements
-<ul>
-<li> 1.1.2.5.1 Admins shall be able to assign coordinator and facilitator roles to designated users. </li>
-<li> 1.1.2.5.3 Admins shall see any bug reports about the system and respond & fix it. </li>
-<li> 1.1.2.5.6 Admins should dynamically provide new additions to the system according to user needs and feedback. </li>
-<li> 1.1.2.5.7 Admin role shall only be given by the project owners. </li>
-<li> 1.1.2.5.8 Admin shall send notifications to other admins. </li>
-</ul>
 
 # Mockups
 <img src="https://user-images.githubusercontent.com/120525540/229390040-904181b6-ad7f-4d52-8de1-7cc9f9dbb8fe.png" width="1000">
