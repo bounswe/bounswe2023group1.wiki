@@ -37,10 +37,10 @@ Missing and has to be done: Category enum sub titles need to be edited. Every ca
 
 | # | Details | Assignee(s) | Issue
 | -- | -- | -- | -- | 
-| 1 | Class Diagram Update | Kübra Aksu | #link |
-| 1 | Class Diagram Update | Alperen Dağı | #link |
-| 1 | Class Diagram Update | Furkan Bülbül | #link |
-| 1 | Class Diagram Update | Cem Sarpkaya | #link |
-| 1 | Class Diagram Update | Muhammet Ali Topcu | #link |
-| 1 | Class Diagram Update | Harun Reşid Ergen | #link |
+| 1 | Class Diagram Update | Kübra Aksu | #102 |
+| 1 | Class Diagram Update | Alperen Dağı | #102 |
+| 1 | Class Diagram Update | Furkan Bülbül | #102 |
+| 1 | Class Diagram Update | Cem Sarpkaya | #102 |
+| 1 | Class Diagram Update | Muhammet Ali Topcu | #102 |
+| 1 | Class Diagram Update | Harun Reşid Ergen | #102 |
 
