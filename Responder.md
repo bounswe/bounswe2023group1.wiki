@@ -33,6 +33,16 @@ Mehmet completed his profile and he also selected what services he can provide (
 </li>
 </ol>
 
+# Addressed Requirements for Responder
+* 1.1.2.4.1 Responder shall provide the necessary resources. Responders shall be able to add information about resources they can provide to their profiles to be used later
+* 1.1.2.4.2 Everyone shall be able to be a responder after providing sufficient information to the system.
+* 1.1.2.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator.
+* 1.1.2.4.4 Responders shall be able to comment using the sections on the windows provided for their actions.
+* 1.1.2.4.5 Responders shall be able to update the statuses of their tasks. The statuses are: not started, in progress, and completed.
+* 1.1.2.4.6 Responders shall be able to view all information provided by facilitators.
+* 1.1.2.4.7 Responders shall be able to tick boxes in a to-do list if a to-do list is provided by coordinators for action in order to track the series of actions.
+* 1.1.2.4.8 Responders shall be able to see their current and previous tasks.
+
 # Scenario 
 <ol>
 <li> Ahmet sees a task assigned by the coordinators to provide 10 trucks. </li>
@@ -48,23 +58,6 @@ Mehmet completed his profile and he also selected what services he can provide (
 <li> After a while, Mehmet comes to the area where the aid is collected and distributed to the victims. He calls Berke who is the responsible person to meet Mehmet. </li>
 <li> So, Mehmet completes his action and informs the platform about it. </li>
 </ol>
-
-# Addressed requirements
-<ul>
-<li> 1.1.2.4.1 Responder shall provide the necessary resources. The term “resources” refers to both labor(medical support, driving, etc.) and materials(food, clothing, tents, etc.).  Responders shall be able to add information about resources they can provide to their profiles to be used later. </li>
-<li> 1.1.2.4.2 Everyone who wants to help shall be able to be a responder after providing sufficient information to the system. “Sufficient information” shall consist of standard information such as contact information and information change according to the type of resource(s) that the responder wants to provide. </li>
-<li> 1.1.2.4.3 Responders shall be able to accept or decline an offer to accomplish a task assigned by the coordinator </li>
-<li> 1.1.2.4.4 Responders shall be able to comment using the sections on the windows provided for their actions. </li>
-<li> 1.1.2.4.5 Responders shall be able to update statuses of their tasks. The statuses are: not started, in progress, and completed. </li>
-<li> 1.1.3. Users shall be able to view the map and share their current location information on the map. </li>
-<li> 1.1.5. Users shall be able to report a warning about current disasters. </li>
-<li> 1.1.2.4.7 Responders shall be able to tick boxes in a to-do list if a to-list is provided by coordinators for action in order to track the series of actions.  </li>
-<li> 1.1.2.4.8 Responders shall be able to see their current and previous tasks. If a responder rejects a task, the status of this task will be “rejected” automatically. </li>
-<li> 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.</li>
-<li> 1.1.2.2.10 Coordinators shall be able to view, delete or reply to reported problems. </li>
-<li> 1.1.2.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks. </li>
-<li> 1.1.2.2.12 Coordinators shall be able to remove the assignee(s) from the task. </li>
-</ul>
 
 # Mockups
 <img src="https://user-images.githubusercontent.com/42305974/227810061-73976df4-ca79-486b-8aba-6ee5b794dfa9.png" width="1000">
