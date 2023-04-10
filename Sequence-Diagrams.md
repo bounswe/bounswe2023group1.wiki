@@ -53,3 +53,11 @@ Here, you can find a detailed description of the sequence of events and messages
 <p>#16 A coordinator creates an action, sets its start and end locations and displays the path.</p>
 <img width="600" src="https://user-images.githubusercontent.com/42305974/230932159-f3bc662f-11d5-425e-b921-17ba30aeb35d.png"><br>
 
+#17 A responder chooses a task from a list of tasks and then completes it.
+![image](https://user-images.githubusercontent.com/7621539/230975175-b6f599ce-77cd-4ac4-a7d4-b431edd53e37.png)
+
+#18 A user views her notifications, looks at one and then dismisses it.
+![image](https://user-images.githubusercontent.com/7621539/230976660-2e7aff43-1f40-4ba1-8ade-4a33aea40747.png)
+
+#19 An admin reviews the current applicants for Coordinator and, after viewing their profile, approves the application.
+![image](https://user-images.githubusercontent.com/7621539/230977970-d2398428-37de-4fc7-a767-37b203962e85.png)
