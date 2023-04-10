@@ -647,6 +647,293 @@ Mehmet completed his profile and he also selected what services he can provide (
 <img src="https://user-images.githubusercontent.com/42305974/227810157-e20f48cc-3dd7-45ed-96a0-8cb307535c9b.png" width="1000">
 <img src="https://user-images.githubusercontent.com/42305974/227810156-eb1408a1-2ac0-4245-9de9-69c054626ad9.png" width="1000">
 
+***
+
+## Scenario 2 : Facilitator
+
+### User Profile
+<table>
+<thead>
+<tr>
+<th>
+   <h2>Zeynep</h2>
+   <p>Zeynep is a university student in Istanbul. Her family resides in Hatay. So, when the earthquake happened, she was devastated. Thankfully, she contacted her family and found out they were fine. However, she has many relatives in Hatay. She wanted to help her family, friends, and the people of her city. She has many contacts in the region and she went to the disaster region. The first that came to her mind is a disaster response platform developed by her friends to meet her relatives’ needs.
+</p>
+</th>
+</tr>
+<tr>
+
+
+</tr>
+</thead>
+</table>
+
+### Preconditions
+
+<ol>
+<li>
+Since Zeynep needs to enter requests from a variety of people, she signed up the system to enter the info she had. She entered her detailed information to be validated by the platform (by automation or by the coordinators).
+
+</li>
+<li>
+She was supposed to create requests for the victims in the disaster area. Since the coordinators should allocate effort to meet exact needs in the area, she entered the detailed request including the type, location, number of people in need, categorization of material if needed.
+</li>
+</ol>
+
+### Scenario 
+<ol>
+<li> She reached out to as many people as she could. Also, after a while, the people started to contact Zeynep. </li>
+<li> She first called her family and wanted to learn about their needs. Her family lives in the city center and their house seems fine but they do not want to go inside. While her family informs Zeynep, they did not only convey their need but also their neighbors'. Zeynep entered the info that has types of shelter, clothing, food, medicine requests, and number of people in need. She also had the information of categorization of types like woman-man clothing, baby food. Event though some of the request types were greater than the threshold, she approved it through her family. After all, she was able to enter all information in detail including location.
+<ol>
+
+<li>Coordinators assigned responders to provide resources for their need. </li>
+<li> Later, tents, clothing, and other resources were supplied to her family and neighbors. However, they got less than the request so, their need is partially met. She edited the request according to the amount they got.</li>
+<li> When the final part of their need was met by the responders Zeynep has closed the request.</li>
+</ol>
+</li>
+<li> She continued to gather information from the field. Unfortunately, a friend of hers expects a rescue team to get them out from the rubble. A German rescue team is nearby but communication is a problem. They need a translator, and she enters a request for a person who knows German. She also enters details like location, rubble detail, etc.
+<ol>
+<li>One speaking German found in Kahramanmaraş, and assigned by the coordinator. He got on his way to Hatay.</li>
+<li>After a while, thanks to her request a translator was found to translate for a German rescue team. The translator helped the rescue to team to work around the rubble. Fortunately, her friend survived the disaster.</li>
+<li> Zeynep informed the platform and closed the request.
+</li>
+<li>The translator and the rescue team continued to work together in different locations to save other people.</li>
+</ol> 
+
+</li>
+<li> While the time went by, different kinds of needs appeared. Her grandfather resides in the village of Hatay. His house is still standing since it is a one-floor home. So, they do not need accommodation, but they do need different kinds of resources. He is an old man, and he uses medicine for his chronic disease. However,  his medicine stock depleted. Zeynep created a new request entry  for her grandfather’s medicine. In this case transportation to villages is a little bit vague since the navigation application may be insufficient. So, she put a description of the way (direction) to the village along with other information. Another reason direction is needed within the entry is the carrier is possibly from a different area and does not have enough information about the transportation to villages.<li>
+<ol>
+<li>
+Coordinator found the medicine and a responder -carrier- to take medicine to the village. 
+</li>
+<li>
+The carrier got on his way to take medicine to her grandfather. However, the described road was unusable. The feedback from the carrier was added to the current situation of the request. The status was changed from ‘in progress’ to ‘blocked’ as the help could not be delivered since the road was unusable to the village.
+</li>
+
+<li>Zeynep suggest a new action to a coordinator the repair the road.</li>
+<li>Coordinator assigned resources to make the road usable again and medicine along with other possible help was delivered.
+</li>
+</ol> </li>
+<li>
+Zeynep tracked down all requests -including created by others- that she could, and helped the response to a disaster by using the platform.
+
+</li>
+</ol>
+
+### Addressed requirements
+<ul>
+<li> 1.1.2.3.1 Anyone can apply for a facilitator role. </li>
+<li> 1.1.2.3.2 Facilitator role shall require an additional verification mechanism. </li>
+<li> 1.1.2.3.3 The facilitator role shall be granted through automatic authentication by the system, or through manual authentication by a coordinator or an admin. </li>
+<li> 1.1.2.3.4 Facilitators shall be able to create requests. </li>
+<li> 1.1.2.3.5 Facilitators shall be able to create resources. </li>
+<li> 1.1.2.3.6 Facilitators should be able to view the needs of the victims and include the victims' needs in the facilitators' requests. </li>
+<li> 1.1.2.3.7 Facilitator shall be able to update requests. Updates should be trackable. </li>
+<li> 1.1.2.3.8 Facilitator shall be able to give feedback about any ongoing actions that are sent by the coordinators. </li>
+<li> 1.1.2.3.9 Facilitator should give suggested actions to the Coordinators. </li>
+<li> 1.1.2.3.10 Facilitator should verify action requests that are sent by Responders. </li>
+<li> 1.1.2.3.11 Facilitator shall be able to share information and update information shared by themselves. </li>
+</ul>
+
+### Mockups
+
+![map-first](https://user-images.githubusercontent.com/85035781/230622354-9bd96d23-deeb-4cb6-afbb-4bd7f77e48f8.png)<br>
+![map-requests](https://user-images.githubusercontent.com/85035781/230621750-e06e062d-163f-4de4-ac82-618a145fe22b.png)<br>
+![map- notifications](https://user-images.githubusercontent.com/85035781/230621746-59cf4d49-c760-4aae-ba94-bf3f3f28cc79.png)<br>
+![enter location for new request](https://user-images.githubusercontent.com/85035781/230621743-164d81df-4084-4bf4-b3a1-0b7ffb27e56c.png)<br>
+![select resources for request](https://user-images.githubusercontent.com/85035781/230621725-802df5a4-8dbf-4797-8761-f827e17919dc.png)<br>
+
+***
+
+## Scenario 3 : Coordinator
+
+### User Profiles
+<table>
+<thead>
+<tr>
+<th width="300">
+   <img src="https://user-images.githubusercontent.com/83069560/228071883-affe3c4d-a55b-4d27-9bb9-99f3255766b8.jpg">
+</th>
+<th>
+   <h2>Ayşe</h2>
+   <p>Ayşe is a 42-year-old employee in Ahbap, a non-governmental organization that focuses on disaster relief efforts. Prior to the disaster, Ayşe was already a registered user of the disaster platform. As a disaster coordination and assistance worker, she applied to become a coordinator in the system through Ahbap, and her application was approved by the administrators. Thus, she became responsible for coordination processes and creating action in the system during a crisis. After a devastating earthquake hit Kahramanmaraş region, many people, both those in need of resources and those providing supply, logged in to the system. As a coordinator, Ayşe is responsible for matching the available supplies with the demands and creating action plans to manage logistics and coordinate the disaster response. To do this effectively, she needs highly efficient workflows to categorize information, visualize it, and coordinate different actions.
+</p>
+</th>
+</tr>
+</thead>
+</table>
+
+### Preconditions
+1. Ayşe was registered to the system before the disaster occurred.
+
+2. A governmental or non-governmental organization nominated Ayşe to become a coordinator.
+
+3. Administrators confirmed Ayşe’s appointment as coordinator.
+
+4. Ayşe was familiar with the system before the disaster.
+
+5. Ayşe should also be familiar with the conditions on the ground also through other means.
+
+6. Ayşe has reliable internet access.
+
+
+### Scenario 
+1. Ayşe logs into the Disaster Response Platform and navigates to the dashboard where she can see the list of responders and their resources. 
+
+2. Ayşe approves a facilitator request from an aid center located in the disaster area, granting the user "Facilitator" authority. With this new role, the user can make large-scale requests based on the latest information from the region, helping to coordinate a more effective response effort. Now, Ayşe can see the demands of this facilitator on the dashboard.
+
+3. A facilitator makes an urgent request for 600 boxes of food to be delivered to an aid center in Elbistan. Ayşe receives the request and quickly locates available food resources by filtering the resources on the platform's map and dashboard.
+
+4. Ayşe checks the dashboard and finds 600 available boxes of food located at a resource collection point in Ankara. She then creates an action using this resource. Then, she tries to locate an available actor with a suitable vehicle that can pick up the food and deliver them to the aid center. She cannot find a truck with a driver, but truck owners looking for a driver and drivers looking for a truck appear on the dashboard.
+
+5. Ayşe matches a driver with an available truck and creates an action for the driver to go and get the truck. She fills the required fields of the action creation such as type of action, location, urgency, time frame, etc. This action appears as a path to Ayşe on the map (driver to truck), and she can track this action and monitor its progress until it is completed. 
+
+6. After the driver obtains the truck, she creates a path for the driver to take the tents in the collection center in Ankara and send them to the aid center in the disaster area in Elbistan, and gives this task to the truck driver. Instead of assigning these actions to the driver one by one, it creates an action chain that assigns them all. The final stage of this action chain, the necessary resources to reach the help center, must be approved by the facilitator there.
+
+7. After the facilitator receives the food and confirms the shipment is complete, the chain of actions are tagged as completed.
+
+### Addressed Requirements
+* 1.1.2.2.1 The coordinator role shall only be assigned by admins and other coordinators. However, the approval of at least one of the admins is required if a coordinator wants to assign the coordinator role to a user.
+* 1.1.2.2.2 Coordinators shall be unassigned by admins only.
+* 1.1.2.2.3 Coordinators shall be able to ban a user if this user is not a coordinator or admin.
+* 1.1.2.2.4 Coordinators shall be able to request a responder to take a specific action. The coordinator must provide all the necessary information for the action.
+* 1.1.2.2.5 Coordinators shall be able to get notifications for new responders signed up to the system for specific needs.
+* 1.1.2.2.6 Coordinators shall be able to view all user profiles, actions, calls, and information provided by facilitators.
+* 1.1.2.2.7 Coordinators shall be able to view, delete or reply to the requests of the victims.
+* 1.1.2.2.8 Coordinators shall be able to share information and update information shared by themselves.
+* 1.1.2.2.9 Coordinators shall be able to delete or update information shared by facilitators.
+* 1.1.2.2.10 Coordinators shall be able to view, delete or reply to problems reported by responders.
+* 1.1.2.2.11 Coordinators shall be able to create to-do lists that are tickable by the responders in order to track the progress of the tasks.
+* 1.1.2.2.12 Coordinators shall be able to add due date information for the tasks they create. If a task is not accomplished by the due date, the coordinator can remove the assignee(s) from the task.
+
+### Mockups
+![coordinator](https://user-images.githubusercontent.com/83069560/228224981-572b395d-c9c6-41a2-b9a4-d0b86488bad7.png)
+![coordinator2](https://user-images.githubusercontent.com/83069560/228224992-91e2e7dc-4572-445f-a79c-af931c76536a.png)
+![coordinator3](https://user-images.githubusercontent.com/83069560/228224994-6dd9860a-30b8-44eb-82b8-74cd648132c7.png)
+![coordinator4](https://user-images.githubusercontent.com/83069560/228224995-24dfc2c9-51d4-4d67-8349-849ef8cfa48f.png)
+
+***
+
+## Scenario 4 : Victim
+
+# Victim
+<table>
+<thead>
+<tr>
+<th>
+   <h2>Naila</h2>
+   <p>Naila is a high-school student in Adana and she is a resident of this city with her family. They are staying in a village. When the earthquake happened, she and her family were victims. Their house collapsed, they are physically healthy but they are now in a miserable situation. They are staying outside of their house and the weather conditions are extremely hard. It’s very cold and always raining. It is not possible to find any shelter, any heating, any food or any water. Also, they have a few cows and they also need decoys. There is also a big problem for them. She and her family members don’t know Turkish. They just know Arabic. And this can make everything worse for them because they will have problems with communicating with facilitators in the area. Moreover, the only person who knows how to read and write in the family is Naila and she has to take the responsibility of reporting and finding needs for all of them.
+</p>
+</th>
+</tr>
+</thead>
+</table>
+
+### 1.0 Preconditions:
+
+<li> 1.0.1 Naila has a device with an internet connection. </li>
+<li> 1.0.2 Naila has access to the disaster response platform website or application. </li>
+
+### 2.0 Requirements:
+
+<li> 2.1.1 Naila shall be able to give information about the current situation, including her family's primary needs. </li>
+<li> 2.1.2 Naila shall be able to see important locations, such as help centers and soup kitchens, on a map. </li>
+<li> 2.1.3 Naila shall be able to receive notifications and directions whenever any kind of help is available for her and her family. </li>
+
+### 3.0 Actions:
+<ul>
+`3.1 Accessing the platform:`
+<li> 3.1.1 Naila opens the disaster response platform website or application on her device. </li>
+`3.2 Granting location access:`
+<li> 3.2.1 Naila grants the platform permission to access her location using geolocation technology. </li>
+`3.3 Signing up and multilingual support:`
+<li> 3.3.1 Naila signs up for the platform, providing her information, including her language preference. </li>
+<li> 3.3.2 The platform validates Naila's information, including her Turkish ID number. </li>
+<li> 3.3.3 Naila is directed to the multilingual version of the platform. </li>
+`3.4 Mapping and aid organization information:`
+<li> 3.4.1 The platform displays a map with Naila's location and nearby aid organizations. </li>
+<li> 3.4.2 Naila uses the platform's filter feature to display aid organizations in her vicinity. </li>
+<li> 3.4.3 Naila views the types of aid provided by each organization and their contact information. </li>
+`3.5 Reporting needs:`
+<li> 3.5.1 Naila enters request by category feature of request. She can find categories suitable for her family and neighbors vital needs also specific needs such as medications for chronic diseases. </li>
+<li> 3.5.2 Naila also can find categories for the needs of her family cows such as decoys.</li>
+<li> 3.5.3 Naila prioritizes urgent needs such as medications for chronic diseases. </li>
+`3.6 Notifications and directions:`
+<li> 3.6.1  Naila receives automated notifications from the platform, displaying helpful information such as the closest hospital, pharmacy, food area, and clothing sharing areas. Especially if there is new facility she should learn and see this information. </li>
+`3.7 Editing and history:`
+<li> 3.7.1 Naila can edit her entry as needed, such as updating or removing request. </li>
+`3.8 Reporting needs of others:`
+<li> 3.8.1 Naila states the needs of others who may not be able to access or use the platform by updating her request.</li>
+`3.9 Multilingual support:`
+<li> 3.9.1 The platform is multilingual to accommodate Naila's Arabic language preference.</li>
+<li> 3.9.2 It has a translation feature that allows for semantic matching of needs.</li>
+`Overall`
+<li> Overall, the multilingual disaster response platform provides Naila and her family with the necessary resources and information to help them during this difficult time. By using the mapping feature, Naila is able to locate nearby aid organizations and receive the aid they need. The multilingual system and semantic matching feature ensure that she can state her needs accurately and effectively, and the history and editing features allow her to keep track of any changes made to her entries.
+ </li>
+</ul>
+
+***
+
+## Scenario 5 : Admin
+
+### User Profile
+<table>
+<thead>
+<tr>
+<th>
+   <img src="https://user-images.githubusercontent.com/120525540/229390964-d4e57f30-d7af-46d0-9abc-6149140efb24.png" width="200" height="200" >
+</th>
+<th>
+   <h2>Buğra</h2>
+   <p>Buğra is a member of the project team and worked hard for the development of the platform. Now he is maintaining the system as an admin. </p>
+</th>
+</tr>
+</thead>
+</table>
+
+### Preconditions
+
+<ol>
+<li>
+Since Buğra worked in the development in project for a long time he knows the system and the requirements very well. Project owners decided to make him one of the admins because of his experience with the project. So, project owners asked from an existing admin to create an admin user for the Buğra. Admins provided necessary information (username & passphrase & other type of passphrases for specific actions) to Buğra. Now, Buğra is ready to work and help as admin.
+</li>
+</ol>
+
+### Scenario 
+<ol>
+<li> Buğra enters the system as admin with the given information. </li>
+<li> One of the project owners calls to Buğra and asks for some statistics about the system. </li>
+<li> Buğra looks at the live statistics in the bug reports page, and informs the project owner accordingly. </li>
+<li> Admin Buğra gets a phone call from one of his closest friends named Yaren that is in the disaster area and continues her work as a volunteer. She tells him that she wants to contribute as facilitator but she does not have any document that are eligible for automatic authentication. Thus, she needs to be assigned manually as a facilitator. Buğra gets her credentials via phone and writes them in a text file. Then, Buğra assigns her as a facilitator </li>
+<li> Buğras's friend Yaren gets a notification about its approval as a facilitator role. She starts to help using the platform immediately. </li>
+<li> One of the project owners calls Buğra and says that the upcoming meeting is postponed one hour. He wants from Buğra to send notification tot he active admins about this issue in the case that they have not seen the mail that is sent by the project owner. </li>
+<li> Buğra opens notification page and sends a notification to the all active admins. </li>
+<li> One of the project owners again calls Buğra and wants a user to be assigned as a coordinator. </li>
+<li> Buğra opens assignment page and assigns the coordinator role to the mentioned user. </li>
+</ol>
+
+### Addressed requirements
+<ul>
+<li> 1.1.2.5.1 Admins shall be able to assign coordinator and facilitator roles to designated users. </li>
+<li> 1.1.2.5.3 Admins shall see any bug reports about the system and respond & fix it. </li>
+<li> 1.1.2.5.6 Admins should dynamically provide new additions to the system according to user needs and feedback. </li>
+<li> 1.1.2.5.7 Admin role shall only be given by the project owners. </li>
+<li> 1.1.2.5.8 Admin shall send notifications to other admins. </li>
+</ul>
+
+### Mockups
+<img src="https://user-images.githubusercontent.com/120525540/229390040-904181b6-ad7f-4d52-8de1-7cc9f9dbb8fe.png" width="1000">
+<img src="https://user-images.githubusercontent.com/120525540/229390042-0f8ddef7-5bec-4b2c-a2d1-e265a4db6635.png" width="1000">
+<img src="https://user-images.githubusercontent.com/120525540/229390044-636aff52-d6bf-4be8-8c58-f2b6344a63d0.png" width="1000">
+<img src="https://user-images.githubusercontent.com/120525540/229390048-4d5c7b19-8056-4a14-b444-54a13545bdac.png" width="1000">
+<img src="https://user-images.githubusercontent.com/120525540/229390052-cb7401d4-7f76-4062-a7bc-e3981b00a8fe.png" width="1000">
+
+
+
+
+
+
+
 </details>
 
 <details>
