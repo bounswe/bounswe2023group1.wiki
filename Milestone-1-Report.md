@@ -278,101 +278,26 @@ GitHub Discussions and Issues were helpful for creating tasks, discussing tasks,
 During meetings, we distribute the tasks that we need to complete that week and decide on a deadline for that tasks. In addition, we try to observe each others' work so that everything is fine with the project.
 
 ### <a name="individual-reports">5. Individual Contribution Reports</a>
-***
-Kübra Aksu
 
-[Member: Kübra Aksu's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report)
+* [Kübra Aksu's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report)
 
-Member: Kübra Aksu, Group 1
-Responsibilities: 
-Main contributions: 
-Management related significant issues: 
-Additional information (optional): 
-***
-Furkan Bülbül
+* [Furkan Bülbül's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül's-Individual-Contribution-Report)
 
-[Member: Furkan Bülbül's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül's-Individual-Contribution-Report)
+* [Sezer Çot's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Individual-Contribution-Report-for-Sezer-Çot)
 
-Member: Furkan Bülbül
-Responsibilities: 
-Main contributions: 
-Management related significant issues: 
-Additional information (optional): 
-***
-Sezer Çot
+* [Alperen Dağı's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Da%C4%9F%C4%B1's-Individual-Contribution-Report)
 
-[Member: Sezer Çot's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Individual-Contribution-Report-for-Sezer-Çot)
+* [Ilgaz Er's Individual Report](link)
 
-Member: Sezer Çot
-Responsibilities: 
-Main contributions: 
-Management related significant issues: 
-Additional information (optional): 
-***
-Alperen Dağı
+* [Harun Reşid Ergen's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen-Individual-Contribution-Report)
 
-[Member: Alperen Dağı's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Da%C4%9F%C4%B1's-Individual-Contribution-Report)
+* [Çağrı Gülbeycan's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Çağrı-Gülbeycan-Individual-Contribution-Report)
 
-Member: Alperen Dağı
-Responsibilities: 
-Main contributions: 
-Management related significant issues: 
-Additional information (optional): 
-***
-Ilgaz Er
+* [Volkan Öztürk's Individual Report](link)
 
-[Member: Ilgaz Er's Individual Report](link)
+* [Cem Sarpkaya's Individual Report](link)
 
-Member: Ilgaz Er
-Responsibilities: 
-Main contributions: 
-Management related significant issues:
-Additional information (optional): 
-***
-Harun Reşid Ergen
-
-[Member: Harun Reşid Ergen's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen-Individual-Contribution-Report)
-
-Member: Harun Reşid Ergen
-Responsibilities: 
-Main contributions: 
-Management related significant issues: 
-Additional information (optional): 
-***
-Çağrı Gülbeycan
-
-[Member: Çağrı Gülbeycan's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Çağrı-Gülbeycan-Individual-Contribution-Report)
-
-Member: Çağrı Gülbeycan
-Responsibilities: 
-Main contributions: 
-Management related significant issues: 
-Additional information (optional): 
-***
-Volkan Öztürk
-
-[Member: Volkan Öztürk's Individual Report](link)
-
-Member: Volkan Öztürk
-Responsibilities: 
-Main contributions: 
-Management related significant issues: 
-Additional information (optional): 
-***
-Cem Sarpkaya
-
-[Member: Cem Sarpkaya's Individual Report](link)
-
-Member: Cem Sarpkaya
-Responsibilities: 
-Main contributions: 
-Management related significant issues: 
-Additional information (optional): 
-***
-Muhammet Ali Topcu
-
-[Member: Muhammet Ali Topcu's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu-Individual-Contribution-Report)
-
+* [Muhammet Ali Topcu's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu-Individual-Contribution-Report)
 ***
 
 # <a name="deliverables">6. Project Deliverables</a>
