@@ -278,26 +278,101 @@ GitHub Discussions and Issues were helpful for creating tasks, discussing tasks,
 During meetings, we distribute the tasks that we need to complete that week and decide on a deadline for that tasks. In addition, we try to observe each others' work so that everything is fine with the project.
 
 ### <a name="individual-reports">5. Individual Contribution Reports</a>
+***
+Kübra Aksu
 
-* [Kübra Aksu's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report)
+[Member: Kübra Aksu's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report)
 
-* [Furkan Bülbül's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül's-Individual-Contribution-Report)
+Member: Kübra Aksu, Group 1
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+***
+Furkan Bülbül
 
-* [Sezer Çot's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Individual-Contribution-Report-for-Sezer-Çot)
+[Member: Furkan Bülbül's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül's-Individual-Contribution-Report)
 
-* [Alperen Dağı's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Da%C4%9F%C4%B1's-Individual-Contribution-Report)
+Member: Furkan Bülbül
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+***
+Sezer Çot
 
-* [Ilgaz Er's Individual Report](link)
+[Member: Sezer Çot's Individual Report](link)
 
-* [Harun Reşid Ergen's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen-Individual-Contribution-Report)
+Member: Sezer Çot
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+***
+Alperen Dağı
 
-* [Çağrı Gülbeycan's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Çağrı-Gülbeycan-Individual-Contribution-Report)
+[Member: Alperen Dağı's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Da%C4%9F%C4%B1's-Individual-Contribution-Report)
 
-* [Volkan Öztürk's Individual Report](link)
+Member: Alperen Dağı
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+***
+Ilgaz Er
 
-* [Cem Sarpkaya's Individual Report](link)
+[Member: Ilgaz Er's Individual Report](link)
 
-* [Muhammet Ali Topcu's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu-Individual-Contribution-Report)
+Member: Ilgaz Er
+Responsibilities: 
+Main contributions: 
+Management related significant issues:
+Additional information (optional): 
+***
+Harun Reşid Ergen
+
+[Member: Harun Reşid Ergen's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen-Individual-Contribution-Report)
+
+Member: Harun Reşid Ergen
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+***
+Çağrı Gülbeycan
+
+[Member: Çağrı Gülbeycan's Individual Report](link)
+
+Member: Çağrı Gülbeycan
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+***
+Volkan Öztürk
+
+[Member: Volkan Öztürk's Individual Report](link)
+
+Member: Volkan Öztürk
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+***
+Cem Sarpkaya
+
+[Member: Cem Sarpkaya's Individual Report](link)
+
+Member: Cem Sarpkaya
+Responsibilities: 
+Main contributions: 
+Management related significant issues: 
+Additional information (optional): 
+***
+Muhammet Ali Topcu
+
+[Member: Muhammet Ali Topcu's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu-Individual-Contribution-Report)
+
 ***
 
 # <a name="deliverables">6. Project Deliverables</a>
@@ -874,37 +949,33 @@ Since Buğra worked in the development in project for a long time he knows the s
 <details>
   <summary><h3> Software Design: Sequence Diagram</summary>
 
+<img width="889" alt="image" src="https://user-images.githubusercontent.com/85035781/230995015-823602c2-998e-402e-96c5-d6bd7af6d5b3.png">
+<img width="773" alt="image" src="https://user-images.githubusercontent.com/85035781/230995105-ef3a0a86-2fe2-40ff-bf3c-d23a85b07aab.png">
+
+<img width="677" alt="image" src="https://user-images.githubusercontent.com/85035781/230995224-228ecf90-369f-44e2-8bef-d3070af0ef78.png">
+
+
+<img width="821" alt="image" src="https://user-images.githubusercontent.com/85035781/230995286-49acb78a-0f1f-48a8-9180-32b5471524c8.png">
+
+<img width="850" alt="image" src="https://user-images.githubusercontent.com/85035781/230995342-5a28e4d7-0df2-47fa-89ec-101283740903.png">
+<img width="874" alt="image" src="https://user-images.githubusercontent.com/85035781/230995404-93d1a1d6-d830-4784-8097-280d5175d846.png">
+<img width="1254" alt="image" src="https://user-images.githubusercontent.com/85035781/230995543-0efd984b-de52-4147-9053-18c6b6eef663.png">
+<img width="1253" alt="image" src="https://user-images.githubusercontent.com/85035781/230995610-eefddbb2-fd50-4d93-965e-cfb14e0a7dff.png">
+<img width="1090" alt="image" src="https://user-images.githubusercontent.com/85035781/230995740-5634d17d-c137-4f88-a08f-5f5441416b0b.png">
+<img width="810" alt="image" src="https://user-images.githubusercontent.com/85035781/230995827-9a50abb8-a6ab-44bd-bc20-b5e0679c0ab4.png" height="600>
+
 </details>
 
 <details>
   <summary><h3> Project Plan </summary>
 
-![352-Group1-ProjectPlan-01](https://user-images.githubusercontent.com/42305974/230995376-1a1226d9-6141-4adb-bfca-526d47860528.png)
-![352-Group1-ProjectPlan-02](https://user-images.githubusercontent.com/42305974/230995395-86929c2d-4516-442b-bf0e-62bf29426be0.png)
-![352-Group1-ProjectPlan-03](https://user-images.githubusercontent.com/42305974/230995415-e264e074-7d5b-4566-87df-49b16f0c98bd.png)
-![352-Group1-ProjectPlan-04](https://user-images.githubusercontent.com/42305974/230995422-70b01385-1eec-4ae7-8e19-b4212eaac6a9.png)
-![352-Group1-ProjectPlan-05](https://user-images.githubusercontent.com/42305974/230995434-ef60b588-6ab6-430a-a16e-32d62b14561f.png)
-![352-Group1-ProjectPlan-06](https://user-images.githubusercontent.com/42305974/230995441-041c64a5-e852-4449-977d-7e6dc2e5d5b0.png)
-![352-Group1-ProjectPlan-07](https://user-images.githubusercontent.com/42305974/230995500-dc2728b2-294e-4546-b58d-403df810b166.png)
-![352-Group1-ProjectPlan-08](https://user-images.githubusercontent.com/42305974/230995504-30bc0031-958e-49dd-9956-47189724bb77.png)
-![352-Group1-ProjectPlan-09](https://user-images.githubusercontent.com/42305974/230995514-f7f3bf75-f19d-4498-91b8-f0747a95b655.png)
-![352-Group1-ProjectPlan-10](https://user-images.githubusercontent.com/42305974/230995519-e5a5133e-74d8-4d3d-b533-60c7cc12ca1c.png)
-![352-Group1-ProjectPlan-11](https://user-images.githubusercontent.com/42305974/230995535-0d09e4f7-838f-475f-a7ab-a1e55a58823b.png)
-![352-Group1-ProjectPlan-12](https://user-images.githubusercontent.com/42305974/230995568-0f6282a3-7dcf-4561-8a33-3b6540bc4faa.png)
-![352-Group1-ProjectPlan-13](https://user-images.githubusercontent.com/42305974/230995584-934097c7-4cf7-4a78-8201-fb6c2e969c9f.png)
-![352-Group1-ProjectPlan-14](https://user-images.githubusercontent.com/42305974/230995594-dc25e263-2aa9-4005-ba5e-774770f6c51f.png)
-![352-Group1-ProjectPlan-15](https://user-images.githubusercontent.com/42305974/230995602-187f1a98-c4b2-4b65-8766-5b8be6d679c4.png)
-![352-Group1-ProjectPlan-16](https://user-images.githubusercontent.com/42305974/230995611-84a6b396-167a-4855-a891-d901b14f7e15.png)
-![352-Group1-ProjectPlan-17](https://user-images.githubusercontent.com/42305974/230995626-357dabc4-7766-4399-a59b-14df5d21da32.png)
-![352-Group1-ProjectPlan-18](https://user-images.githubusercontent.com/42305974/230995642-8a834bb6-fad8-4a44-89b7-e034b15611bf.png)
-![352-Group1-ProjectPlan-19](https://user-images.githubusercontent.com/42305974/230995657-41ee1953-f75e-455f-ad80-15a91d81d56a.png)
-![352-Group1-ProjectPlan-20](https://user-images.githubusercontent.com/42305974/230995668-5b9c2c05-9fcc-42cf-a6f0-7ff1a5eb0ea2.png)
 </details>
+
 
 <details>
   <summary><h3> RAM (Responsibility Assignment Matrix) </summary>
-    <img src="https://user-images.githubusercontent.com/83069560/230993225-c7ec04c8-252b-4e6c-8ea8-93d79de1cdd8.png" alt="RAM1">
-    <img src="https://user-images.githubusercontent.com/83069560/230993203-33ce312b-9335-426b-8841-3fffb9f25ad9.png" alt="RAM2">
+    <img src="https://user-images.githubusercontent.com/83069560/230989791-bdc3503a-681f-4510-8179-91d0eecde0a5.png" alt="group1RAM - Sayfa1-1">
+    <img src="https://user-images.githubusercontent.com/83069560/230989816-9a747aab-d191-40e0-93e3-272370c6a97a.png" alt="group1RAM - Sayfa1-2">
 </details>
 
 
