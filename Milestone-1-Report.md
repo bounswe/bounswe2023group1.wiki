@@ -281,7 +281,7 @@ During meetings, we distribute the tasks that we need to complete that week and 
 ***
 Kübra Aksu
 
-[Member: Kübra Aksu's Individual Report](link)
+[Member: Kübra Aksu's Individual Report](https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report)
 
 Member: Kübra Aksu, Group 1
 Responsibilities: 
