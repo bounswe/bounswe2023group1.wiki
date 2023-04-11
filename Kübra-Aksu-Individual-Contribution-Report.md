@@ -2,6 +2,15 @@
 
 I am Kübra Aksu. I am contributing Group 1 during this semester, on the project "Disaster Response Platform".
 
+## Responsibilities
+
+- Carrying out investigations into diverse subjects linked to the project.
+- Producing and revising wiki pages as necessary.
+- Passionately involved in various project aspects, from issue management to content creation, discussions, research, and diagramming. Prioritized clear communication and attentive issue tracking.
+- Fostered a positive and collaborative environment by participating in meetings, providing insights, and supporting teammates.
+- Contributed to mockups, use cases, and diagrams, creating a clear project vision.
+- Pursued valuable external connections through a demo with an industry expert.
+
 ## Main Contributions
 
 -	Issue Management: 
@@ -151,14 +160,6 @@ _Issues:_ [#35](https://github.com/bounswe/bounswe2023group1/issues/35)
 
 _Issues:_ [#20](https://github.com/bounswe/bounswe2023group1/issues/20) [#21](https://github.com/bounswe/bounswe2023group1/issues/21) [#23](https://github.com/bounswe/bounswe2023group1/issues/23) [#28](https://github.com/bounswe/bounswe2023group1/issues/28) [#33](https://github.com/bounswe/bounswe2023group1/issues/33) [#64](https://github.com/bounswe/bounswe2023group1/issues/64) [#84](https://github.com/bounswe/bounswe2023group1/issues/84) [#105](https://github.com/bounswe/bounswe2023group1/issues/105) 
 
-
-## Main contributions
-
-- Passionately involved in various project aspects, from issue management to content creation, discussions, research, and diagramming. Prioritized clear communication and meticulous issue tracking.
-- Fostered a positive and collaborative environment by participating in meetings, providing insights, and supporting teammates.
-- Contributed to mockups, use cases, and diagrams, creating a clear project vision.
-- Pursued valuable external connections and collaborations through a demo with an industry expert.
-- Overall, I think I have played a significant role in the project's success through dedication to effective communication, issue tracking, and high-quality contributions. Committed to collaboration and continuous improvement.
 
 ## Management Related Significant Issues
 
