@@ -1,6 +1,6 @@
 ## Member  
 
-Kübra Aksu, Group 1 - Disaster Response Platform. BOUNSWE2023/1
+Kübra Aksu, BOUNSWE2023/1 Disaster Response Platform 
 
 ## Responsibilities
 
