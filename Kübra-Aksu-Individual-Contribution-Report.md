@@ -1,7 +1,5 @@
 ## Kübra Aksu - BOUNSWE2023/1 
 
-## Member  
-
 I am Kübra Aksu. I am contributing Group 1 during this semester, on the project "Disaster Response Platform".
 
 ## Responsibilities
