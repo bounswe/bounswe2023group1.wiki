@@ -2,7 +2,7 @@
 
 I am Kübra Aksu. I am contributing Group 1 during this semester, on the project "Disaster Response Platform".
 
-## Responsibilities
+## Main Contributions
 
 -	Issue Management: 
 
@@ -158,5 +158,8 @@ _Issues:_ [#20](https://github.com/bounswe/bounswe2023group1/issues/20) [#21](ht
 - Fostered a positive and collaborative environment by participating in meetings, providing insights, and supporting teammates.
 - Contributed to mockups, use cases, and diagrams, creating a clear project vision.
 - Pursued valuable external connections and collaborations through a demo with an industry expert.
-
 - Overall, I think I have played a significant role in the project's success through dedication to effective communication, issue tracking, and high-quality contributions. Committed to collaboration and continuous improvement.
+
+## Management Related Significant Issues
+
+As an enthusiastic and attentive team member, I've fostered a professional and collaborative atmosphere by encouraging open communication, strategic task delegation, and diligent milestone monitoring. By administering project resources effectively,I've empowered our team members to contribute their unique skills and perspectives. I've inspired our team to continually strive for excellence and innovation, nurturing a close-knit environment where every voice is valued and heard.
