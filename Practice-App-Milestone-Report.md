@@ -35,7 +35,7 @@ The central functionality of our application is designed to serve as a conduit b
 
 ## URL of Practice App Code and the Tag
 * GitHub Repository: [practice-app](https://github.com/bounswe/bounswe2023group1/tree/main/practice-app)
-* Tag: [Group1-Practice-App-Release-v.0.1](https://github.com/bounswe/bounswe2023group1/tree/main/practice-app/releases/tag/Group1-Practice-App-Release-v.0.1)
+* Tag: [Group1-Practice-App-Release-v.0.1](https://github.com/bounswe/bounswe2023group1/releases/tag/Group1-Practice-App-Release-v.0.1)
 
 ## URL of Deployed Application
 
