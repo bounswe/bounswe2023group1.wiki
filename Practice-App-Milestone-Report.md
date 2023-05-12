@@ -105,6 +105,6 @@ These experiences, while initially challenging, have improved our ability to wor
 - Furkan Bülbül - [Individual Contribution Report](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül's-Individual-Contribution-Report)
 - Harun Reşid Ergen - [Individual Contribution Report](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen-Practice-App-Contribution-Report)
 - Ilgaz Er - [Individual Contribution Report](https://github.com/bounswe/bounswe2023group1/wiki/Ilgaz-Er-Practice-App-Individual-Contribution-Report)
-- Kübra Aksu - [Individual Contribution Report](https://github.com/bounswe/bounswe2023group1/wiki/K%C3%BCbra-Aksu-Milestone-2-Report)
+- Kübra Aksu - [Individual Contribution Report](https://github.com/bounswe/bounswe2023group1/wiki/K%C3%BCbra-Aksu-Individual-Contribution-Report)
 - Muhammet Ali Topcu - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu---Individual-Contribution-Report-2)
 - Volkan Öztürk - [Individual Contribution Report](https://github.com/bounswe/bounswe2023group1/wiki/Volkan-%C3%96zt%C3%BCrk-Individual-Contribution-Report-2)
