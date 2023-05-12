@@ -75,7 +75,7 @@ For example, to make a POST request to an endpoint http://app.Group1.com/api/exa
 6. Press Enter to make the request. The response will be displayed in the terminal.
 
 ## Building the Application with Docker
-1. Clone the repository: git clone https://github.com/GroupX/Practice-App.git
+1. Clone the repository: git clone https://github.com/bounswe/bounswe2023group1.git
 2. Navigate to the project directory: cd Practice-App
 3. Build and run the Docker image: docker-compose up --build
 
