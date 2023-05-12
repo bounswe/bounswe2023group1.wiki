@@ -14,16 +14,16 @@
 <details>
       <summary>2. Individual Contributions</summary>
 
-* [2.1. Alperen Dağı Contributions](#alperen-dağı-contributions)
-* [2.2. Cem Sarpkaya Contributions](#cem-sarpkaya-contributions)
-* [2.3. Çağrı Gülbeycan Contributions](#çağrı-gülbeycan-contributions)
-* [2.4. Furkan Bülbül Contributions](#furkan-bülbül-contributions)
-* [2.5. Harun Reşid Ergen Contributions](#harun-reşid-ergen-contributions)
-* [2.6. Ilgaz Er Contributions](#ilgaz-er-contributions)
-* [2.7. Kübra Aksu Contributions](#kübra-aksu-contributions)
-* [2.8. Muhammet Ali Topcu Contributions](#muhammet-ali-topcu-contributions)
-* [2.9. Sezer Çot Contributions](#sezer-çot-contributions)
-* [2.10. Volkan Öztürk Contributions](#volkan-öztürk-contributions)
+* [2.1. Alperen Dağı Contributions](#individual-contributions)
+* [2.2. Cem Sarpkaya Contributions](#individual-contributions)
+* [2.3. Çağrı Gülbeycan Contributions](#individual-contributions)
+* [2.4. Furkan Bülbül Contributions](#individual-contributions)
+* [2.5. Harun Reşid Ergen Contributions](#individual-contributions)
+* [2.6. Ilgaz Er Contributions](#individual-contributions)
+* [2.7. Kübra Aksu Contributions](#individual-contributions)
+* [2.8. Muhammet Ali Topcu Contributions](#individual-contributions)
+* [2.9. Sezer Çot Contributions](#individual-contributions)
+* [2.10. Volkan Öztürk Contributions](#individual-contributions)
 </details>
 
 # Executive Summary
