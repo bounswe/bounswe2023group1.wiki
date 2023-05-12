@@ -39,7 +39,7 @@ The central functionality of our application is designed to serve as a conduit b
 
 ## URL of Deployed Application
 
-* Deployed Application: http://app.group1.com/
+* Deployed Application: http://164.92.230.66/
 
 ## Testing the Application
 <h4>Using a Web Browser:</h4>
