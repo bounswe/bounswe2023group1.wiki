@@ -73,6 +73,8 @@ Body:
 
 
 
+## Significant Work
+I have done some code reviews. Besides I have attended some discord meetings to help the process.
 
 ## ## Challenges
 The whole project was very challenging for me because I had no previous knowledge of Java Spring Boot and React. I suggested using Django for the project. However, many people in our team have previous experience with Java Spring Boot. Therefore, we went on with Java Spring Boot and React. Therefore, I have learned many things. The most challenging part was resolving conflict issues for pull requests until I got used to it. Then I can say building the project and opening it with docker was the most challenging part.
