@@ -28,13 +28,12 @@
 
 # Executive Summary
 ## Summary of Project and Overall Status
-Our group has successfully developed a practice application with the primary goal of gaining hands-on experience in team-based software development. Our application is a simple yet effective tool that serves a purpose of integrating useful APIs for the Disaster Response Platform. Currently, the project is in its initial phase, with the majority of the basic functionality of the APIs implemented and tested.
+Our group has successfully developed a practice application aimed at utilizing APIs that could be useful for an effective Disaster Response Platform and enhancing our proficiency in collaborative software development. Currently, the project is in its initial phase, with the majority of the basic functionality of the APIs implemented and tested.
 
 ## Description of the Basic Functionality
-Our application's fundamental functionality revolves around to provide users a basic interface to use our APIs easily and effectively and access the functional information they want. This functionality is fully realized using a backend built with Maven Java Springboot and a frontend designed using React. The overall status of our project is positive, with all team members contributing effectively and collaboratively, resulting in productive outcomes.
+The central functionality of our application is designed to serve as a conduit between users and a suite of valuable APIs, making it possible to access critical information with ease and efficiency. Powered by a robust backend constructed with Maven, Java, and Spring Boot, and a user-friendly frontend designed with React, our application has been built for users to easily and effectively access our APIs and obtain the functional information they need in a disaster scenario.
 
 ## URL of Practice App Code and the Tag
-
 * GitHub Repository: [practice-app](https://github.com/bounswe/bounswe2023group1/tree/main/practice-app)
 * Tag: [Group1-Practice-App-Release-v.0.1](https://github.com/bounswe/bounswe2023group1/tree/main/practice-app/releases/tag/Group1-Practice-App-Release-v.0.1)
 
