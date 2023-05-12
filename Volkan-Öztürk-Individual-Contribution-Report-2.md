@@ -29,7 +29,7 @@ This API endpoint allows user to translate given source text into destination la
 
 ## Sample Calls
 ### Sample Request: 1
-Request: GET http://localhost:80/api/translation?sourceText="Hello World"&destLang=fr
+Request: GET [http://localhost:80/api/translation?sourceText="Hello World"&destLang=fr]()
 
 Response:\
  Header:\
