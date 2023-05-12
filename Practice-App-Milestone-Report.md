@@ -106,4 +106,4 @@ These experiences, while initially challenging, have improved our ability to wor
 - Ilgaz Er - [Individual Contribution Report](insert link here)
 - Kübra Aksu - [Individual Contribution Report](insert link here)
 - Muhammet Ali Topcu - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu---Individual-Contribution-Report-2)
-- Volkan Öztürk - [Individual Contribution Report](https://github.com/bounswe/bounswe2023group1/wiki/Volkan-%C3%96zt%C3%BCrk-Practice-App-Contribution-Report)
+- Volkan Öztürk - [Individual Contribution Report](https://github.com/bounswe/bounswe2023group1/wiki/Volkan-%C3%96zt%C3%BCrk-Individual-Contribution-Report-2)
