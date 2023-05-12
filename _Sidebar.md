@@ -71,7 +71,11 @@
                     </details>
         </details>
     </li>
-  </ul>
+<li>
+        <details>
+            <summary>📈 Milestone 2 </summary>
+            <ul><li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Practice-App-Milestone-Report">Milestone 2 Report</a></li>
+  </ul></details>
 </details>
 
 <details>
