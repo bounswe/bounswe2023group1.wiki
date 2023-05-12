@@ -110,10 +110,13 @@ It verifies that the save() method of the nasaDataRepository is called once with
 <img width="1028" alt="Screenshot 2023-05-13 at 00 44 27" src="https://github.com/bounswe/bounswe2023group1/assets/67320250/6ae47271-8812-46af-9b7f-d41f2979fb28">
 
 <img width="541" alt="Screenshot 2023-05-13 at 00 45 32" src="https://github.com/bounswe/bounswe2023group1/assets/67320250/320192c3-ba8e-4429-87dc-9e4b3fc44ea7">
+
 The code snippet performs a GET request using the fetch() function. It sends a request to the specified URL with the inputText value as a query parameter. The response is processed by extracting the JSON data and updating the responseText state variable. Any errors that occur during the request or response handling are caught and logged to the console.
 
 
+
 <img width="488" alt="Screenshot 2023-05-13 at 00 46 25" src="https://github.com/bounswe/bounswe2023group1/assets/67320250/d6ad0d2a-95dd-44e1-985f-9c172b65095d">
+
 The code snippet performs a POST request using the fetch() function. It sends a request to the api/nasa/save URL with the specified options: method: 'POST', body: JSON.stringify({ inputText }), and headers: 'Content-Type': 'application/json'. The response is processed in a chain of .then() methods that log the response and display success alerts. Any errors are caught and logged in the .catch() block.
 
 
