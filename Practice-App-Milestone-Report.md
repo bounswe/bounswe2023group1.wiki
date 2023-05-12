@@ -215,16 +215,7 @@ These experiences, while initially challenging, have improved our ability to wor
   <summary>
     <h3>Muhammet Ali Topcu Contributions</h3>
   </summary>
-  <ul>
-    <li>Their own name (as section name)</li>
-    <li>Links to important issues (git issues) and wiki documentation related to practice application</li>
-    <li>The name, route, description of utilized third party URIs</li>
-    <li>The name, route, description of the created API functions</li>
-    <li>Description of unit tests. You can include code fragments to illustrate.</li>
-    <li>Sample calls: Show a transcript of a request and response for the API functions you used and that you provide. The transcript should include the request and the detailed response (headers, status code, json etc.)</li>
-    <li>Any other significant work related to this release (such as Docker, AWS, DB, Framework)</li>
-    <li>Describe any challenges you met during implementation.</li>
-  </ul>
+  <a href="https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu---Individual-Contribution-Report-2">Muhammet Ali Topcu - Individual Contribution Report 2</a>
 </details>
 
 <details>
