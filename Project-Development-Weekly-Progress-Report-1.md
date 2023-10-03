@@ -28,6 +28,7 @@
 | Decide on project name | [#5](#) | Team | 10.10.2023 | 15mins |
 | Cross-team technology sync - verify that these technologies are compatible | [#6](#) | Team | 10.10.2023 | 1hr | 15mins |
 | Review the class diagram , use case diagram, sequence diagram | [#7](#) | Team | 10.10.2023 | 4hr | 5hr |
+| Reorganize the home page of wiki| [#8](#)| Team | 10.10.2023| 30mins | 
 
 ## Risks
 - Extended user roles (e.g., facilitator, responder) may require additional fields that we did not consider in the initial design. We will address these issues as they arise.
