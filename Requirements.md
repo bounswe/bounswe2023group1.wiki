@@ -70,8 +70,10 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 
 ### 1.1 User Requirements
 
-- 1.1.1 Users shall be able to create an account on the system.
-- 1.1.2 Users shall have at least one of the roles below:
+- 1.1.1 User Registration
+     > - Users shall be able to create an account on the system.
+- 1.1.2 User Roles
+     > - Users shall have at least one of the roles below:
 
   - 1.1.2.1 Victim
      > - 1.1.2.1.1 Any user should be able to assume the role of a victim after providing the necessary information to the system.
@@ -128,21 +130,26 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
     > - 1.1.2.5.8 Administrators can send notifications to other administrators.
     > - 1.1.2.5.9 Administrators have access to live system statistics.
 
-- 1.1.3. Users shall be able to view the map and share their current location information on the map.
-- 1.1.4. Users shall be able to search and filter the information provided by facilitators.
-- 1.1.5. Users can report warnings about current disasters.
+- 1.1.3. Location Services
+    > - Users shall be able to view the map and share their current location information on the map.
+- 1.1.4. Information Filtering
+    > - Users shall be able to search and filter the information provided by facilitators.
+- 1.1.5. Disaster Reporting
+    > - Users can report warnings about current disasters.
 
 ### 1.2 System Requirements
+
+- Disaster Requirements
 
 - 1.2.1 Multi-hazard support
    > - 1.2.1.1 The system shall provide multi-hazard support. The system shall support various types of disasters and emergencies, including natural disasters (e.g. earthquakes, floods, hurricanes), man-made disasters (e.g. explosions, fires, terrorist attacks), and public health emergencies (e.g. pandemics, epidemics). The system must be flexible enough to accommodate different needs and response strategies based on the disaster type.
 
-- 1.2.2. Multilingual Support
+- 1.2.2 Multilingual Support
     > - 1.2.2.1. The platform must support multiple languages to cater to a diverse user base.
 
 - 1.2.3 Resource Management 
 
-  - 1.2.3.1. Digitized resources
+  - 1.2.3.1. Digital Resources
     > - 1.2.3.1.2. Resources must be digitized and quantified in the system.
 
   - 1.2.3.2. Categorization of resources
@@ -182,7 +189,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
     > - 1.2.5.1.3. The system shall ensure that all required fields are filled in before an action can be created.
     > - 1.2.5.1.4. The system shall provide a feature to categorize the actions based on different types of actions such as transportation, supply delivery, medical aid, etc.
 
-  - 1.2.5.2. Assigning tasks
+  - 1.2.5.2. Task Assignment:
     > - 1.2.5.2.1. The system shall allow authorized users to assign specific tasks to other users.
     > - 1.2.5.2.2. The system shall allow authorized users to set deadlines for task completion.
 
