@@ -71,7 +71,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 ### 1.1 User Requirements
 
 - 1.1.1 User Registration
-     > - Users shall be able to create an account on the system.
+     > - Users shall be able to create an account on the system. Considering emergency situations, account creation is not mandatory situation.
 - 1.1.2 User Roles
      > - Users shall have at least one of the roles below:
 
