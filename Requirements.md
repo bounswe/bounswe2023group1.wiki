@@ -217,7 +217,7 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 ### 2.1 Security and Privacy
 
 - 2.1.1. Data protection regulations
-  > - 2.1.1.1 The platform should prioritize and comply with data protection regulations such as GDPR/KVKK
+  > - 2.1.1.1 The platform shall prioritize and fully comply with applicable data protection regulations, including but not limited to the General Data Protection Regulation (GDPR) in Europe and the KVKK (Kişisel Verilerin Korunması Kanunu) in Turkey, to ensure the lawful and ethical handling of user data.
 
 - 2.1.2. Personal information protection and confidentiality
-  > - 2.1.2.1 Personal information and contact details of individuals affected by the disaster should be protected and kept confidential.
+  > - 2.1.2.1 The platform shall implement robust measures to safeguard the personal information and contact details of individuals affected by disasters, ensuring their privacy and confidentiality are maintained at all times. This includes encryption, access controls, and secure data storage practices.
