@@ -6,14 +6,17 @@
   </summary>
   <ul>
     <li><a href="Alperen-Dağı">Alperen Dağı</a></li>
-    <li><a href="Cem-Sarpkaya">Cem Sarpkaya</a></li>
+    <li><strike><a href="Cem-Sarpkaya">Cem Sarpkaya</a></strike></li>
     <li><a href="Çağrı-Gülbeycan">Çağrı Gülbeycan</a></li>
+    <li><a href="Elif-Tokluoğlu">Elif Tokluoğlu</a></li>
     <li><a href="Furkan-Bülbül">Furkan Bülbül</a></li>
     <li><a href="Harun-Reşid-Ergen">Harun Reşid Ergen</a></li>
+    <li><a href="Hüseyin-Türker-Erdem">Hüseyin Türker Erdem</a></li>
     <li><a href="Ilgaz-Er">Ilgaz Er</a></li>
     <li><a href="Kübra-Aksu">Kübra Aksu</a></li>
     <li><a href="Muhammet-Ali-Topcu">Muhammet Ali Topcu</a></li>
-    <li><a href="Sezer-Çot">Sezer Çot</a></li>
+    <li><a href="Orkan-Akısu">Orkan Akısu</a></li>
+    <li><strike><a href="Sezer-Çot">Sezer Çot</a></strike></li>
     <li><a href="Volkan-Öztürk">Volkan Öztürk</a></li>
   </ul>
 </details>
@@ -21,6 +24,10 @@
 <details>
   <summary>
     <h4>📅 Meetings</h4>
+  </summary>
+  <details>
+  <summary>
+   <h5>Cmpe352</h5>
   </summary>
   <ul>
     <li><a href="Meeting-1-(05.03.2023)">Meeting 1 (05.03.2023)</a></li>
@@ -36,6 +43,19 @@
     <li><a href="Meeting 11 (08.04.2023)">Meeting 11 (08.04.2023)</a></li>
     <li><a href="Meeting 12 (09.04.2023)">Meeting 12 (09.04.2023)</a></li>
   </ul>
+  </details>
+  <details>
+  <summary>
+  <h5>Cmpe451</h5>
+  </summary>
+  <ul>
+  <li>...</li>
+  </ul>
+  </details>
+
+
+ 
+
 </details>
 
 *** 
