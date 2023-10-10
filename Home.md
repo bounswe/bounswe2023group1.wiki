@@ -64,6 +64,14 @@ On this Wiki, you will find information about our project's team members, meetin
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül">Furkan Bülbül</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Cem-Sarpkaya">Cem Sarpkaya</a></td>
     </tr>
+    <tr>
+      <td>
+        <img width="150" height="150" src="https://www.linkpicture.com/q/turker_profile.jpeg">
+      </td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/H%C3%BCseyin-T%C3%BCrker-Erdem">Hüseyin Türker Erdem</a></td>
+    </tr>
   </tbody>
 </table>
 
