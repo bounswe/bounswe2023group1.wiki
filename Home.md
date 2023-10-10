@@ -114,6 +114,9 @@ On this Wiki, you will find information about our project's team members, meetin
 * [Meeting 8 (25.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-8-(25.03.2023))
 * [Meeting 9 (28.03.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-9-(28.03.2023))
 * [Meeting 10 (04.04.2023)](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-10-(04.04.2023))
+## 📅  Meeting Notes of CmpE451
+* [Meeting 1](meeting-1-url) 
+
 
 ***
 
@@ -145,5 +148,6 @@ On this Wiki, you will find information about our project's team members, meetin
 * [Personal Information Page Template](https://github.com/bounswe/bounswe2023group1/wiki/Personal-Information-Page-Template)
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2023group1/wiki/Meeting-Notes-Template)
 * [Issue Template](https://github.com/bounswe/bounswe2023group1/wiki/Issue-Template)
+* [Lab Report Template](https://github.com/bounswe/bounswe2023group1/wiki/Lab-Report-Template)
 
 ***
