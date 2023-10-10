@@ -165,6 +165,9 @@
     <li><a href="Personal-Information-Page-Template">Personal Information Page Template</a></li>
     <li><a href="Meeting-Notes-Template">Meeting Notes Template</a></li>
     <li><a href="Issue-Template">Issue Template</a></li>
+    <li><a href="Lab-Report-Template">Lab Report Template</a></li>
+
+
   </ul>
 </details>
 
