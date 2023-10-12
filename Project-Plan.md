@@ -1,5 +1,3 @@
 # Project Plan
 
-[Project Plan](https://app.instagantt.com/shared/652841d0b57d49346efb4e12)
-
-![image](https://github.com/bounswe/bounswe2023group1/assets/67320250/f2a20904-4903-4265-8513-6f115fe35517)
+![ProjectPlan](https://github.com/bounswe/bounswe2023group1/assets/87599787/a1a770a5-9940-4bcc-9d5b-af829c8422c9)
