@@ -55,13 +55,17 @@
  
 <details>
 
+
+<details>
 <summary>
        <h4>Project Plan</h4>
 </summary>
 <ul>
-        <li><a href="Project-Plan">Project Plan v1.0</a></li>
-</ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Project-Plan">Project Plan v1.0</a></li>
+  </ul>
 </details>
+
+
 
 
 <summary>
