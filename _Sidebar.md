@@ -75,18 +75,21 @@
 </summary>
 <ul>
     <li>
-        <details>
-            <summary>📈 Milestone 1 </summary>
-            <ul>
-                <li>
                     <details>
-                        <summary>Milestone 1 Report </summary>
+                        <summary>📈 Cmpe352- Milestone 1 Report </summary>
                         <ul>
                             <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Report">Milestone 1 Report</a></li>
                         </ul>
                     </details>
-                    <details>
-                        <summary>Individual Contribution Reports </summary>
+<li>
+        <details>
+            <summary>📈 Cmpe352- Milestone 2 Report</summary>
+            <ul><li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Practice-App-Milestone-Report">Milestone 2 Report</a></li>
+  </ul></details>
+
+<li>
+        <details>
+            <summary>📈 Cmpe352- Individual Contribution Reports </summary>
                         <ul>
                             <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Dağı's-Individual-Contribution-Report">Alperen Dağı's Individual Contribution Report</a></li>
                             <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu-Individual-Contribution-Report">Kübra Aksu Individual Contribution Report</a></li>
@@ -97,14 +100,7 @@
 <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Çağrı-Gülbeycan-Individual-Contribution-Report">Çağrı Gülbeycan Individual Contribution Report</a></li>
                             <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Volkan-Öztürk-Individual-Contribution-Report">Volkan Öztürk Individual Contribution Report</a></li>
                     </details>
-        </details>
-    </li>
-<li>
-        <details>
-            <summary>📈 Milestone 2 </summary>
-            <ul><li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Practice-App-Milestone-Report">Milestone 2 Report</a></li>
-  </ul></details>
-</details>
+
 </details>
 
 
