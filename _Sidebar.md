@@ -67,7 +67,7 @@
 
 
 
-
+<details>
 <summary>
        <h4>📍 Milestones </h4>
 </summary>
