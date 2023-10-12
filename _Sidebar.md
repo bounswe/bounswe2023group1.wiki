@@ -58,9 +58,6 @@
 
 </details>
 
-*** 
-### **_PROJECT PLAN_**
-
 <details>
 
 <summary>
