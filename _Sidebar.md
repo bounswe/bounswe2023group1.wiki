@@ -52,22 +52,24 @@
   <li>...</li>
   </ul>
   </details>
+
+
  
-<details>
 
-
-<details>
-<summary>
-       <h4>Project Plan</h4>
-</summary>
-<ul>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Project-Plan">Project Plan v1.0</a></li>
-  </ul>
 </details>
 
-
+*** 
+### **_PROJECT PLAN_**
 
 <details>
+
+<summary>
+       <h4>Project Plan </h4>
+</summary>
+<ul>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Project-Plan">Project Plan</a></li>
+</ul>
+
 <summary>
        <h4>📍 Milestones </h4>
 </summary>
