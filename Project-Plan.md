@@ -1,3 +1,3 @@
 # Project Plan
 
-![ProjectPlan](https://github.com/bounswe/bounswe2023group1/assets/87599787/a1a770a5-9940-4bcc-9d5b-af829c8422c9)
+![image (1)](https://github.com/bounswe/bounswe2023group1/assets/67320250/60f767ce-7c0d-4f43-a558-f7f368041b77)
