@@ -67,6 +67,7 @@
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Project-Plan">Project Plan v1.0</a></li>
 </ul>
 
+<details>
 <summary>
        <h4>📍 Milestones </h4>
 </summary>
@@ -102,6 +103,8 @@
             <ul><li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Practice-App-Milestone-Report">Milestone 2 Report</a></li>
   </ul></details>
 </details>
+</details>
+
 
 <details>
 <summary>
