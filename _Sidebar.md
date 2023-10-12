@@ -52,17 +52,19 @@
   <li>...</li>
   </ul>
   </details>
-
-
  
+<details>
+
 <summary>
-       <h4>Project Plan </h4>
+       <h4>Project Plan</h4>
 </summary>
 <details>
 <ul>
         <li><a href="Project-Plan">Project Plan v1.0</a></li>
 </ul>
 </details>
+</details>
+
 
 <summary>
        <h4>📍 Milestones </h4>
@@ -70,7 +72,7 @@
 <ul>
     <li>
         <details>
-            <summary>📈 CMPE 352 </summary>
+            <summary>📈 Milestone 1 </summary>
             <ul>
                 <li>
                     <details>
