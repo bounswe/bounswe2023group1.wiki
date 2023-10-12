@@ -78,7 +78,7 @@ On this Wiki, you will find information about our project's team members, meetin
 *** 
 
 ## 📋 Project Plan
-* [Project Plan](https://github.com/bounswe/bounswe2023group1/milestone/4)
+* [Project Plan](https://github.com/bounswe/bounswe2023group1/wiki/Project-Plan)
 
 *** 
 
