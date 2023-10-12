@@ -77,13 +77,18 @@ On this Wiki, you will find information about our project's team members, meetin
 
 *** 
 
+## 📋 Project Plan
+* [Project Plan](https://github.com/bounswe/bounswe2023group1/milestone/4)
+
+*** 
+
 ## 🛣  Milestones
 * [Diagrams](https://github.com/bounswe/bounswe2023group1/milestone/4)
 * [MOCK-UP](https://github.com/bounswe/bounswe2023group1/milestone/3)
 * [Requirement Elicitation](https://github.com/bounswe/bounswe2023group1/milestone/2)
 * [Who We Are](https://github.com/bounswe/bounswe2023group1/milestone/1)
 
-*** 
+***
 
 ## 📋 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2023group1/wiki/Requirements)
