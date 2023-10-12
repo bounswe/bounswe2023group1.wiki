@@ -70,7 +70,7 @@
 <ul>
     <li>
         <details>
-            <summary>📈 Milestone 1 </summary>
+            <summary>📈 CMPE 352 </summary>
             <ul>
                 <li>
                     <details>
