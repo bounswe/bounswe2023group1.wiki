@@ -58,9 +58,11 @@
 <summary>
        <h4>Project Plan </h4>
 </summary>
+<details>
 <ul>
-        <li><a href="Project-Plan">Project Plan</a></li>
+        <li><a href="Project-Plan">Project Plan v1.0</a></li>
 </ul>
+</details>
 
 <summary>
        <h4>📍 Milestones </h4>
