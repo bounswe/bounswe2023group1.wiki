@@ -28,16 +28,13 @@ On this Wiki, you will find information about our project's team members, meetin
       <td>
         <img width="150" height="150" src="https://avatars.githubusercontent.com/u/67320250?v=4">
       </td>
-      <td>
-        <>
-      </td>
     </tr>
     <tr>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Dağı">Alperen Dağı</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen">Harun Reşid Ergen</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Çağrı-Gülbeycan">Çağrı Gülbeycan</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu">Kübra Aksu</a></td>
-      <td><>Elif Tokluoğlu</a></td>
+      <td><>Elif Tokluoğlu</td>
     </tr>
     <tr>
       <td>
