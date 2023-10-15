@@ -48,9 +48,6 @@ On this Wiki, you will find information about our project's team members, meetin
       <td>
         <img width="150" height="150" src="https://avatars.githubusercontent.com/u/85035781?s=400&u=3ff7c29503e0d91021a7bf1a3b63668974210cb8&v=4">
       </td>
-      <td>
-        <img width="150" height="150" src="https://user-images.githubusercontent.com/83069560/228039120-b2253b2c-2bf1-4286-bcc4-8a12a53b0444.jpg">
-      </td>
     </tr>
     <tr>
     <tr>
