@@ -34,7 +34,6 @@ On this Wiki, you will find information about our project's team members, meetin
     </tr>
     <tr>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Dağı">Alperen Dağı</a></td>
-      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Sezer-Çot">Sezer Çot</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen">Harun Reşid Ergen</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Çağrı-Gülbeycan">Çağrı Gülbeycan</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu">Kübra Aksu</a></td>
@@ -62,7 +61,6 @@ On this Wiki, you will find information about our project's team members, meetin
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Volkan-Öztürk">Volkan Öztürk</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Ilgaz-Er">Ilgaz Er</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül">Furkan Bülbül</a></td>
-      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Cem-Sarpkaya">Cem Sarpkaya</a></td>
     </tr>
     <tr>
       <td>
