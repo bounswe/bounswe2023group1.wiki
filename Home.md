@@ -34,7 +34,7 @@ On this Wiki, you will find information about our project's team members, meetin
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen">Harun Reşid Ergen</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Çağrı-Gülbeycan">Çağrı Gülbeycan</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu">Kübra Aksu</a></td>
-      <td><>Elif Tokluoğlu</td>
+      <td>Elif Tokluoğlu</td>
     </tr>
     <tr>
       <td>
