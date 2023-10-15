@@ -15,7 +15,7 @@
     <li><a href="Ilgaz-Er">Ilgaz Er</a></li>
     <li><a href="Kübra-Aksu">Kübra Aksu</a></li>
     <li><a href="Muhammet-Ali-Topcu">Muhammet Ali Topcu</a></li>
-    <li><a href="Orkan-Akısu">Orkan Akısu</a></li>
+    <li><a href="Orkan-Akısu">Orkan Aksu</a></li>
     <li><strike><a href="Sezer-Çot">Sezer Çot</a></strike></li>
     <li><a href="Volkan-Öztürk">Volkan Öztürk</a></li>
   </ul>
