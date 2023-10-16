@@ -60,10 +60,15 @@ On this Wiki, you will find information about our project's team members, meetin
       <td>
         <img width="150" height="150" src="https://www.linkpicture.com/q/turker_profile.jpeg">
       </td>
+     <td>
+      <img width="150" height="150" src="https://avatars.githubusercontent.com/u/47911063?s=400&u=d79dc3fded468865ef93e35aac18b7b7b10442f0&v=4">
+    </td>
     </tr>
     <tr>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/H%C3%BCseyin-T%C3%BCrker-Erdem">Hüseyin Türker Erdem</a></td>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Elif-Tokluo%C4%9Flu">Elif Tokluoğlu</a></td>
     </tr>
+   
   </tbody>
 </table>
 
