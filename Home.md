@@ -69,7 +69,7 @@ On this Wiki, you will find information about our project's team members, meetin
     <tr>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/H%C3%BCseyin-T%C3%BCrker-Erdem">Hüseyin Türker Erdem</a></td>
       <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Elif-Tokluo%C4%9Flu">Elif Tokluoğlu</a></td>
-      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Orkan-Akisu">Orkan Akısu</a></td>
+      <td><a href="https://github.com/bounswe/bounswe2023group1/wiki/Orkan-Akısu">Orkan Akısu</a></td>
     </tr>
    
   </tbody>
