@@ -2,7 +2,7 @@
 
 <details>
   <summary>
-    <h4>👥 Team Members</h4>
+    <h4>Team Members</h4>
   </summary>
   <ul>
     <li><a href="Alperen-Dağı">Alperen Dağı</a></li>
@@ -23,36 +23,12 @@
 
 <details>
   <summary>
-    <h4>📅 Meetings</h4>
-  </summary>
-  <details>
-  <summary>
-   <h5>Cmpe352</h5>
+    <h4>Meetings</h4>
   </summary>
   <ul>
-    <li><a href="Meeting-1-(05.03.2023)">Meeting 1 (05.03.2023)</a></li>
-    <li><a href="Meeting-2-(08.03.2023)">Meeting 2 (08.03.2023)</a></li>
-    <li><a href="Meeting-3-(09.03.2023)">Meeting 3 (09.03.2023)</a></li>
-    <li><a href="Meeting-4-(15.03.2023)">Meeting 4 (15.03.2023)</a></li>
-    <li><a href="Meeting-5-(17.03.2023)">Meeting 5 (17.03.2023)</a></li>
-    <li><a href="Meeting-6-(18.03.2023)">Meeting 6 (18.03.2023)</a></li>
-    <li><a href="Meeting-7-(22.03.2023)">Meeting 7 (22.03.2023)</a></li>
-    <li><a href="Meeting-8-(25.03.2023)">Meeting 8 (25.03.2023)</a></li>
-    <li><a href="Meeting-9-(28.03.2023)">Meeting 9 (28.03.2023)</a></li>
-    <li><a href="Meeting-10-(04.04.2023)">Meeting 10 (04.04.2023)</a></li>
-    <li><a href="Meeting 11 (08.04.2023)">Meeting 11 (08.04.2023)</a></li>
-    <li><a href="Meeting 12 (09.04.2023)">Meeting 12 (09.04.2023)</a></li>
+    <li>Cmpe 451 Meetings...</li>
   </ul>
   </details>
-  <details>
-  <summary>
-  <h5>Cmpe451</h5>
-  </summary>
-  <ul>
-  <li>...</li>
-  </ul>
-  </details>
-
 
  
 
@@ -61,15 +37,34 @@
 <details>
 
 <summary>
-       <h4>📝 Project Plan </h4>
+       <h4>Project Plan </h4>
 </summary>
 <ul>
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Project-Plan">Project Plan v1.0</a></li>
 </ul>
 
 </details>
-<details>
 
+<details>
+  <summary>
+    <h4>Templates</h4>
+  </summary>
+  <ul>
+    <li><a href="Personal-Information-Page-Template">Personal Information Page Template</a></li>
+    <li><a href="Meeting-Notes-Template">Meeting Notes Template</a></li>
+    <li><a href="Issue-Template">Issue Template</a></li>
+    <li><a href="Lab-Report-Template">Lab Report Template</a></li>
+  </ul>
+</details>
+
+***
+
+<details>
+<summary>
+       <h4>Cmpe 352 </h4>
+</summary>
+<ul>
+<details>
 <summary>
        <h4>📍 Milestones </h4>
 </summary>
@@ -154,6 +149,26 @@
 </details>
 
 <details>
+  <summary>
+    <h4>📅 Cmpe 352 Meetings</h4>
+  </summary>
+  <ul>
+    <li><a href="Meeting-1-(05.03.2023)">Meeting 1 (05.03.2023)</a></li>
+    <li><a href="Meeting-2-(08.03.2023)">Meeting 2 (08.03.2023)</a></li>
+    <li><a href="Meeting-3-(09.03.2023)">Meeting 3 (09.03.2023)</a></li>
+    <li><a href="Meeting-4-(15.03.2023)">Meeting 4 (15.03.2023)</a></li>
+    <li><a href="Meeting-5-(17.03.2023)">Meeting 5 (17.03.2023)</a></li>
+    <li><a href="Meeting-6-(18.03.2023)">Meeting 6 (18.03.2023)</a></li>
+    <li><a href="Meeting-7-(22.03.2023)">Meeting 7 (22.03.2023)</a></li>
+    <li><a href="Meeting-8-(25.03.2023)">Meeting 8 (25.03.2023)</a></li>
+    <li><a href="Meeting-9-(28.03.2023)">Meeting 9 (28.03.2023)</a></li>
+    <li><a href="Meeting-10-(04.04.2023)">Meeting 10 (04.04.2023)</a></li>
+    <li><a href="Meeting 11 (08.04.2023)">Meeting 11 (08.04.2023)</a></li>
+    <li><a href="Meeting 12 (09.04.2023)">Meeting 12 (09.04.2023)</a></li>
+  </ul>
+  </details>
+
+<details>
 <summary>
        <h4>☎️  Communication Plan</h4>
 </summary>
@@ -161,8 +176,6 @@
 <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Communication-Plan">Communication Plan</a></li>
 </ul>
 </details>
-
-***
 
 <details>
     <summary>
@@ -183,19 +196,7 @@
     </ul>
 </details>
 
-<details>
-  <summary>
-    <h4>📒 Templates</h4>
-  </summary>
-  <ul>
-    <li><a href="Personal-Information-Page-Template">Personal Information Page Template</a></li>
-    <li><a href="Meeting-Notes-Template">Meeting Notes Template</a></li>
-    <li><a href="Issue-Template">Issue Template</a></li>
-    <li><a href="Lab-Report-Template">Lab Report Template</a></li>
-
-
-  </ul>
+</ul>
 </details>
-
 
 
