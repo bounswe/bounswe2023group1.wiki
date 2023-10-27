@@ -32,7 +32,7 @@ Here, you can find a detailed description of the sequence of events and messages
 ![image](https://user-images.githubusercontent.com/42305974/230794497-0a2e3e8a-682c-4e84-88ef-daa99e4bd6df.png)
 
 #11 A user logs in.  
-![signinlast](https://github.com/bounswe/bounswe2023group1/assets/42305974/4db010eb-6756-42f7-94d9-f67cc4a7e19b)
+![signinNew](https://github.com/bounswe/bounswe2023group1/assets/42305974/7531f3f7-727d-4200-964e-f874e418f8da)
 
 #12 A user logs out.  
 ![image](https://user-images.githubusercontent.com/42305974/230794525-4db9d943-1092-4f6d-a8b8-971a51915f4e.png)
@@ -59,8 +59,8 @@ Here, you can find a detailed description of the sequence of events and messages
 
 ![image](https://user-images.githubusercontent.com/7621539/230977970-d2398428-37de-4fc7-a767-37b203962e85.png)
 
-#20 The user registration process is illustrated. Firstly, application checks if the email and/or username are in use. If not, saves the user to the database.
-![signupSeqDia](https://github.com/bounswe/bounswe2023group1/assets/42305974/6badcdd5-f534-415c-94a7-aef3aca6dfc8)
+#20 The user registration process is illustrated. Firstly, application checks if the email is in use. If not, saves the user to the database.
+![signupNew](https://github.com/bounswe/bounswe2023group1/assets/42305974/51fddc15-30a3-4465-8520-648c3509aa9a)
 
 #21 The process of assigning a coordinator and viewing a user's profile is depicted. 
 
