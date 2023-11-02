@@ -27,6 +27,7 @@
   </summary>
   <ul>
     <li><...>Kübra Aksu's Individual Contribution Report</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu's-Individual-Contribution-Report">Muhammet Ali Topcu's Individual Contribution Report</a></li>
   </ul>
 </details>
 </details>
