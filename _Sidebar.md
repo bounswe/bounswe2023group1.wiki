@@ -44,10 +44,10 @@
 
 <details>
   <summary>
-    <h4>Meetings</h4>
+    <h4>Lab Reports</h4>
   </summary>
   <ul>
-    <li>Cmpe 451 Meetings...</li>
+    <li>Reports...</li>
   </ul>
   </details>
 </details>
