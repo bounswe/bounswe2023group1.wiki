@@ -28,6 +28,8 @@
   <ul>
     <li><...>Kübra Aksu's Individual Contribution Report</a></li>
     <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu's-Individual-Contribution-Report">Muhammet Ali Topcu's Individual Contribution Report</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Harun-Re%C5%9Fid-Ergen-Milestone-1-Individual-Contribution-Report">Harun Reşid Ergen's Individual Contribution Report</a></li>
+
   </ul>
 </details>
 </details>
