@@ -7,16 +7,21 @@
 **Prepared by** : 
 
    [Group 1](https://github.com/bounswe/bounswe2023group1)
-* [Alperen Dağı](Alperen-Dağı)
-* [Cem Sarpkaya](Cem-Sarpkaya)
-* [Çağrı Gülbeycan](Çağrı-Gülbeycan)
-* [Furkan Bülbül](Furkan-Bülbül)
-* [Harun Reşid Ergen](Harun-Reşid-Ergen)
-* [Ilgaz Er](Ilgaz-Er)
-* [Kübra Aksu](Kübra-Aksu)
-* [Muhammet Ali Topcu](Muhammet-Ali-Topcu)
-* [Sezer Çot](Sezer-Çot)
-* [Volkan Öztürk](Volkan-Öztürk)
+* [Alperen Dağı](https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Dağı)
+* [Orkan Akısu](https://github.com/bounswe/bounswe2023group1/wiki/Orkan-Akısu)
+* ~~[Cem Sarpkaya](https://github.com/bounswe/bounswe2023group1/wiki/Cem-Sarpkaya)~~
+* [Çağrı Gülbeycan](https://github.com/bounswe/bounswe2023group1/wiki/Çağrı-Gülbeycan)
+* [Elif Tokluoğlu](https://github.com/bounswe/bounswe2023group1/wiki/Elif-Tokluoğlu)
+* [Furkan Bülbül](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül)
+* [Harun Reşid Ergen](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen)
+* [Ilgaz Er](https://github.com/bounswe/bounswe2023group1/wiki/Ilgaz-Er)
+* [Kübra Aksu](https://github.com/bounswe/bounswe2023group1/wiki/Kübra-Aksu)
+* [Muhammet Ali Topcu](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu)
+* ~~[Sezer Çot](https://github.com/bounswe/bounswe2023group1/wiki/Sezer-Çot)~~
+* [Volkan Öztürk](https://github.com/bounswe/bounswe2023group1/wiki/Volkan-Öztürk)
+* [Orkan Akısu](https://github.com/bounswe/bounswe2023group1/wiki/Orkan-Akısu)
+* [Elif Tokluoğlu](https://github.com/bounswe/bounswe2023group1/wiki/Elif-Tokluoğlu)
+* [Hüseyin Türker Erdem](https://github.com/bounswe/bounswe2023group1/wiki/Hüseyin-Türker-Erdem)
 
 **Prepared for**:
 
@@ -32,8 +37,6 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 | 4 | 2023/04/08 | Eliminating conflicts in requirements and formalizing according to SRS, Glossary revision | 0.2.2 | [79](https://github.com/bounswe/bounswe2023group1/issues/79) [88](https://github.com/bounswe/bounswe2023group1/issues/88) [113](https://github.com/bounswe/bounswe2023group1/issues/113) |
 | 5 | 2023/04/10 | Resolving inconsistencies between mockups, use case diagrams and requirements. | 0.2.3 |[104](https://github.com/bounswe/bounswe2023group1/issues/104) [119](https://github.com/bounswe/bounswe2023group1/issues/119)|
 | 6 | 2023/10/10 | Reviewing and enhancing requirements due to requirements language syntax and former feedback from the last semester. Inconsistencies are eradicated with overall design (mockups, diagrams), any ambiguities are eliminated with regards to the syntax of requirements for clear understanding. | 0.3 |[240](https://github.com/bounswe/bounswe2023group1/issues/240) []()|
-
-## Glossary
 
 - **Account**: A personal profile created by a user to access the system's features and services.
 - **Action**: A specific tasks or activities that need to be taken in response to a event.
