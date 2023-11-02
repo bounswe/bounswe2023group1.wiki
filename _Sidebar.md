@@ -57,6 +57,16 @@
 
 <details>
   <summary>
+    <h4>Communication Plan</h4>
+  </summary>
+  <ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Cmpe-451-Communication-Plan">Cmpe451 Communication Plan</a></li>
+  </ul>
+</details>
+
+
+<details>
+  <summary>
     <h4>Templates</h4>
   </summary>
   <ul>
