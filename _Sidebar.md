@@ -23,7 +23,7 @@
 
 <details>
   <summary>
-       <h4>Cmpe451 Individual Contribution Reports</h4> 
+       <h4>Cmpe451 Ind. Cont. Reports</h4> 
   </summary>
   <ul>
     <li><...>Kübra Aksu's Individual Contribution Report</a></li>
