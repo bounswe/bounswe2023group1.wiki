@@ -94,11 +94,11 @@ _Links:_ [DockerHub Repository](https://hub.docker.com/repository/docker/alitpc2
   _Issue:_ [#328](https://github.com/bounswe/bounswe2023group1/issues/328)
 
 - PRs reviewed and merged by me:
-  - Pull request for initial backend setup.  
+  - Merged pull request for Design API for responder functionalities.  
   _PR_: [#304](https://github.com/bounswe/bounswe2023group1/pull/304)  
   _Issue:_ [#296](https://github.com/bounswe/bounswe2023group1/issues/296)  
 
-  - Pull request for implementation of Authentication and Authorization.  
+  - Merged pull request for Design API for victim functionalities  
   _PR_: [#305](https://github.com/bounswe/bounswe2023group1/pull/#305)  
   _Issue:_ [#283](https://github.com/bounswe/bounswe2023group1/issues/283)
 
