@@ -43,6 +43,8 @@
 **Pull requests**: 
 -  [#293](https://github.com/bounswe/bounswe2023group1/pull/293) `Feature/mobile 275 login registration pages`: Coded login and registration pages and their mechanisms.
 -  [#332](https://github.com/bounswe/bounswe2023group1/pull/332) `Feature/mobile 329 unit tests`: I wrote unit tests for login and registration pages, specifically focusing on input validation mechanisms.
+- Reviewed and merged:
+  - [#323](https://github.com/bounswe/bounswe2023group1/pull/323) `Feature/mobile 277 main page bottom navigation bar`: I tested main page bottom navigation bar and it was working properly.
 
 **Additional information**: 
 - My role was dynamic, often requiring me to wear multiple hats. Whether it was design, code, or management, I ensured that I contributed to every aspect of the project. I led the team in creating the foundational designs for our app pages and ensured its readiness for deployment and testing.
