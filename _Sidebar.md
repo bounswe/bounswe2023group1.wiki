@@ -23,16 +23,26 @@
 
 <details>
   <summary>
+       <h4>Cmpe451 Individual Contribution Reports</h4> 
+  </summary>
+  <ul>
+    <li><...>Kübra Aksu's Individual Contribution Report</a></li>
+  </ul>
+</details>
+</details>
+
+
+
+<details>
+  <summary>
     <h4>Meetings</h4>
   </summary>
   <ul>
     <li>Cmpe 451 Meetings...</li>
   </ul>
   </details>
-
- 
-
 </details>
+
 
 <details>
 
