@@ -35,6 +35,10 @@ _Issue(s):_ [#262](https://github.com/bounswe/bounswe2023group1/issues/262)
 * I created new tags for the mobile team that we decided on during lab hours.
   
 _Issue(s):_ [#267](https://github.com/bounswe/bounswe2023group1/issues/267)
+* I updated the RAM by adding my contributions
+
+_Issue(s):_ [#268](https://github.com/bounswe/bounswe2023group1/issues/268)
+
 * I review mockups with the mobile team.
 
 _Issue(s):_ [#269](https://github.com/bounswe/bounswe2023group1/issues/269)
