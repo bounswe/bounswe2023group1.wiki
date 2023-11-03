@@ -251,7 +251,14 @@ different users will be adressed in ML2.
 </li>
 </ul>
 <h3> Mobile </h3>
-
+<ul>
+<li>
+1.1.1. User Registration was fully implemented.
+</li>
+<li>
+1.1.2.1.1 A user logging in for the first time was assumed to be Victim and continued like that.
+</li>
+</ul>
 <h3> Backend </h3>
 
 
