@@ -4,55 +4,56 @@
 
 **Responsibilities:**
 - Guiding the selection of the tech stack for the frontend development and creating the project timeline. 
- ([Details](https://github.com/bounswe/bounswe2023group1/issues/248),
- [Details](https://github.com/bounswe/bounswe2023group1/issues/261))
+ * ([Details](https://github.com/bounswe/bounswe2023group1/issues/248),
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/261))
 - In-depth study of React documentation and continuous practice in React and JavaScript.
- ([Details](https://github.com/bounswe/bounswe2023group1/issues/258))
+ * ([Details](https://github.com/bounswe/bounswe2023group1/issues/258))
 - Implementation of Sign-In and Sign-Up pages with user-friendly form fields, validation, and seamless page transitions for an enhanced user experience. 
-([Details](https://github.com/bounswe/bounswe2023group1/pull/292),
- [Details](https://github.com/bounswe/bounswe2023group1/issues/279))
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/292),
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/279))
 - Enhancement of Sign-In and Sign-Up pages, including email-based registration and the addition of a Sign-Up page, along with navigational elements. 
-([Details](https://github.com/bounswe/bounswe2023group1/pull/301))
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/301))
 - Development of a User Role page that allows users to have multiple roles but choose only one during login.
- ([Details](https://github.com/bounswe/bounswe2023group1/pull/302), 
-[Details](https://github.com/bounswe/bounswe2023group1/issues/303),
- [Details](https://github.com/bounswe/bounswe2023group1/issues/341))
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/302), 
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/303),
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/341))
 - Creation of the "Account for Profile" page, enabling users to manage profile information, including gender, blood type, country, email, and user role preferences. ([Details](https://github.com/bounswe/bounswe2023group1/pull/309), 
-[Details](https://github.com/bounswe/bounswe2023group1/issues/344))
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/344))
 - Implementation of a User Role Request popup for flexible role selection and repository cleanup. 
-([Details](https://github.com/bounswe/bounswe2023group1/pull/312), 
-[Details](https://github.com/bounswe/bounswe2023group1/issues/346))
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/312), 
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/346))
 - Introduction of the Responder Role Request page with image upload functionality, enhancing the user experience. 
-([Details](https://github.com/bounswe/bounswe2023group1/pull/313),
- [Details](https://github.com/bounswe/bounswe2023group1/issues/347))
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/313),
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/347))
 - Enabling versatile image handling methods for the ImageUpload component, such as image dragging and file upload. 
-([Details](https://github.com/bounswe/bounswe2023group1/pull/316),
- [Details](https://github.com/bounswe/bounswe2023group1/issues/348))
-- Improvement of the copyright view position for a consistent and user-friendly experience while scrolling. ([Details](https://github.com/bounswe/bounswe2023group1/pull/317), 
-[Details](https://github.com/bounswe/bounswe2023group1/issues/349))
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/316),
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/348))
+- Improvement of the copyright view position for a consistent and user-friendly experience while scrolling. 
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/317), 
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/349))
 - Implementation of a user-role request confirmation feature to enhance user management and the overall user experience.
- ([Details](https://github.com/bounswe/bounswe2023group1/pull/320), 
-[Details](https://github.com/bounswe/bounswe2023group1/issues/350))
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/320), 
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/350))
 - Active communication with the backend team to determine user role assignment system and adjustment of navigations accordingly. 
-([Details](https://github.com/bounswe/bounswe2023group1/pull/322), 
-[Details](https://github.com/bounswe/bounswe2023group1/issues/350))
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/322), 
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/350))
 - Ongoing revisions and enhancements to optimize JWT-Based Authentication for secure login and queries.
- ([Details](https://github.com/bounswe/bounswe2023group1/pull/326), 
-[Details](https://github.com/bounswe/bounswe2023group1/issues/300), 
-[Details](https://github.com/bounswe/bounswe2023group1/issues/351))
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/326), 
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/300), 
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/351))
 - Implementation of Sign-Up and Local Storage-Based Persistent Login to simplify user registration and enable secure, persistent login for enhanced usability and efficiency. 
-([Details](https://github.com/bounswe/bounswe2023group1/pull/330))
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/330))
 - Updating mockups for continuous web development 
-[Details](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=542-696&mode=design&t=JWeKr1kNmiTeMGDo-0)
+ * [Details](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=542-696&mode=design&t=JWeKr1kNmiTeMGDo-0)
 - Created a user case scenario for web development, which improved our presentation's appeal and provided a compelling storyline for effective communication.
-[Details](https://github.com/bounswe/bounswe2023group1/issues/299)
-[User Case Scenario Page](https://github.com/bounswe/bounswe2023group1/wiki/User-Case-Scenario-For-Web)
+ * [Details](https://github.com/bounswe/bounswe2023group1/issues/299)
+ * [User Case Scenario Page](https://github.com/bounswe/bounswe2023group1/wiki/User-Case-Scenario-For-Web)
 - Prioritization of code review and testing for maintaining high-quality, consistent, and error-free code. This includes tracking and standardizing friends' codes and components for cohesive integration into the app's page layout.
- ([Details](https://github.com/bounswe/bounswe2023group1/pull/342), 
- [Details](https://github.com/bounswe/bounswe2023group1/pull/340),
- [Details](https://github.com/bounswe/bounswe2023group1/pull/306),
- [Details](https://github.com/bounswe/bounswe2023group1/pull/342),
- [Details](https://github.com/bounswe/bounswe2023group1/pull/306)
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/342), 
+ * [Details](https://github.com/bounswe/bounswe2023group1/pull/340),
+ * [Details](https://github.com/bounswe/bounswe2023group1/pull/306),
+ * [Details](https://github.com/bounswe/bounswe2023group1/pull/342),
+ * [Details](https://github.com/bounswe/bounswe2023group1/pull/306)
 
 
 
