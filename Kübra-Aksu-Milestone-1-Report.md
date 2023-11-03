@@ -17,7 +17,8 @@
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/302), 
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/303),
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/341))
-- Creation of the "Account for Profile" page, enabling users to manage profile information, including gender, blood type, country, email, and user role preferences. ([Details](https://github.com/bounswe/bounswe2023group1/pull/309), 
+- Creation of the "Account for Profile" page, enabling users to manage profile information, including gender, blood type, country, email, and user role preferences.
+ * ([Details](https://github.com/bounswe/bounswe2023group1/pull/309), 
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/344))
 - Implementation of a User Role Request popup for flexible role selection and repository cleanup. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/312), 
