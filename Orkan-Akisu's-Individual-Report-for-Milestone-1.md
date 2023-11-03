@@ -5,13 +5,16 @@ Group 1A - ResQ (Disaster Response Platform)
 Orkan Akısu
 
 ### Responsibilities:
-* Caught up with the group as a newcomer
-* Got familiar with the requirements
-* Got familiar with the use case, class and sequence diagrams
+* Getting caught up with the group as a newcomer
+* Getting familiar with the requirements
+* Getting familiar with the use case, class and sequence diagrams
 * Learning necessary technologies for frontend
-
+* Designing a page for Responder user on frontend
 
 ### Main contributions:
+* Reviewed the project requirements
+* Added Responder class for frontend
+* Customer presentation
 
 
 ### Pull requests:
