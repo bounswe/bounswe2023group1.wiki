@@ -65,7 +65,7 @@ _**<h2>Deliverables</h2>**_
    *  3.3. Scenarios and Mockups Web: [Web Scenario](https://github.com/bounswe/bounswe2023group1/wiki/User-Case-Scenario-For-Web) | [Web Refactored Mockups](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=542-696&mode=design&t=00ut9TFGLm9C5DV3-0)
    *  3.4. Scenarios and Mockups Mobile
    *  3.5. Project Plan, Communication Plan, Responsibility Assignment Matrix [Project Plan](https://github.com/bounswe/bounswe2023group1/...) | [Communication Plan](https://github.com/bounswe/bounswe2023group1/wiki/Cmpe-451-Communication-Plan) | [RAM](https://docs.google.com/spreadsheets/d/1b1dIveiJImE1Wcf5tkhszOjz0kskqKGf8slYZ5rLzKE/edit#gid=0)
-   *  3.6. Weekly reports and any additional meeting notes [Check our sidebar] (https://github.com/bounswe/bounswe2023group1/wiki/Customer-Milestone-1-Report#lab-reports)
+   *  3.6. Weekly reports and any additional meeting notes [Check our sidebar](https://github.com/bounswe/bounswe2023group1/wiki/Customer-Milestone-1-Report#lab-reports)
    *  3.7. [Milestone Review](https://github.com/bounswe/bounswe2023group1/wiki/Customer-Milestone-1-Report)
    *  3.8. Individual Contributions
    *  3.9. A pre-release version of our software
