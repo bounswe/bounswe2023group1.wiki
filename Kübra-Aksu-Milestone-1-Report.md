@@ -58,8 +58,8 @@
 - **Requirements:** Diligently refine project specifications for quality and customer alignment Prepare report for Requirements v0.3 to resolve inconsistencies and ambiguities:
 * [Report v0.3](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v1-%E2%80%90%E2%80%90-Req-Version-0.3)
 Finalize project specifications for clarity and customer alignment 
-* [v0.3.1](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1)
-- **Teamwork Harmony and Consistency: ** Highlighted design inconsistencies between mobile and frontend teams, emphasizing clarity and alignment, leading to ongoing discussions and resolutions.
+* [Report v0.3.1](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1)
+- **Teamwork Harmony and Consistency:** Highlighted design inconsistencies between mobile and frontend teams, emphasizing clarity and alignment, leading to ongoing discussions and resolutions.
 * [Details](https://github.com/bounswe/bounswe2023group1/issues/241) |
 * [Details](https://github.com/bounswe/bounswe2023group1/issues/290)
 - **Write and Document Milestone Report** In Milestone 1, I gathered customer feedback, managed our team, and prepared a comprehensive report, detailed in 
