@@ -88,6 +88,16 @@
 </details>
 
 <details>
+<summary>
+       <h4>Milestone Reports for Cmpe451</h4>
+</summary>
+<ul>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Customer-Milestone-1-Report">Customer Milestone Report 1</li>
+</ul>
+
+</details>
+
+<details>
   <summary>
     <h4>Lab Reports</h4>
   </summary>
