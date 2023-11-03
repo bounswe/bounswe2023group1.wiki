@@ -35,7 +35,8 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 | 4 | 2023/04/08 | Eliminating conflicts in requirements and formalizing according to SRS, Glossary revision | 0.2.2 | [79](https://github.com/bounswe/bounswe2023group1/issues/79) [88](https://github.com/bounswe/bounswe2023group1/issues/88) [113](https://github.com/bounswe/bounswe2023group1/issues/113) |
 | 5 | 2023/04/10 | Resolving inconsistencies between mockups, use case diagrams and requirements. | 0.2.3 |[104](https://github.com/bounswe/bounswe2023group1/issues/104) [119](https://github.com/bounswe/bounswe2023group1/issues/119)|
 | 6 | 2023/10/10 | Reviewing and enhancing requirements due to requirements language syntax and former feedback from the last semester. Inconsistencies are eradicated with overall design (mockups, diagrams), any ambiguities are eliminated with regards to the syntax of requirements for clear understanding. | 0.3 |[240](https://github.com/bounswe/bounswe2023group1/issues/240)|
-| 7 | 2023/11/03 | Changes were made to address discrepancies and improve alignment between project requirements, mockup designs, and the web application, ensuring a more coherent and user-friendly system. | 0.3.1 |[365](https://github.com/bounswe/bounswe2023group1/issues/365)|
+| 7 | 2023/11/03 | Changes were made to address discrepancies and improve alignment between project requirements, mockup designs, and the web application, ensuring a more coherent and user-friendly system. | 0.3.1 |[363](https://github.com/bounswe/bounswe2023group1/issues/363)|
+| 8 | 2023/11/03 | Changes were made to address discrepancies and improve alignment between project requirements, mockup designs, and the web application, ensuring a more coherent and user-friendly system. | 0.3.2 |[365](https://github.com/bounswe/bounswe2023group1/issues/365)|
 
 # Glossary
 
