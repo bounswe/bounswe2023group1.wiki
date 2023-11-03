@@ -28,7 +28,7 @@ This milestone represents a significant step towards the technical realization a
 <details>
    <summary><h2>A Summary of Planned Changes</h2></summary>
 <ul>
-<h2>Mobile</h2>
+<h3>Mobile</h3>
       <li><strong>Landing Page Transformation</strong>:
          <ul>
             <li>The current landing page will undergo significant modifications.</li>
@@ -58,11 +58,41 @@ This milestone represents a significant step towards the technical realization a
       </li>
    </ul>
 
----
 
-...
+<h3>Frontend</h3>
+<ul>
+    <li><strong>Map Page</strong>
+        <p>As per customer feedback and the requirements, the map page will have the following features added:</p> 
+        <ul>
+            <li> A list on the left that shows each item shown in the map. This list will be sortable by different parameters. </li>
+            <li> Filtering for a variety of parameters will be added to the map as described in the requirements. </li>
+            <li> A way to quickly add different objects (requests, resources, tasks) will be added. </li>
+            <li> An annotations-based warning system will be added, as described in the requirements. </li>
+        </ul>
+    </li>
+    <li><strong>Role Request</strong>
+        <p>The role request page will be able to ask for different pieces of information based on what the user is applying for.</p> 
+    </li>
+    <li><strong>Improved Role Selection</strong>
+        <p>Customer feedback showed us some confusion regarding what role selection is and what it does. We will aim to rectify that:</p> 
+        <ul>
+            <li>Descriptions for every role along with what they can accesss will be added to the role selection page.</li>
+            <li>Setting a new role will redirect to that role's main page instead of the generic map.</li>
+            <li>
+                The role selection screen will only show roles that the user has access to. We will also present a version
+                where other roles are greyed-out and there is a links to the application process. With these two versions,
+                we will seek customer feedback.
+            </li>
+        </ul>
+    </li>
+    <li><strong>Sign In</strong>
+        <p>More informative error messages will be added to the login page.</p>
+    </li>
+
+</ul>
+
+
 </details>
-
 
 ***
 
