@@ -60,7 +60,7 @@ _**<h2>Deliverables</h2>**_
 
 <h4>List of Deliverables</h4>
 
-   *  3.1. Software Requirements Specification
+   *  3.1. Software Requirements Specification [Report v0.3](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v1-%E2%80%90%E2%80%90-Req-Version-0.3) | [Report v0.3.1](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1) | [Requirements latest v](https://github.com/bounswe/bounswe2023group1/wiki/Requirements)
    *  3.2. Software Design (UML diagrams)
    *  3.3. Scenarios and Mockups Web: [Web Scenario](https://github.com/bounswe/bounswe2023group1/wiki/User-Case-Scenario-For-Web) | [Web Refactored Mockups](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=542-696&mode=design&t=00ut9TFGLm9C5DV3-0)
    *  3.4. Scenarios and Mockups Mobile
