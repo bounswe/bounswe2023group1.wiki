@@ -55,10 +55,8 @@
  * [Details](https://github.com/bounswe/bounswe2023group1/pull/306),
  * [Details](https://github.com/bounswe/bounswe2023group1/pull/342),
  * [Details](https://github.com/bounswe/bounswe2023group1/pull/306)
-
 - **Requirements:** Incorporate feedback received from the previous semester and strive for continuous enhancements. I've aligned project requirements with mockups to enhance project quality and meet customer expectations. Also, I've reviewed and improved our project requirements by ensuring terminology consistency, clarity, and organization into functional and nonfunctional categories. I've also maintained alignment with mockups, use cases, class diagrams, and sequence diagrams, demonstrating effective management skills by coordinating the team's efforts and attention to these aspects. Requirements v0.3:  
 _Issues:_ [240](https://github.com/bounswe/bounswe2023group1/issues/240)
-
 - **Requirements:** Prepare a report for Requirements v0.3 : Version Details: Addressing feedback and language syntax issues, these updates remove inconsistencies and ambiguities, resulting in a clearer requirement document. I personally had put significant effort on that and cleared all inconsistencies between mockups-requirements and app.
 _Report:_ [Report v0.3](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v1-%E2%80%90%E2%80%90-Req-Version-0.3)
 
