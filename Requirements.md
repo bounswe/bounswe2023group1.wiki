@@ -74,7 +74,8 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 ### 1.1 User Requirements
 
 - 1.1.1 User Registration
-     > - Users shall be able to create an account on the system. Considering emergency situations, account creation is not mandatory situation.
+     > - Users shall be able to create an account on the system. Considering emergency situations, account creation is not mandatory situation. Unregistered users are, by default, assigned the "victim" role for immediate access to essential features without mandatory account creation. 
+
 - 1.1.2 User Roles
      > - Users shall have at least one of the roles below:
 
@@ -112,11 +113,11 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
     > - 1.1.2.3.10 Facilitators shall be able to share and update information they provide.
 
   - 1.1.2.4 Responder
-    > - 1.1.2.4.1 Responders must provide information about the resources they can offer and add them to their profiles.
-    > - 1.1.2.4.2 Any user can become a responder after providing sufficient information to the system.
+    > - 1.1.2.4.1 Responders must provide information (location, quantity, type, status, priority also preferably additional description) about the resources they can offer and add them to their profiles.
+    > - 1.1.2.4.2 Any user wishing to become a responder must upload a valid identification document as a necessity for their role transition in the system.
     > - 1.1.2.4.3 Responders can accept or decline task assignments from coordinators.
     > - 1.1.2.4.4 Responders can comment on their actions using the sections on the windows provided for their actions.
-    > - 1.1.2.4.5 Responders can update the status of their tasks as: not started, in progress, completed.
+    > - 1.1.2.4.5 Responders can update the status of their tasks as: to do, in progress, completed.
     > - 1.1.2.4.6 Responders shall be able to view all information provided by facilitators.
     > - 1.1.2.4.7 Responders can check off items in to-do lists provided by coordinators to track their actions.
     > - 1.1.2.4.8 Responders shall be able to see their current and previous tasks. 
