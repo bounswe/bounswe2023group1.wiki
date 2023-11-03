@@ -45,7 +45,7 @@ _Issue(s):_ [#269](https://github.com/bounswe/bounswe2023group1/issues/269)
 * I helped the mobile team while designing the pages for our application.
 
 _Issue(s):_ [#270](https://github.com/bounswe/bounswe2023group1/issues/270)
-* I helped the team prepare deliverables by uploading the first draft of our deliverables file.
+* I helped the team prepare Milestone 1 deliverables. I uploaded a draft for our Milestone 1 deliverables.
 
 _Issue(s):_ [#355](https://github.com/bounswe/bounswe2023group1/issues/355)
 
