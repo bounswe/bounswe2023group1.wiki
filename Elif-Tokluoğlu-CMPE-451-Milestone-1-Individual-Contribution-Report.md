@@ -32,7 +32,8 @@ _Issue(s):_ [#270](https://github.com/bounswe/bounswe2023group1/issues/270)
 
 * I updated the RAM by adding my contributions
 
-_Issue(s):_ [#270](https://github.com/bounswe/bounswe2023group1/issues/270)
+_Issue(s):_ [#268](https://github.com/bounswe/bounswe2023group1/issues/268)
+
 * I took the responsibility of writing the settings page for mobile app but unfortunately I couldn't finish it before Milestone 1.
 
 _Issue(s):_ [#280](https://github.com/bounswe/bounswe2023group1/issues/280)
