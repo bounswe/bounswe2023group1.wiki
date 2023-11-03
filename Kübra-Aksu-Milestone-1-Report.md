@@ -4,7 +4,7 @@
 
 **Responsibilities:**
 - Guiding the selection of the tech stack for the frontend development and creating the project timeline. 
-([Details](https://github.com/bounswe/bounswe2023group1/issues/248),
+ ([Details](https://github.com/bounswe/bounswe2023group1/issues/248),
  [Details](https://github.com/bounswe/bounswe2023group1/issues/261))
 - In-depth study of React documentation and continuous practice in React and JavaScript.
  ([Details](https://github.com/bounswe/bounswe2023group1/issues/258))
