@@ -51,7 +51,16 @@
     <h4>Lab Reports</h4>
   </summary>
   <ul>
-    <li>Reports...</li>
+    <li>[Lab Report 1](https://github.com/bounswe/bounswe2023group1/blob/main/reports/lab_report_1.md)</li>
+  </ul>
+<ul>
+    <li>[Lab Report 2](https://github.com/bounswe/bounswe2023group1/blob/main/reports/lab_report_2.md)</li>
+  </ul>
+<ul>
+    <li>[Lab Report 3](https://github.com/bounswe/bounswe2023group1/blob/main/reports/lab_report_3.md)</li>
+  </ul>
+<ul>
+    <li>[Lab Report 4](https://github.com/bounswe/bounswe2023group1/blob/main/reports/lab_report_4.md)</li>
   </ul>
   </details>
 </details>
