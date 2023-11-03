@@ -312,6 +312,7 @@ Volkan Öztürk - [Individual Contribution Report](https://github.com/bounswe/bo
 
 Furkan Bülbül - [Individual Contribution Report](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül-CMPE-451-Milestone-1-Individual-Contribution-Report)
 
+Ilgaz Er - [Individual Contribution Report](https://github.com/bounswe/bounswe2023group1/wiki/Ilgaz-Er-CMPE-451-Milestone-1-Individual-Contribution-Report)
 
 </details>
 
