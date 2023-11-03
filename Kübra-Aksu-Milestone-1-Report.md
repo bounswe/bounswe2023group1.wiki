@@ -6,7 +6,7 @@
 -  **Tech Stack:** Guiding the selection of the tech stack for the frontend development and creating the project timeline. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/issues/248),
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/261))
--   **Tech Tack:** In-depth study of React documentation and continuous practice in React and JavaScript.
+-   **Tech Stack:** In-depth study of React documentation and continuous practice in React and JavaScript.
  * ([Details](https://github.com/bounswe/bounswe2023group1/issues/258))
 -   **Code:** Implementation of Sign-In and Sign-Up pages with user-friendly form fields, validation, and seamless page transitions for an enhanced user experience. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/292),
@@ -62,14 +62,14 @@ Finalize project specifications for clarity and customer alignment
 - **Teamwork Harmony and Consistency: ** Highlighted design inconsistencies between mobile and frontend teams, emphasizing clarity and alignment, leading to ongoing discussions and resolutions.
 * [Details](https://github.com/bounswe/bounswe2023group1/issues/241) |
 * [Details](https://github.com/bounswe/bounswe2023group1/issues/290)
-- Write and document Milestone Report. In Milestone 1, I gathered customer feedback, managed our team, and prepared a comprehensive report, detailed in 
+- **Write and Document Milestone Report** In Milestone 1, I gathered customer feedback, managed our team, and prepared a comprehensive report, detailed in 
 [Details](https://github.com/bounswe/bounswe2023group1/issues/358) and the
 [Milestone Report](https://github.com/bounswe/bounswe2023group1/wiki/Customer-Milestone-1-Report).
-- Generate a detailed overview of the project's present status, emphasizing noteworthy accomplishments and significant milestones.
-- Collect and synthesize valuable customer feedback and reflections, encompassing their valuable insights and constructive suggestions, to present a comprehensive perspective of their experience during the meeting.
-- Create a comprehensive list of all project deliverables, categorizing them based on their status (e.g., completed, in progress, pending) and
-- Evaluating the status of deliverables and their impact on our project plan, outlining any deviations from the initial schedule and proposing potential adjustments to ensure project success.
-- Conduct a thorough assessment of the tools and processes employed for managing our team project, highlighting their strengths, weaknesses, and areas for potential improvement to enhance project efficiency.
+- **Evaluate Project Status** Generate a detailed overview of the project's present status, emphasizing noteworthy accomplishments and significant milestones.
+- **Gather and Analyze Customer Feedback** Collect and synthesize valuable customer feedback and reflections, encompassing their valuable insights and constructive suggestions, to present a comprehensive perspective of their experience during the meeting.
+- **Evaluate Project Deliverables Status** Create a comprehensive list of all project deliverables, categorizing them based on their status (e.g., completed, in progress, pending) and
+- **Evaluate Project Deliverables Status** Evaluating the status of deliverables and their impact on our project plan, outlining any deviations from the initial schedule and proposing potential adjustments to ensure project success.
+- **Evaluate Tools and Project Management** Conduct a thorough assessment of the tools and processes employed for managing our team project, highlighting their strengths, weaknesses, and areas for potential improvement to enhance project efficiency.
 
 **Main contributions:**
 
