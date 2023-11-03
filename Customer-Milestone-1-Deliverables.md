@@ -3,8 +3,8 @@
 
 ***
 
-<h2>Project Overview and Project Status</h2>
-
+<details>
+   <summary><h2>Project Overview and Project Status</h2></summary>
 Our team is developing the "ResQ" disaster response platform with the primary aim of enhancing disaster response efforts. Our mission is to provide effective software tools and technology solutions for individuals who wish to help and those in need. Our objective is to create a software project that can assist affected communities during times of crisis.
 
 Our immediate goal is to empower responders with the necessary tools and information to respond efficiently during disasters.
@@ -21,16 +21,21 @@ Following our most recent customer meeting on October 31, 2023, we are fully com
 
 This milestone represents a significant step towards the technical realization and improvement of our project. It involved making informed choices regarding tech stacks, establishing initial code setups, reviewing and updating requirements, enhancing registration and login systems, refining the authentication process, implementing victim and responder roles, and actively engaging with stakeholders. All of our decisions and updates are guided by the evolving project requirements.
 
+</details>
 
 ***
 
-<h2>A Summary of Planned Changes</h2>
-
+<details>
+   <summary><h2>A Summary of Planned Changes</h2></summary>
+....
+</details>
 
 
 ***
 
-<h2>A Summary of Customer Feedback and Reflections</h2>
+<details>
+   <summary><h2>A Summary of Customer Feedback and Reflections</h2></summary>
+
 Our active collaboration with key stakeholders proved invaluable, providing us with essential insights and feedback that significantly influenced our development process. Responding to customer requests and considering the nature of our application, we made several noteworthy adjustments:
 
 <h4>Authentication Streamlining:</h4> In response to customer feedback and to enhance user-friendliness, we streamlined the authentication process. We reduced the need for extensive information and complex mechanisms, making the application more user-friendly.
@@ -45,15 +50,34 @@ Our active collaboration with key stakeholders proved invaluable, providing us w
 
 Overall, our customer feedback has been instrumental in shaping our application and its features. We are committed to incorporating customer preferences and expectations into our ongoing development process to create a more user-centric and effective disaster response platform.
 
+</details>
 
 ***
 
+
 <h2>Deliverables</h2>
-<h4>List and Status of Deliverables</h4>
+
+
+<h4>List of Deliverables</h4>
+
+   *  3.1. Software Requirements Specification
+   *  3.2. Software Design (UML diagrams)
+   *  3.3. Scenarios and Mockups
+   *  3.4. Scenarios and Mockups
+   *  3.5. Project Plan, Communication Plan, Responsibility Assignment Matrix
+   *  3.6. Weekly reports and any additional meeting notes
+   *  3.7. Milestone Review
+   *  3.8. Individual Contributions
+   *  3.9. A pre-release version of our software
+***
+
+<details>
+   <summary><h2>Evaluation of Deliverables & Their Impact on Project Plan</h2></summary>
+
 <h5>Software Requirements Specification: [Status: Completed and In Progress]</h5>
 We have revised our requirements twice during this milestone in alignment with our project plan's scope. As we proceed through the project plan's life cycle, further adjustments will become necessary to ensure we continue to meet our evolving project goals. So, the status of Software Requirements Specification is completed for this milestone but in progress until the customer is happy.
-<h5>Software Design (UML diagrams) and Mockups: [Status: Completed]</h5>
-Our UML diagrams and mockups have been thoroughly revised and updated. We adopted a meticulous approach in this process, recognizing that these elements serve as the foundation for our project's development. Mockups, in particular, play a crucial role in guiding web and mobile development and facilitating communication across all project groups.
+<h5>Software Design (UML diagrams) and Mockups with Scenarios: [Status: Completed]</h5>
+Our UML diagrams and mockups have been thoroughly revised and updated. We adopted a meticulous approach in this process, recognizing that these elements serve as the foundation for our project's development. Mockups, in particular, play a crucial role in guiding web and mobile development and facilitating communication across all project groups. Additionally, scenarios helped us to undertand what can customer request and also they were affective to showcase our project to the customers at our latest meeting.
 <h5>Project Plan, Communication Plan, Responsibility Assignment Matrix: [Status: Completed and In Progress]</h5>
 Communication Plan and RAM are updated and completed. The project plan is currently finalized, but it will undergo frequent updates to align with the evolving project processes. 
 <h5>Weekly reports and any additional meeting notes: [Status: Completed]</h5>
@@ -68,10 +92,14 @@ Our pre-release version of the software is now fully prepared and completed. We 
 <h2>Evaluation of Deliverables and Their Impact on the Project Plan</h2>
 Reflect on the status of each deliverable and its effect on the project plan.
 Discuss whether any adjustments to timelines, resource allocation, or objectives are necessary based on the deliverables' status.
+</details>
 
 *** 
 
+<details>
+<summary>
 <h2>Tools and Processes</h2>
+</summary>
 <h4>Evaluation of Tools and Processes</h4>
 In our project management, we leveraged various tools and processes to ensure effective coordination and progress tracking. Specifically, we utilized GitHub as our central platform for project management. Additionally, we maintained an up-to-date project plan and placed a strong emphasis on punctuality.
 
@@ -85,20 +113,29 @@ Our commitment to project planning and regular reporting was integral to maintai
 Some team members took the initiative to document their work as well as the overall team's situation. These documents proved to be invaluable, as they helped identify pending tasks and inconsistencies within our project. The documentation from this milestone will continue to be beneficial in the upcoming phases of the project.
 
 <h4>In conclusion,</h4> our project management during this milestone was effective in keeping us on track. We recognize that there were challenges, particularly in communication with other teams, but we are actively working to address these issues in the next milestone. Our commitment to project planning, reporting, and documentation has been instrumental in our progress, and we anticipate that these practices will continue to serve us well in the future.
+</details>
 
 ***
+<details>
 
-<h2>Requirements</h2>
+<summary>
+<h2>Requirements Adressed In This Milestone</h2>
+</summary>
 <h4>Requirements Addressed in this Milestone</h4>
 Sign-in Sign-up and Unreg. user related reqs.
+</details>
 
 ***
 
+<details>
+<summary>
 <h2>Individual Contributions</h2>
+</summary>
 
 
 
 
+</details>
 
 
 
