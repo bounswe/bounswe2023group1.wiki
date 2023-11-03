@@ -46,24 +46,6 @@
 
 </details>
 
-<details>
-  <summary>
-    <h4>Lab Reports</h4>
-  </summary>
-  <ul>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/blob/main/reports/lab_report_1.md">Lab Report 1</li>
-  </ul>
-<ul>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/blob/main/reports/lab_report_2.md">Lab Report 2</li>
-  </ul>
-<ul>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/blob/main/reports/lab_report_3.md">Lab Report 3</li>
-  </ul>
-<ul>
-    <li><a href="https://github.com/bounswe/bounswe2023group1/blob/main/reports/lab_report_4.md">Lab Report 4</li>
-  </ul>
-  </details>
-</details>
 
 <details>
 <summary>
@@ -86,6 +68,26 @@
 </ul>
 
 </details>
+
+<details>
+  <summary>
+    <h4>Lab Reports</h4>
+  </summary>
+  <ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/blob/main/reports/lab_report_1.md">Lab Report 1</li>
+  </ul>
+<ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/blob/main/reports/lab_report_2.md">Lab Report 2</li>
+  </ul>
+<ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/blob/main/reports/lab_report_3.md">Lab Report 3</li>
+  </ul>
+<ul>
+    <li><a href="https://github.com/bounswe/bounswe2023group1/blob/main/reports/lab_report_4.md">Lab Report 4</li>
+  </ul>
+  </details>
+</details>
+
 
 <details>
   <summary>
