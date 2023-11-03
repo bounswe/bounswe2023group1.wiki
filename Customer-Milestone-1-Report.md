@@ -157,7 +157,6 @@ Overall, our customer feedback has been instrumental in shaping our application 
     </tr>
   </tbody>
 </table>
-</details>
 
 <details>
    <summary><h4>Evaluation of Deliverables & Their Impact on Project Plan</h4></summary>
@@ -180,6 +179,7 @@ Our pre-release version of the software is now fully prepared and completed. We 
 <h2>Evaluation of Deliverables and Their Impact on the Project Plan</h2>
 Reflect on the status of each deliverable and its effect on the project plan.
 Discuss whether any adjustments to timelines, resource allocation, or objectives are necessary based on the deliverables' status.
+</details>
 </details>
 
 *** 
