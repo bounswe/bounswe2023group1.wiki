@@ -3,59 +3,77 @@
 **Group:** Group 1 - Disaster Response Platform
 
 **Responsibilities:**
-- Guiding the selection of the tech stack for the frontend development and creating the project timeline. 
+-  **Tech Stack:** Guiding the selection of the tech stack for the frontend development and creating the project timeline. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/issues/248),
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/261))
-- In-depth study of React documentation and continuous practice in React and JavaScript.
+-   **Tech Tack:** In-depth study of React documentation and continuous practice in React and JavaScript.
  * ([Details](https://github.com/bounswe/bounswe2023group1/issues/258))
-- Implementation of Sign-In and Sign-Up pages with user-friendly form fields, validation, and seamless page transitions for an enhanced user experience. 
+-   **Code:** Implementation of Sign-In and Sign-Up pages with user-friendly form fields, validation, and seamless page transitions for an enhanced user experience. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/292),
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/279))
-- Enhancement of Sign-In and Sign-Up pages, including email-based registration and the addition of a Sign-Up page, along with navigational elements. 
+-   **Code:** Enhancement of Sign-In and Sign-Up pages, including email-based registration and the addition of a Sign-Up page, along with navigational elements. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/301))
-- Development of a User Role page that allows users to have multiple roles but choose only one during login.
+-  **Code:** Development of a User Role page that allows users to have multiple roles but choose only one during login.
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/302), 
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/303),
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/341))
-- Creation of the "Account for Profile" page, enabling users to manage profile information, including gender, blood type, country, email, and user role preferences.
+-  **Code:** Creation of the "Account for Profile" page, enabling users to manage profile information, including gender, blood type, country, email, and user role preferences.
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/309), 
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/344))
-- Implementation of a User Role Request popup for flexible role selection and repository cleanup. 
+-  **Code:** Implementation of a User Role Request popup for flexible role selection and repository cleanup. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/312), 
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/346))
-- Introduction of the Responder Role Request page with image upload functionality, enhancing the user experience. 
+-  **Code:** Introduction of the Responder Role Request page with image upload functionality, enhancing the user experience. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/313),
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/347))
-- Enabling versatile image handling methods for the ImageUpload component, such as image dragging and file upload. 
+-  **Code**: Enabling versatile image handling methods for the ImageUpload component, such as image dragging and file upload. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/316),
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/348))
-- Improvement of the copyright view position for a consistent and user-friendly experience while scrolling. 
+-  **Code:** Improvement of the copyright view position for a consistent and user-friendly experience while scrolling. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/317), 
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/349))
-- Implementation of a user-role request confirmation feature to enhance user management and the overall user experience.
+-  **Code:** Implementation of a user-role request confirmation feature to enhance user management and the overall user experience.
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/320), 
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/350))
-- Active communication with the backend team to determine user role assignment system and adjustment of navigations accordingly. 
+-  **Code and Communication:** Active communication with the backend team to determine user role assignment system and adjustment of navigations accordingly. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/322), 
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/350))
-- Ongoing revisions and enhancements to optimize JWT-Based Authentication for secure login and queries.
+-  **Code:** Ongoing revisions and enhancements to optimize JWT-Based Authentication for secure login and queries.
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/326), 
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/300), 
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/351))
-- Implementation of Sign-Up and Local Storage-Based Persistent Login to simplify user registration and enable secure, persistent login for enhanced usability and efficiency. 
+-  **Code:** Implementation of Sign-Up and Local Storage-Based Persistent Login to simplify user registration and enable secure, persistent login for enhanced usability and efficiency. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/330))
-- Updating mockups for continuous web development 
+-  **Figma Designs:** Continuously updating the mockups to support the ongoing web development process to ensures project remains in alignment with evolving requirements and goals, fostering a dynamic and adaptable development environment.
  * [Details](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=542-696&mode=design&t=JWeKr1kNmiTeMGDo-0)
-- Created a user case scenario for web development, which improved our presentation's appeal and provided a compelling storyline for effective communication.
+-  **User Case Scenario:** Created a user case scenario for web development, which improved our presentation's appeal and provided a compelling storyline for effective communication.
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/299)
  * [User Case Scenario Page](https://github.com/bounswe/bounswe2023group1/wiki/User-Case-Scenario-For-Web)
-- Prioritization of code review and testing for maintaining high-quality, consistent, and error-free code. This includes tracking and standardizing friends' codes and components for cohesive integration into the app's page layout.
+-  **Code Reviews:** Prioritization of code review and testing for maintaining high-quality, consistent, and error-free code. This includes tracking and standardizing friends' codes and components for cohesive integration into the app's page layout.
  * ([Details](https://github.com/bounswe/bounswe2023group1/pull/342), 
  * [Details](https://github.com/bounswe/bounswe2023group1/pull/340),
  * [Details](https://github.com/bounswe/bounswe2023group1/pull/306),
  * [Details](https://github.com/bounswe/bounswe2023group1/pull/342),
  * [Details](https://github.com/bounswe/bounswe2023group1/pull/306)
 
+- **Requirements:** Incorporate feedback received from the previous semester and strive for continuous enhancements. I've aligned project requirements with mockups to enhance project quality and meet customer expectations. Also, I've reviewed and improved our project requirements by ensuring terminology consistency, clarity, and organization into functional and nonfunctional categories. I've also maintained alignment with mockups, use cases, class diagrams, and sequence diagrams, demonstrating effective management skills by coordinating the team's efforts and attention to these aspects. Requirements v0.3:  
+_Issues:_ [240](https://github.com/bounswe/bounswe2023group1/issues/240)
+
+- **Requirements:** Prepare a report for Requirements v0.3 : Version Details: Addressing feedback and language syntax issues, these updates remove inconsistencies and ambiguities, resulting in a clearer requirement document. I personally had put significant effort on that and cleared all inconsistencies between mockups-requirements and app.
+_Report:_ [Report v0.3](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v1-%E2%80%90%E2%80%90-Req-Version-0.3)
+
+- **Requirements:** I have diligently refined and aligned the project's requirements with mockups to enhance project quality and meet customer expectations.
+_Issues:_ [363](https://github.com/bounswe/bounswe2023group1/issues/363)
+
+- **Requirements:** To maintaining consistent and clear requirements, i have finalized the project's specifications to harmonize with our mockups. These refinements are intended to elevate the overall project quality and align it more closely with customers' expectations. 
+_Report:_ [v0.3.1](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1)
+ 
+- **Teamwork Harmony and Consistency: ** Reported inconsistencies and confusion in mockup designs, particularly between the mobile and frontend teams. Emphasized the importance of clear design choices and alignment with functionality, resulting in ongoing discussions and team decisions to address these issues. 
+_Issues:_ [241](https://github.com/bounswe/bounswe2023group1/issues/241) |
+_Issues:_ [290](https://github.com/bounswe/bounswe2023group1/issues/290)
+
+- During Milestone 1, I played a key role in gathering valuable customer feedback and managing our team. I also prepared a comprehensive Milestone 1 report, evaluating our project's status and the impact of deliverables on our project plan. My contributions are documented in [Issue #358](https://github.com/bounswe/bounswe2023group1/issues/358) and the 
+[Milestone Report](https://github.com/bounswe/bounswe2023group1/wiki/Customer-Milestone-1-Report).
 
 
 **Main contributions:**
