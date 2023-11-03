@@ -1,8 +1,7 @@
-### Group: 
-Group 1A - ResQ (Disaster Response Platform)
+## Member: Orkan Akısu
 
-### Member:
-Orkan Akısu
+## Group: Group 1A - ResQ (Disaster Response Platform)
+
 
 ### Responsibilities:
 * Getting caught up with the group as a newcomer
