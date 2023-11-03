@@ -74,7 +74,12 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 ### 1.1 User Requirements
 
 - 1.1.1 User Registration
-     > - Users shall be able to create an account on the system. Considering emergency situations, account creation is not mandatory situation. Unregistered users are, by default, assigned the "victim" role for immediate access to essential features without mandatory account creation. 
+    > - 1.1.1.1 User Account Creation: Users shall be able to create an account on the system. In emergency situations, account creation is not mandatory, and unregistered users are, by default, assigned the "victim" role for immediate access to essential features without mandatory account creation.
+    > - 1.1.1.2 Registration Confirmation and Login: After successful registration, users shall receive a notification confirming the approval of their registration, indicating that the registration process is successful.
+Users will be automatically redirected to the login page after registration.
+    > - 1.1.1.3 Convenient Sign-In: At the login page, users have the option to save their login information for a convenient sign-in process in subsequent visits, eliminating the need to re-enter their credentials.
+    > - 1.1.1.4 Role Selection: Upon logging in, users must choose their role to proceed. Initially, users will only see the "victim" role.
+After submitting a successful role request, users will have access to view and select from their approved roles on the user role selection page after signing in.
 
 - 1.1.2 User Roles
      > - Users shall have at least one of the roles below:
