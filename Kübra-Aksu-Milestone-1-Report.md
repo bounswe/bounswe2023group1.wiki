@@ -3,22 +3,56 @@
 **Group:** Group 1 - Disaster Response Platform
 
 **Responsibilities:**
-- Guiding the selection of the tech stack for the frontend development and creating the project timeline. ([Details](https://github.com/bounswe/bounswe2023group1/issues/248), [Details](https://github.com/bounswe/bounswe2023group1/issues/261))
-- In-depth study of React documentation and continuous practice in React and JavaScript. ([Details](https://github.com/bounswe/bounswe2023group1/issues/258))
-- Implementation of Sign-In and Sign-Up pages with user-friendly form fields, validation, and seamless page transitions for an enhanced user experience. ([Details](https://github.com/bounswe/bounswe2023group1/pull/292), [Details](https://github.com/bounswe/bounswe2023group1/issues/279))
-- Enhancement of Sign-In and Sign-Up pages, including email-based registration and the addition of a Sign-Up page, along with navigational elements. ([Details](https://github.com/bounswe/bounswe2023group1/pull/301))
-- Development of a User Role page that allows users to have multiple roles but choose only one during login. ([Details](https://github.com/bounswe/bounswe2023group1/pull/302), [Details](https://github.com/bounswe/bounswe2023group1/issues/303), [Details](https://github.com/bounswe/bounswe2023group1/issues/341))
-- Creation of the "Account for Profile" page, enabling users to manage profile information, including gender, blood type, country, email, and user role preferences. ([Details](https://github.com/bounswe/bounswe2023group1/pull/309), [Details](https://github.com/bounswe/bounswe2023group1/issues/344))
-- Implementation of a User Role Request popup for flexible role selection and repository cleanup. ([Details](https://github.com/bounswe/bounswe2023group1/pull/312), [Details](https://github.com/bounswe/bounswe2023group1/issues/346))
-- Introduction of the Responder Role Request page with image upload functionality, enhancing the user experience. ([Details](https://github.com/bounswe/bounswe2023group1/pull/313), [Details](https://github.com/bounswe/bounswe2023group1/issues/347))
-- Enabling versatile image handling methods for the ImageUpload component, such as image dragging and file upload. ([Details](https://github.com/bounswe/bounswe2023group1/pull/316), [Details](https://github.com/bounswe/bounswe2023group1/issues/348))
-- Improvement of the copyright view position for a consistent and user-friendly experience while scrolling. ([Details](https://github.com/bounswe/bounswe2023group1/pull/317), [Details](https://github.com/bounswe/bounswe2023group1/issues/349))
-- Implementation of a user-role request confirmation feature to enhance user management and the overall user experience. ([Details](https://github.com/bounswe/bounswe2023group1/pull/320), [Details](https://github.com/bounswe/bounswe2023group1/issues/350))
-- Active communication with the backend team to determine user role assignment system and adjustment of navigations accordingly. ([Details](https://github.com/bounswe/bounswe2023group1/pull/322), [Details](https://github.com/bounswe/bounswe2023group1/issues/350))
-- Ongoing revisions and enhancements to optimize JWT-Based Authentication for secure login and queries. ([Details](https://github.com/bounswe/bounswe2023group1/pull/326), [Details](https://github.com/bounswe/bounswe2023group1/issues/300), [Details](https://github.com/bounswe/bounswe2023group1/issues/351))
-- Implementation of Sign-Up and Local Storage-Based Persistent Login to simplify user registration and enable secure, persistent login for enhanced usability and efficiency. ([Details](https://github.com/bounswe/bounswe2023group1/pull/330))
-- Updating mockups for continuous web development [Details](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=542-696&mode=design&t=JWeKr1kNmiTeMGDo-0)
-- Prioritization of code review and testing for maintaining high-quality, consistent, and error-free code. This includes tracking and standardizing friends' codes and components for cohesive integration into the app's page layout. ([Details](https://github.com/bounswe/bounswe2023group1/pull/342), [Details](https://github.com/bounswe/bounswe2023group1/pull/340), [Details](https://github.com/bounswe/bounswe2023group1/pull/306), [Details](https://github.com/bounswe/bounswe2023group1/pull/342), [Details](https://github.com/bounswe/bounswe2023group1/pull/306)
+- Guiding the selection of the tech stack for the frontend development and creating the project timeline. 
+([Details](https://github.com/bounswe/bounswe2023group1/issues/248),
+ [Details](https://github.com/bounswe/bounswe2023group1/issues/261))
+- In-depth study of React documentation and continuous practice in React and JavaScript.
+ ([Details](https://github.com/bounswe/bounswe2023group1/issues/258))
+- Implementation of Sign-In and Sign-Up pages with user-friendly form fields, validation, and seamless page transitions for an enhanced user experience. 
+([Details](https://github.com/bounswe/bounswe2023group1/pull/292),
+ [Details](https://github.com/bounswe/bounswe2023group1/issues/279))
+- Enhancement of Sign-In and Sign-Up pages, including email-based registration and the addition of a Sign-Up page, along with navigational elements. 
+([Details](https://github.com/bounswe/bounswe2023group1/pull/301))
+- Development of a User Role page that allows users to have multiple roles but choose only one during login.
+ ([Details](https://github.com/bounswe/bounswe2023group1/pull/302), 
+[Details](https://github.com/bounswe/bounswe2023group1/issues/303),
+ [Details](https://github.com/bounswe/bounswe2023group1/issues/341))
+- Creation of the "Account for Profile" page, enabling users to manage profile information, including gender, blood type, country, email, and user role preferences. ([Details](https://github.com/bounswe/bounswe2023group1/pull/309), 
+[Details](https://github.com/bounswe/bounswe2023group1/issues/344))
+- Implementation of a User Role Request popup for flexible role selection and repository cleanup. 
+([Details](https://github.com/bounswe/bounswe2023group1/pull/312), 
+[Details](https://github.com/bounswe/bounswe2023group1/issues/346))
+- Introduction of the Responder Role Request page with image upload functionality, enhancing the user experience. 
+([Details](https://github.com/bounswe/bounswe2023group1/pull/313),
+ [Details](https://github.com/bounswe/bounswe2023group1/issues/347))
+- Enabling versatile image handling methods for the ImageUpload component, such as image dragging and file upload. 
+([Details](https://github.com/bounswe/bounswe2023group1/pull/316),
+ [Details](https://github.com/bounswe/bounswe2023group1/issues/348))
+- Improvement of the copyright view position for a consistent and user-friendly experience while scrolling. ([Details](https://github.com/bounswe/bounswe2023group1/pull/317), 
+[Details](https://github.com/bounswe/bounswe2023group1/issues/349))
+- Implementation of a user-role request confirmation feature to enhance user management and the overall user experience.
+ ([Details](https://github.com/bounswe/bounswe2023group1/pull/320), 
+[Details](https://github.com/bounswe/bounswe2023group1/issues/350))
+- Active communication with the backend team to determine user role assignment system and adjustment of navigations accordingly. 
+([Details](https://github.com/bounswe/bounswe2023group1/pull/322), 
+[Details](https://github.com/bounswe/bounswe2023group1/issues/350))
+- Ongoing revisions and enhancements to optimize JWT-Based Authentication for secure login and queries.
+ ([Details](https://github.com/bounswe/bounswe2023group1/pull/326), 
+[Details](https://github.com/bounswe/bounswe2023group1/issues/300), 
+[Details](https://github.com/bounswe/bounswe2023group1/issues/351))
+- Implementation of Sign-Up and Local Storage-Based Persistent Login to simplify user registration and enable secure, persistent login for enhanced usability and efficiency. 
+([Details](https://github.com/bounswe/bounswe2023group1/pull/330))
+- Updating mockups for continuous web development 
+[Details](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=542-696&mode=design&t=JWeKr1kNmiTeMGDo-0)
+- I had created a user case scenario for web development, which significantly contributed to our project. This user case scenario allowed us to create a more attractive and attention-grabbing presentation, providing a clear storyline that enhanced our communication and presentation skills.
+[Details](https://github.com/bounswe/bounswe2023group1/issues/299)
+[User Case Scenario Page](https://github.com/bounswe/bounswe2023group1/wiki/User-Case-Scenario-For-Web)
+- Prioritization of code review and testing for maintaining high-quality, consistent, and error-free code. This includes tracking and standardizing friends' codes and components for cohesive integration into the app's page layout.
+ ([Details](https://github.com/bounswe/bounswe2023group1/pull/342), 
+ [Details](https://github.com/bounswe/bounswe2023group1/pull/340),
+ [Details](https://github.com/bounswe/bounswe2023group1/pull/306),
+ [Details](https://github.com/bounswe/bounswe2023group1/pull/342),
+ [Details](https://github.com/bounswe/bounswe2023group1/pull/306)
 
 
 
@@ -117,7 +151,7 @@ _Issues:_ [356](https://github.com/bounswe/bounswe2023group1/issues/356)
 - Management of Milestone 1, my efforts were centered around meticulous evaluation and communication. I played a crucial role in gathering valuable customer feedback, a process that involved active collaboration with key stakeholders. Also, I played crucial role in management. I actively provided feedback and managed my team, taking a hands-on approach to task tracking and management for our milestone. 
 _Issues:_ [358](https://github.com/bounswe/bounswe2023group1/issues/358)
 
-- Preparing a report for Milestone 1 - I conducted a comprehensive evaluation of our deliverables, evaluated customer feedback and their requests and compared this with our project plan, analyzed tools and processes, and outlined planned changes. By doing those, i have evaluated our project plan and status. This report's insights were valuable for our customers. 
+- Preparing a report for Milestone 1 - I conducted a comprehensive evaluation of our deliverables, evaluated customer feedback and their requests and compared this with our project plan, analyzed tools and processes, and outlined planned changes. By doing those, i have evaluated our project plan and status. This report's insights were valuable for our customers. I put significant effort to writing Milestone Report 1. Wrote all those for Milestone 1 report: A summary of the project status, A summary of the customer feedback and reflections, List and status of deliverables, Evaluation of the status of deliverables and its impact on our project plan (reflection), Evaluation of tools and processes we have used to manage our team project, The requirements addressed in this milestone. 
 _Report:_ [Milestone Report](https://github.com/bounswe/bounswe2023group1/wiki/Customer-Milestone-1-Report)
 
 - I've actively engaged in a wide range of responsibilities, including the ongoing maintenance of the sidebar, ensuring the project wiki remains current, reviewing and verifying lab reports, providing support to my peers with note-taking, and actively participating in project management through milestone creation. Furthermore, I've been dedicated to monitoring issues, keeping track of my teammates' progress, and swiftly addressing any urgent matters or challenges that may surface. In addition, I took the initiative to create and update the RAM (Resource Allocation Matrix) for this semester independently, and I've been vigilant in identifying and addressing inconsistencies in the project plan while promptly alerting my teammates. 
@@ -139,23 +173,45 @@ _Issues:_ [366](https://github.com/bounswe/bounswe2023group1/issues/366)
 
 **Management related significant issues:** 
 
-Creating Project Timeline: The responsibility of creating a project timeline is essential for effective project management. This contribution is tracked in [Issue #261](https://github.com/bounswe/bounswe2023group1/issues/261).
+Creating Project Timeline: The responsibility of creating a project timeline is essential for effective project management. This contribution is tracked in
+ [Issue #261](https://github.com/bounswe/bounswe2023group1/issues/261).
 
-Prioritizing Code Review and Testing: Prioritizing code review and testing for high-quality, consistent, and error-free code is crucial for project quality. These efforts are reflected in multiple pull requests, such as [Pull Request #342](https://github.com/bounswe/bounswe2023group1/pull/342), [Pull Request #340](https://github.com/bounswe/bounswe2023group1/pull/340), [Pull Request #306](https://github.com/bounswe/bounswe2023group1/pull/306), [Pull Request #342](https://github.com/bounswe/bounswe2023group1/pull/342), [Pull Request #276](https://github.com/bounswe/bounswe2023group1/pull/276), and [Issue #264](https://github.com/bounswe/bounswe2023group1/issues/264).
+Prioritizing Code Review and Testing: Prioritizing code review and testing for high-quality, consistent, and error-free code is crucial for project quality. These efforts are reflected in multiple pull requests, such as 
+[Pull Request #342](https://github.com/bounswe/bounswe2023group1/pull/342), 
+[Pull Request #340](https://github.com/bounswe/bounswe2023group1/pull/340), 
+[Pull Request #306](https://github.com/bounswe/bounswe2023group1/pull/306), 
+[Pull Request #342](https://github.com/bounswe/bounswe2023group1/pull/342), 
+[Pull Request #276](https://github.com/bounswe/bounswe2023group1/pull/276), and 
+[Issue #264](https://github.com/bounswe/bounswe2023group1/issues/264).
 
-Communication Plan Development: Developing a communication plan is essential for effective team collaboration. This responsibility is tracked in [Issue #356](https://github.com/bounswe/bounswe2023group1/issues/356).
+Mockups for Continuous Web Development: I have updated all the mockups to facilitate continuous web development and ensure alignment with the project's goals. This update plays a crucial role in maintaining consistency and clarity throughout the development process. Additionally, I also followed mobile consistency and facilitated backend communication in this regard. I revised requirements according to that and before creating mockups, i ensured myself to having good grasp on requirements. 
+[Issue #271](https://github.com/bounswe/bounswe2023group1/issues/271).
+[Figma Link](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=542-696&mode=design&t=2A7bVDBJl9Ndpuol-0)
 
-Management of Milestone 1: Active involvement in the management of Milestone 1 is crucial for tracking progress and gathering valuable customer feedback. This contribution is detailed in [Issue #358](https://github.com/bounswe/bounswe2023group1/issues/358).
+Management of Milestone 1: I put significant effort for writing Milestone 1 Report and completed it for our project, customers and teammates. Active involvement in the management of Milestone 1 is crucial for tracking progress and gathering valuable customer feedback. This contribution is detailed in [Issue #358](https://github.com/bounswe/bounswe2023group1/issues/358).
 
-Monitoring Team Progress: Vigilantly monitoring issues and keeping track of team progress is vital for efficient project management. This duty is documented in [Issue #239](https://github.com/bounswe/bounswe2023group1/issues/239) and [Issue #238](https://github.com/bounswe/bounswe2023group1/issues/238).
+Monitoring Team Progress: Vigilantly monitoring issues and keeping track of team progress is vital for efficient project management. This duty is documented in 
+[Issue #239](https://github.com/bounswe/bounswe2023group1/issues/239) and 
+[Issue #238](https://github.com/bounswe/bounswe2023group1/issues/238).
 
-Follow-up on Deliverables: Diligently following up on tasks that needed to be completed at Deliverables 1, including checking and verifying work done, is essential for milestone achievement. This responsibility is tracked in [Issue #355](https://github.com/bounswe/bounswe2023group1/issues/355).
+Follow-up on Deliverables: Diligently following up on tasks that needed to be completed at Deliverables 1, including checking and verifying work done, is essential for milestone achievement. This responsibility is tracked in 
+[Issue #355](https://github.com/bounswe/bounswe2023group1/issues/355).
 
-Effective Communication Across Teams: Maintaining effective communication across different teams and documenting issues is vital for aligning project work. This responsibility includes communication with the backend team in [Issue #354](https://github.com/bounswe/bounswe2023group1/issues/354) and fostering communication within the frontend team in [Issue #353](https://github.com/bounswe/bounswe2023group1/issues/353).
+Effective Communication Across Teams: Maintaining effective communication across different teams and documenting issues is vital for aligning project work. This responsibility includes communication with the backend team in 
+[Issue #354](https://github.com/bounswe/bounswe2023group1/issues/354) 
+and fostering communication within the frontend team in 
+[Issue #353](https://github.com/bounswe/bounswe2023group1/issues/353).
 
-Planning for Milestone 2: Creating a plan and important points for Milestone 2, including addressing victim reporting, facilitator role access, and data protection regulations compliance, is essential for future project milestones. This plan is detailed in [Issue #366](https://github.com/bounswe/bounswe2023group1/issues/366).
+Planning for Milestone 2: Creating a plan and important points for Milestone 2, including addressing victim reporting, facilitator role access, and data protection regulations compliance, is essential for future project milestones. This plan is detailed in 
+[Issue #366](https://github.com/bounswe/bounswe2023group1/issues/366).
+
+Communication Plan Development: Developing a communication plan is essential for effective team collaboration. This responsibility is tracked in 
+[Issue #356](https://github.com/bounswe/bounswe2023group1/issues/356).
 
 These management-related contributions and responsibilities of mine play a vital role in ensuring effective project management, team collaboration, and project progress.
+
+Presentation and User Case Scenario: I had created a user case scenario for web development, which significantly contributed to our project. This user case scenario allowed us to create a more attractive and attention-grabbing presentation, providing a clear storyline that enhanced our communication and presentation skills.
+[User Case Scenario Page](https://github.com/bounswe/bounswe2023group1/wiki/User-Case-Scenario-For-Web)
 
 **Pull Requests:**
 - PRs created by me:
