@@ -183,7 +183,7 @@ Sign-in Sign-up and Unreg. user related reqs.
 <summary>
 <h2>Individual Contributions</h2>
 </summary>
-
+[Kübra Aksu](https://github.com/bounswe/bounswe2023group1/Kübra Aksu..)
 
 
 
