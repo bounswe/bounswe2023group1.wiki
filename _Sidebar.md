@@ -49,6 +49,17 @@
 
 <details>
 <summary>
+       <h4>Requirements</h4>
+</summary>
+<ul>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements">Requirements latest version</a></li>
+</ul>
+
+        
+</details>
+
+<details>
+<summary>
        <h4>Refactored Mockups</h4>
 </summary>
 <ul>
