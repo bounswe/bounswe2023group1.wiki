@@ -297,7 +297,7 @@ different users will be adressed in ML2.
 <summary>
 <h2>Individual Contributions</h2>
 </summary>
-[Kübra Aksu](https://github.com/bounswe/bounswe2023group1/Kübra Aksu..)
+Kübra Aksu - [Indiviual Contribution Report](https://github.com/bounswe/bounswe2023group1/wiki/K%C3%BCbra-Aksu-Milestone-1-Report)
 
 Çağrı Gülbeycan - [Individual Contribution Report](https://github.com/bounswe/bounswe2023group1/wiki/%C3%87a%C4%9Fr%C4%B1-G%C3%BClbeycan-CMPE-451-Milestone-1-Individual-Contribution-Report)  
 
