@@ -272,6 +272,22 @@ different users will be adressed in ML2.
 </li>
 <li>
 1.1.2.2.2 Responder can create resources.
+
+
+<li>
+1.1.2.2.5. Responders shall be able to accept or decline task assignments from coordinators.
+</li>
+
+
+
+<li>
+1.1.2.2.3. Coordinators shall be able to create tasks consisting of a list of actions.
+</li>
+<li>
+1.1.2.2.3. Coordinators shall be able to specify details for actions, including name, type of action, location, recommended path from the previous action, and a comment in the form of free-form text.
+</li>
+
+</ul>
 </details>
 
 
