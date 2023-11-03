@@ -1,22 +1,22 @@
-Project Requirement Inconsistencies Resolution Report - 2
+## **Project Requirement Inconsistencies Resolution Report - 2
 
 Prepared on 01.11.2023
 
-Report Overview:
+## Report Overview:
 
 The identified discrepancies between the project requirements, mockup designs, and the web application (APK) have been effectively addressed and resolved.
 
-Resolved Inconsistencies:
+## Resolved Inconsistencies:
 
-1. User Registration:
+### 1. User Registration:
 
 The initial requirement for user registration specified that account creation is not mandatory in emergency situations. Additionally, unregistered users were assigned the "victim" role by default for immediate access to essential features. The requirement was revised to clarify the user experience as follows:
 
-Previous:
+**Previous:**
 
 Users shall be able to create an account on the system. Considering emergency situations, account creation is not mandatory situation.
 
-Revised Requirement:
+**Revised Requirement:**
 
 1.1.1 User Registration
 
@@ -37,15 +37,15 @@ After submitting a successful role request, users will have access to view and s
 Justification for Revision:
 The revised requirement provides more clarity and a smoother user experience, especially for unregistered users, and ensures a convenient and efficient sign-in process.
 
-2. Resource Information for Responders:
+### 2. Resource Information for Responders:
 
 The initial requirement for responders lacked specific details regarding the information they should provide about the resources they can offer. The requirement was revised as follows:
 
-Previous: 
+**Previous: **
 
 1.1.2.4.1 Responders must provide information about the resources they can offer and add them to their profiles.
 
-Revised Requirement:
+**Revised Requirement:**
 
 1.1.2.4.1 Responders must provide information (location, quantity, type, status, priority, and additional description) about the resources they can offer and add them to their profiles.
 
@@ -56,11 +56,11 @@ The revised requirement provides comprehensive guidance to responders on the inf
 
 The original requirement stated that any user can become a responder after providing sufficient information to the system. The requirement was updated to include the necessity of uploading a valid identification document for role transition:
 
-Previous:
+**Previous:**
 
 1.1.2.4.2 Any user can become a responder after providing sufficient information to the system.
 
-Revised Requirement:
+**Revised Requirement:**
 
 1.1.2.4.2 Any user wishing to become a responder must upload a valid identification document as a necessity for their role transition in the system.
 
@@ -73,11 +73,11 @@ The requirement for responders to update the status of their tasks lacked clarit
 
 Revised Requirement:
 
-Previous: 
+**Previous: **
 
 1.1.2.4.5 Responders can update the status of their tasks as: not started, in progress, completed.
 
-Revised: 
+**Revised: **
 
 1.1.2.4.5 Responders can update the status of their tasks as: "to do," "in progress," "completed."
 
@@ -88,11 +88,11 @@ The revised requirement provides a clear and consistent terminology for task sta
 
 The initial requirement for victims to access critical locations was expanded to include access to resources provided by responders and information about other requests shared by fellow victims:
 
-Previous:
+**Previous:**
 
 1.1.2.1.3 Victims should be able to access critical locations (Help centers, soup kitchens etc.).
 
-Revised Requirement:
+**Revised Requirement:**
 
 1.1.2.1.3 Victims should be able to access critical locations (Help centers, soup kitchens, etc.). Additionally, they should have the capability to view resources provided by responders, including the status of these resources (such as "to be delivered," "in progress," "completed"), and access information about other requests shared by fellow victims.
 
@@ -110,20 +110,20 @@ The resolution is still under discussion and will be finalized based on the proj
 
 Upon customer request for a quick and easy sign-in process, an additional requirement was added:
 
-Added Requirement:
+**Added Requirement:**
 
 1.1.1.3 Convenient Sign-In: At the login page, users have the option to save their login information for a convenient sign-in process in subsequent visits, eliminating the need to re-enter their credentials.
 
 Justification for Addition:
 The additional requirement addresses customer needs and enhances the sign-in process for users.
 
-Conclusion:
+### Conclusion:
 
 The identified inconsistencies between the project requirements, mockup designs, and the web application (APK) have been successfully resolved. These revisions and additions provide clear guidance and enhance the overall functionality of the system, ensuring it aligns with the project's objectives and user requirements.
 
 Report Prepared By:
 Kübra Aksu
-02.11.2023
+01.11.2023
 
 
 
