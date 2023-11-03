@@ -28,6 +28,7 @@ This milestone represents a significant step towards the technical realization a
 <details>
    <summary><h2>A Summary of Planned Changes</h2></summary>
 <ul>
+<h2>Mobile</h2>
       <li><strong>Landing Page Transformation</strong>:
          <ul>
             <li>The current landing page will undergo significant modifications.</li>
@@ -56,7 +57,10 @@ This milestone represents a significant step towards the technical realization a
          </ul>
       </li>
    </ul>
-....
+
+---
+
+...
 </details>
 
 
