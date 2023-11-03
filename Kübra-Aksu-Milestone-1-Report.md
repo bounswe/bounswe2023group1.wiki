@@ -55,24 +55,21 @@
  * [Details](https://github.com/bounswe/bounswe2023group1/pull/306),
  * [Details](https://github.com/bounswe/bounswe2023group1/pull/342),
  * [Details](https://github.com/bounswe/bounswe2023group1/pull/306)
-- **Requirements:** Incorporate feedback received from the previous semester and strive for continuous enhancements. I've aligned project requirements with mockups to enhance project quality and meet customer expectations. Also, I've reviewed and improved our project requirements by ensuring terminology consistency, clarity, and organization into functional and nonfunctional categories. I've also maintained alignment with mockups, use cases, class diagrams, and sequence diagrams, demonstrating effective management skills by coordinating the team's efforts and attention to these aspects. Requirements v0.3:  
-_Issues:_ [240](https://github.com/bounswe/bounswe2023group1/issues/240)
-- **Requirements:** Prepare a report for Requirements v0.3 : Version Details: Addressing feedback and language syntax issues, these updates remove inconsistencies and ambiguities, resulting in a clearer requirement document. I personally had put significant effort on that and cleared all inconsistencies between mockups-requirements and app.
-_Report:_ [Report v0.3](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v1-%E2%80%90%E2%80%90-Req-Version-0.3)
-
-- **Requirements:** I have diligently refined and aligned the project's requirements with mockups to enhance project quality and meet customer expectations.
-_Issues:_ [363](https://github.com/bounswe/bounswe2023group1/issues/363)
-
-- **Requirements:** To maintaining consistent and clear requirements, i have finalized the project's specifications to harmonize with our mockups. These refinements are intended to elevate the overall project quality and align it more closely with customers' expectations. 
-_Report:_ [v0.3.1](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1)
- 
-- **Teamwork Harmony and Consistency: ** Reported inconsistencies and confusion in mockup designs, particularly between the mobile and frontend teams. Emphasized the importance of clear design choices and alignment with functionality, resulting in ongoing discussions and team decisions to address these issues. 
-_Issues:_ [241](https://github.com/bounswe/bounswe2023group1/issues/241) |
-_Issues:_ [290](https://github.com/bounswe/bounswe2023group1/issues/290)
-
-- During Milestone 1, I played a key role in gathering valuable customer feedback and managing our team. I also prepared a comprehensive Milestone 1 report, evaluating our project's status and the impact of deliverables on our project plan. My contributions are documented in [Issue #358](https://github.com/bounswe/bounswe2023group1/issues/358) and the 
+- **Requirements:** Diligently refine project specifications for quality and customer alignment Prepare report for Requirements v0.3 to resolve inconsistencies and ambiguities:
+* [Report v0.3](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v1-%E2%80%90%E2%80%90-Req-Version-0.3)
+Finalize project specifications for clarity and customer alignment 
+* [v0.3.1](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1)
+- **Teamwork Harmony and Consistency: ** Highlighted design inconsistencies between mobile and frontend teams, emphasizing clarity and alignment, leading to ongoing discussions and resolutions.
+* [Details](https://github.com/bounswe/bounswe2023group1/issues/241) |
+* [Details](https://github.com/bounswe/bounswe2023group1/issues/290)
+- Write and document Milestone Report. In Milestone 1, I gathered customer feedback, managed our team, and prepared a comprehensive report, detailed in 
+[Details](https://github.com/bounswe/bounswe2023group1/issues/358) and the
 [Milestone Report](https://github.com/bounswe/bounswe2023group1/wiki/Customer-Milestone-1-Report).
-
+- Generate a detailed overview of the project's present status, emphasizing noteworthy accomplishments and significant milestones.
+- Collect and synthesize valuable customer feedback and reflections, encompassing their valuable insights and constructive suggestions, to present a comprehensive perspective of their experience during the meeting.
+- Create a comprehensive list of all project deliverables, categorizing them based on their status (e.g., completed, in progress, pending) and
+- Evaluating the status of deliverables and their impact on our project plan, outlining any deviations from the initial schedule and proposing potential adjustments to ensure project success.
+- Conduct a thorough assessment of the tools and processes employed for managing our team project, highlighting their strengths, weaknesses, and areas for potential improvement to enhance project efficiency.
 
 **Main contributions:**
 
