@@ -18,4 +18,4 @@ Orkan Akısu
 
 
 ### Pull requests:
-*[334](https://github.com/bounswe/bounswe2023group1/pull/334): I designed a frontend page for Responder users. However due to some issues due to React and gitHub incompatibiliity on my end, the code remains undeployed and commented out for the time being.
+*[362](https://github.com/bounswe/bounswe2023group1/pull/362): I designed a frontend page for Responder users. However due to some issues due to React and gitHub incompatibiliity on my end, the code remains undeployed and commented out for the time being.
