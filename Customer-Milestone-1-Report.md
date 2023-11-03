@@ -240,6 +240,14 @@ Some team members took the initiative to document their work as well as the over
 <h2>Requirements Adressed In This Milestone</h2>
 </summary>
 
+<h3> Report of Revisions </h3> 
+<ul>
+<li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v1-%E2%80%90%E2%80%90-Req-Version-0.3">Requirements v0.3</a></li>
+</ul>
+<ul>
+<li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1">Requirements v0.3.1</a></li>
+</ul>
+
 <h3> Frontend </h3>
 <ul>
 <li>
