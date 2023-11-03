@@ -27,6 +27,35 @@ This milestone represents a significant step towards the technical realization a
 
 <details>
    <summary><h2>A Summary of Planned Changes</h2></summary>
+<ul>
+      <li><strong>Landing Page Transformation</strong>:
+         <ul>
+            <li>The current landing page will undergo significant modifications.</li>
+            <li>It will be redesigned into a map page that supports guest view. This allows even non-logged-in users to gain a visual perspective.</li>
+         </ul>
+      </li>
+      <li><strong>Sign-in & Sign-up Page Adjustments</strong>:
+         <ul>
+            <li>Wording and terminologies on both the sign-in and sign-up pages will be updated for clarity and improved user experience.</li>
+         </ul>
+      </li>
+      <li><strong>User Profile Page Refinements</strong>:
+         <ul>
+            <li>The existing "User Profile" page will be renamed to "Account."</li>
+            <li>The overall design, including details and action buttons, will be revamped to offer a more intuitive and user-friendly interface.</li>
+         </ul>
+      </li>
+      <li><strong>Role Request Feature</strong>:
+         <ul>
+            <li>Users will now be able to request specific roles directly from the "Account" page. This change centralizes the role management process and provides a more streamlined experience.</li>
+         </ul>
+      </li>
+      <li><strong>Request & Resource Creation Page Enhancements</strong>:
+         <ul>
+            <li>The fields present on both the Request and Resource creation pages will be finalized. We aim to make them more descriptive and easier for users to fill out, thereby ensuring accuracy in data input.</li>
+         </ul>
+      </li>
+   </ul>
 ....
 </details>
 
