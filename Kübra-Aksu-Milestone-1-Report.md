@@ -2,7 +2,7 @@
 
 **Group:** Group 1 - Disaster Response Platform
 
-**Responsibilities:**
+## _Responsibilities:_
 -  **Tech Stack:** Guiding the selection of the tech stack for the frontend development and creating the project timeline. 
  * ([Details](https://github.com/bounswe/bounswe2023group1/issues/248),
  * [Details](https://github.com/bounswe/bounswe2023group1/issues/261))
@@ -71,7 +71,7 @@ Finalize project specifications for clarity and customer alignment
 - **Evaluate Project Deliverables Status** Evaluating the status of deliverables and their impact on our project plan, outlining any deviations from the initial schedule and proposing potential adjustments to ensure project success.
 - **Evaluate Tools and Project Management** Conduct a thorough assessment of the tools and processes employed for managing our team project, highlighting their strengths, weaknesses, and areas for potential improvement to enhance project efficiency.
 
-**Main contributions:**
+## _Main contributions:_
 
 - Deciding the tech stack that will be used throughout the project in the frontend development. 
 _Issues:_ [248](https://github.com/bounswe/bounswe2023group1/issues/248)
@@ -186,7 +186,7 @@ _Issues:_ [290](https://github.com/bounswe/bounswe2023group1/issues/290)
 _Issues:_ [366](https://github.com/bounswe/bounswe2023group1/issues/366)
 
 
-**Management related significant issues:** 
+## _Management related significant issues:_
 
 Creating Project Timeline: The responsibility of creating a project timeline is essential for effective project management. This contribution is tracked in
  [Issue #261](https://github.com/bounswe/bounswe2023group1/issues/261).
@@ -228,7 +228,7 @@ These management-related contributions and responsibilities of mine play a vital
 Presentation and User Case Scenario: I had created a user case scenario for web development, which significantly contributed to our project. This user case scenario allowed us to create a more attractive and attention-grabbing presentation, providing a clear storyline that enhanced our communication and presentation skills.
 [User Case Scenario Page](https://github.com/bounswe/bounswe2023group1/wiki/User-Case-Scenario-For-Web)
 
-**Pull Requests:**
+## _Pull Requests:_
 - PRs created by me:
 
   - Implemented SignIn and SignUp pages from scratch  
@@ -293,7 +293,7 @@ Presentation and User Case Scenario: I had created a user case scenario for web 
   _PR_: [264](https://github.com/bounswe/bounswe2023group1/issues/264) 
 
 
-**Additional information:** 
+## _Additional information:_
 - I've played a significant role in our project, both technically and in management. I have developed most of the pages at frontend and be ensured my teammate's follow our page layout structure and updated if not. On the technical side, I've implemented key features like sign-in/sign-up pages, user role selection, and profile management. I've also been diligent in code review and testing to ensure high-quality code.
 
 - In terms of management, I've created a project timeline, prioritized code review, and developed a communication plan. I actively managed Milestone 1, monitored team progress, and ensured effective communication across different teams.
