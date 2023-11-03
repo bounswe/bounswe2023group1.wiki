@@ -67,8 +67,8 @@ _**<h2>Deliverables</h2>**_
    *  3.5. Project Plan, Communication Plan, Responsibility Assignment Matrix [Project Plan](https://github.com/bounswe/bounswe2023group1/...) | [Communication Plan](https://github.com/bounswe/bounswe2023group1/wiki/Cmpe-451-Communication-Plan) | [RAM](https://docs.google.com/spreadsheets/d/1b1dIveiJImE1Wcf5tkhszOjz0kskqKGf8slYZ5rLzKE/edit#gid=0)
    *  3.6. Weekly reports and any additional meeting notes [Reports](https://github.com/bounswe/bounswe2023group1/tree/main/reports)
    *  3.7. [Milestone Review](https://github.com/bounswe/bounswe2023group1/wiki/Customer-Milestone-1-Report)
-   *  3.8. Individual Contributions
-   *  3.9. A pre-release version of our software
+   *  3.8. Individual Contributions [Check below] 
+   *  3.9. A pre-release version of our software [Software](https://github.com/bounswe/bounswe2023group1)
 
 <h4>Status of Deliverables</h4>
 <table>
