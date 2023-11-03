@@ -176,3 +176,7 @@ These changes aim to provide more clarity and comprehensiveness to the requireme
 
 Version details:
 Reviewing and enhancing requirements due to requirements language syntax and former feedback from the last semester. Inconsistencies are eradicated with overall design (mockups, diagrams), any ambiguities are eliminated with regards to the syntax of requirements for clear understanding.
+
+Report Prepared By:
+Kübra Aksu
+14.10.2023
