@@ -88,7 +88,9 @@ Overall, our customer feedback has been instrumental in shaping our application 
 ***
 
 
-_**<h2>Deliverables</h2>**_
+
+<details>
+   <summary><h2>Deliverables</h2></summary/>
 
 
 <h4>List of Deliverables</h4>
@@ -155,6 +157,7 @@ _**<h2>Deliverables</h2>**_
     </tr>
   </tbody>
 </table>
+</details>
 
 <details>
    <summary><h4>Evaluation of Deliverables & Their Impact on Project Plan</h4></summary>
