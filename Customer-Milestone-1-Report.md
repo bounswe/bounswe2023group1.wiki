@@ -55,7 +55,7 @@ Overall, our customer feedback has been instrumental in shaping our application 
 ***
 
 
-<h2>Deliverables</h2>
+_**<h2>Deliverables</h2>**_
 
 
 <h4>List of Deliverables</h4>
@@ -69,10 +69,62 @@ Overall, our customer feedback has been instrumental in shaping our application 
    *  3.7. Milestone Review
    *  3.8. Individual Contributions
    *  3.9. A pre-release version of our software
-***
+
+<h4>Status of Deliverables</h4>
+<table>
+  <thead align="center">
+    <tr>
+      <th>Deliverable</a></td>
+      <th>Status</td>
+      <th>Due Date</td>
+    </tr>
+  </thead>
+  <tbody align="center">
+    <tr>
+      <td>Software Requirements Specification</td>
+      <td>Delivered on time</td>
+      <td>Friday, Nov 03 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>Software Design (UML diagrams)</td>
+      <td>Delivered on time</td>
+      <td>Friday, Nov 03 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>Scenarios and Mockups</td>
+      <td>Delivered on time</td>
+      <td>Friday, Nov 03 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>Project Plan, Communication Plan, Responsibility Assignment Matrix</td>
+      <td>Delivered on time</td>
+      <td>Friday, Nov 03 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>Weekly reports and any additional meeting notes</td>
+      <td>Delivered on time</td>
+      <td>Friday, Nov 03 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>Milestone Review</td>
+      <td>Delivered on time</td>
+      <td>Friday, Nov 03 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>Individual Contributions</td>
+      <td>Delivered on time</td>
+      <td>Friday, Nov 03 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>A pre-release version of software</td>
+      <td>Delivered on time</td>
+      <td>Friday, Nov 03 2023, 17:00 PM</td>
+    </tr>
+  </tbody>
+</table>
 
 <details>
-   <summary><h2>Evaluation of Deliverables & Their Impact on Project Plan</h2></summary>
+   <summary><h4>Evaluation of Deliverables & Their Impact on Project Plan</h4></summary>
 
 <h5>Software Requirements Specification: [Status: Completed and In Progress]</h5>
 We have revised our requirements twice during this milestone in alignment with our project plan's scope. As we proceed through the project plan's life cycle, further adjustments will become necessary to ensure we continue to meet our evolving project goals. So, the status of Software Requirements Specification is completed for this milestone but in progress until the customer is happy.
