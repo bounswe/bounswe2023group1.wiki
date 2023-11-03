@@ -17,7 +17,8 @@
 - Active communication with the backend team to determine user role assignment system and adjustment of navigations accordingly. ([Details](https://github.com/bounswe/bounswe2023group1/pull/322), [Details](https://github.com/bounswe/bounswe2023group1/issues/350))
 - Ongoing revisions and enhancements to optimize JWT-Based Authentication for secure login and queries. ([Details](https://github.com/bounswe/bounswe2023group1/pull/326), [Details](https://github.com/bounswe/bounswe2023group1/issues/300), [Details](https://github.com/bounswe/bounswe2023group1/issues/351))
 - Implementation of Sign-Up and Local Storage-Based Persistent Login to simplify user registration and enable secure, persistent login for enhanced usability and efficiency. ([Details](https://github.com/bounswe/bounswe2023group1/pull/330))
-- Prioritization of code review and testing for maintaining high-quality, consistent, and error-free code. This includes tracking and standardizing friends' codes and components for cohesive integration into the app's page layout. ([Details](https://github.com/bounswe/bounswe2023group1/pull/342), [Details](https://github.com/bounswe/bounswe2023group1/pull/340), [Details](https://github.com/bounswe/bounswe2023group1/pull/306), [Details](https://github.com/bounswe/bounswe2023group1/pull/342), [Details](https://github.com/bounswe/bounswe2023group1/pull/306), [Details](
+- Updating mockups for continuous web development [Details](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=542-696&mode=design&t=JWeKr1kNmiTeMGDo-0)
+- Prioritization of code review and testing for maintaining high-quality, consistent, and error-free code. This includes tracking and standardizing friends' codes and components for cohesive integration into the app's page layout. ([Details](https://github.com/bounswe/bounswe2023group1/pull/342), [Details](https://github.com/bounswe/bounswe2023group1/pull/340), [Details](https://github.com/bounswe/bounswe2023group1/pull/306), [Details](https://github.com/bounswe/bounswe2023group1/pull/342), [Details](https://github.com/bounswe/bounswe2023group1/pull/306)
 
 
 
@@ -31,6 +32,9 @@ _Issues:_ [261](https://github.com/bounswe/bounswe2023group1/issues/261)
 
 - Reading React documentation and practicing React and JavaScript skills.
 _Issues:_ [258](https://github.com/bounswe/bounswe2023group1/issues/258)
+
+- I have updated all the mockups to facilitate continuous web development and ensure alignment with the project's goals. This update plays a crucial role in maintaining consistency and clarity throughout the development process.
+_Issues:_ [271](https://github.com/bounswe/bounswe2023group1/issues/271)
 
 - Implemented SignIn and SignUp pages from scratch with navigation links for an enhanced user experience, including user-friendly form fields with validation and feedback mechanisms and a streamlined transition between pages. This implementation improves platform functionality and user experience.
 _Prs:_ [292](https://github.com/bounswe/bounswe2023group1/pull/292) | 
