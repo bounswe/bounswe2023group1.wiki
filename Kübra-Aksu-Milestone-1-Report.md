@@ -157,7 +157,7 @@ _Report:_ [Report v0.3](https://github.com/bounswe/bounswe2023group1/wiki/Requir
 _Issues:_ [363](https://github.com/bounswe/bounswe2023group1/issues/363)
 
 - To maintaining consistent and clear requirements, i have finalized the project's specifications to harmonize with our mockups. These refinements are intended to elevate the overall project quality and align it more closely with customers' expectations. 
-_Report:_ [v0.3.1](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1)
+_Report:_ [Report v0.3.1](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1)
 
 - Reported inconsistencies and confusion in mockup designs, particularly between the mobile and frontend teams. Emphasized the importance of clear design choices and alignment with functionality, resulting in ongoing discussions and team decisions to address these issues. 
 _Issues:_ [241](https://github.com/bounswe/bounswe2023group1/issues/241) |
