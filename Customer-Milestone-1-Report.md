@@ -239,8 +239,20 @@ Some team members took the initiative to document their work as well as the over
 <summary>
 <h2>Requirements Adressed In This Milestone</h2>
 </summary>
-<li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v1-%E2%80%90%E2%80%90-Req-Version-0.3">Report v0.3</a></li>
-<li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1">Report v0.3.1</a></li>
+
+<h3> Frontend </h3>
+<ul>
+<li>
+1.1.1. User Registration was fully implemented.
+</li>
+<li>
+1.2.7.1. The platform shall have a map interface was implemented generally. The work of adapting the page for 
+different users will be adressed in ML2.
+</li>
+</ul>
+<h3> Mobile </h3>
+
+<h3> Backend </h3>
 
 
 </details>
