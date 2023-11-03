@@ -272,8 +272,6 @@ different users will be adressed in ML2.
 </li>
 <li>
 1.1.2.2.2 Responder can create resources.
-</li>
-<li>
 </details>
 
 
