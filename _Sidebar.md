@@ -56,6 +56,27 @@
   </details>
 </details>
 
+<details>
+<summary>
+       <h4>Refactored Mockups</h4>
+</summary>
+<ul>
+        <li><a href="https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=542-696&mode=design&t=JWeKr1kNmiTeMGDo-0">Mockup Web</a></li>
+</ul>
+<ul>
+        <li><a href="https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=597-4381&mode=design&t=JWeKr1kNmiTeMGDo-0">Mockup Mobile</a></li>
+</ul>
+</details>
+
+<details>
+<summary>
+       <h4>Refactored UML Diagrams</h4>
+</summary>
+<ul>
+        <li>..</li>
+</ul>
+
+</details>
 
 <details>
   <summary>
