@@ -44,7 +44,7 @@
 ([Details](https://github.com/bounswe/bounswe2023group1/pull/330))
 - Updating mockups for continuous web development 
 [Details](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=542-696&mode=design&t=JWeKr1kNmiTeMGDo-0)
-- I had created a user case scenario for web development, which significantly contributed to our project. This user case scenario allowed us to create a more attractive and attention-grabbing presentation, providing a clear storyline that enhanced our communication and presentation skills.
+- Created a user case scenario for web development, which improved our presentation's appeal and provided a compelling storyline for effective communication.
 [Details](https://github.com/bounswe/bounswe2023group1/issues/299)
 [User Case Scenario Page](https://github.com/bounswe/bounswe2023group1/wiki/User-Case-Scenario-For-Web)
 - Prioritization of code review and testing for maintaining high-quality, consistent, and error-free code. This includes tracking and standardizing friends' codes and components for cohesive integration into the app's page layout.
