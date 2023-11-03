@@ -8,10 +8,8 @@
 
    [Group 1](https://github.com/bounswe/bounswe2023group1)
 * [Alperen Dağı](https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Dağı)
-* [Orkan Akısu](https://github.com/bounswe/bounswe2023group1/wiki/Orkan-Akısu)
 * ~~[Cem Sarpkaya](https://github.com/bounswe/bounswe2023group1/wiki/Cem-Sarpkaya)~~
 * [Çağrı Gülbeycan](https://github.com/bounswe/bounswe2023group1/wiki/Çağrı-Gülbeycan)
-* [Elif Tokluoğlu](https://github.com/bounswe/bounswe2023group1/wiki/Elif-Tokluoğlu)
 * [Furkan Bülbül](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül)
 * [Harun Reşid Ergen](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Reşid-Ergen)
 * [Ilgaz Er](https://github.com/bounswe/bounswe2023group1/wiki/Ilgaz-Er)
