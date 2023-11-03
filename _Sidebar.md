@@ -55,11 +55,11 @@
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements">Requirements latest version</a></li>
 </ul>
 <ul>
-        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v1-%E2%80%90%E2%80%90-Req-Version-0.3">Requirements v3.0 Report</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v1-%E2%80%90%E2%80%90-Req-Version-0.3">Requirements v0.3 Report</a></li>
 </ul>
 
 <ul>
-        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1">Requirements v3.1 Report</a></li>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1">Requirements v0.3.1 Report</a></li>
 </ul>
 
         
