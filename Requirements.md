@@ -90,11 +90,11 @@ After submitting a successful role request, users will have access to view and s
      - 1.1.2.1.1. Any user should be able to assume the role of a victim after providing the necessary information to the system.
      - 1.1.2.1.2. Victims shall be able to report their current situation and needs.
      - 1.1.2.1.3. Victims shall be able to view assistence locations on a map and as a list. (Help centers, soup kitchens etc.)
-     - 1.1.2.1.3. Victims shall be able to filter the assistence locations by type and distance.
-     - 1.1.2.1.3. Victims shall be able to view available resources on a map and as a list.
-     - 1.1.2.1.3. Victims shall be able to filter resources by name, category and distance.
-     - 1.1.2.1.4. Victim shall be notified when a relevant asistance location is nearby.
-     - 1.1.2.1.5. Victim shall be able to get directions to nearby asistance locations.
+     - 1.1.2.1.4. Victims shall be able to filter the assistence locations by type and distance.
+     - 1.1.2.1.5. Victims shall be able to view available resources on a map and as a list.
+     - 1.1.2.1.6. Victims shall be able to filter resources by name, category and distance.
+     - 1.1.2.1.7. Victim shall be notified when a relevant asistance location is nearby.
+     - 1.1.2.1.8. Victim shall be able to get directions to nearby asistance locations.
 
   - 1.1.2.2. Responder
     - 1.1.2.2.1. Any user wishing to become a responder must upload a valid identification document as a necessity for their role transition in the system.
