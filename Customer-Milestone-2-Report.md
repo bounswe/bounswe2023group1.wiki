@@ -568,21 +568,496 @@ Response:
 <h4>/profile/updateProfile</h4>
 <p>This endpoint is designed for users to update their profile. </p>
 
+Request Params:  
+<ul>
+<li>
+userId: "integer"
+</li>
+</ul>
 
+Request Body:
+{
+  "name": "string",
+  "surname": "string",
+  "birth_date": "2023-11-30",
+  "gender": "MALE",
+  "phoneNumber": "string",
+  "bloodType": "string",
+  "weight": 0,
+  "height": 0,
+  "state": "string",
+  "country": "string",
+  "emailConfirmed": true,
+  "privacyPolicyAccepted": true,
+  "city": "string"
+}
+
+</li>
+
+<li>
+<h4>/profile/getProfileInfo</h4>
+<p>This endpoint is designed for users to view their profile. </p>
+
+Request Params:  
+<ul>
+<li>
+userId: "integer"
+</li>
+</ul>
+
+Response:
+{
+  "name": "string",
+  "surname": "string",
+  "birth_date": "2023-11-30",
+  "gender": "MALE",
+  "phoneNumber": "string",
+  "bloodType": "string",
+  "weight": 0,
+  "height": 0,
+  "state": "string",
+  "country": "string",
+  "emailConfirmed": true,
+  "privacyPolicyAccepted": true,
+  "city": "string"
+}
+</li>
+</ul>
+
+---
+
+<h3>8. Need Endpoint</h3>
+<ul>
+<li>
+<h4>/need/updateNeed</h4>
+<p>This endpoint is designed for victims and facilitators to update needs. </p>
+
+Request Params:  
+<ul>
+<li>
+userId: "integer"
+</li>
+<li>
+needId: "integer"
+</li>
+</ul>
+
+Request Body:
+{
+  "description": "string",
+  "latitude": 0,
+  "longitude": 0,
+  "categoryTreeId": "string",
+  "quantity": 0
+}
+
+</li>
+
+<li>
+<h4>/need/updateNeed</h4>
+<p>This endpoint is designed for victims and facilitators to delete needs. </p>
+
+Request Params:  
+<ul>
+<li>
+userId: "integer"
+</li>
+<li>
+needId: "integer"
+</li>
+</ul>
+
+</li>
+
+<li>
+<h4>/need/createNeed</h4>
+<p>This endpoint is designed for victims to create needs. </p>
+
+Request Params:  
+<ul>
+<li>
+userId: "integer"
+</li>
+</ul>
+
+Request Body:
+{
+  "description": "string",
+  "latitude": 0,
+  "longitude": 0,
+  "categoryTreeId": "string",
+  "quantity": 0
+}
+
+</li>
+
+<li>
+<h4>/need/cancelNeed</h4>
+<p>This endpoint is designed for victims and facilitators to cancel needs. </p>
+
+Request Params:  
+<ul>
+<li>
+needId: "integer"
+</li>
+</ul>
+
+Request Body:
+{
+  "description": "string",
+  "latitude": 0,
+  "longitude": 0,
+  "categoryTreeId": "string",
+  "quantity": 0
+}
+
+</li>
+
+<li>
+<h4>/need/viewNeedsByUserId</h4>
+<p>This endpoint is designed for victims and facilitators to view needs by userId. </p>
+
+Request Params:  
+<ul>
+<li>
+userId: "integer"
+</li>
+</ul>
+
+Response:
+[
+  {
+    "id": 0,
+    "userId": 0,
+    "categoryTreeId": "string",
+    "description": "string",
+    "quantity": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "requestId": 0,
+    "status": "INVOLVED",
+    "createdDate": "2023-11-30T22:54:14.210Z"
+  }
+]
+
+</li>
+
+<li>
+<h4>/need/viewNeedsByFilter</h4>
+<p>This endpoint is designed for victims and facilitators to view needs with filtering by location, categoryTreeId, and/or userId. </p>
+
+Request Params:  
+<ul>
+<li>
+longitude1: "integer"
+</li>
+<li>
+latitude1: "integer"
+</li>
+<li>
+longitude2: "integer"
+</li>
+<li>
+latitude2: "integer"
+</li>
+<li>
+categoryTreeId: "string"
+</li>
+<li>
+userId: "integer"
+</li>
+</ul>
+
+Response:
+[
+  {
+    "id": 0,
+    "userId": 0,
+    "categoryTreeId": "string",
+    "description": "string",
+    "quantity": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "requestId": 0,
+    "status": "INVOLVED",
+    "createdDate": "2023-11-30T22:55:56.196Z"
+  }
+]
+
+</li>
+
+<li>
+<h4>/need/viewNeed</h4>
+<p>This endpoint is designed for victims and facilitators to view need by needId and userId. </p>
+
+Request Params:  
+<ul>
+<li>
+userId: "integer"
+</li>
+<li>
+needId: "integer"
+</li>
+</ul>
+
+Response:
+{
+  "id": 0,
+  "userId": 0,
+  "categoryTreeId": "string",
+  "description": "string",
+  "quantity": 0,
+  "latitude": 0,
+  "longitude": 0,
+  "requestId": 0,
+  "status": "INVOLVED",
+  "createdDate": "2023-11-30T22:58:33.226Z"
+}
+
+</li>
+
+<li>
+<h4>/need/viewAllNeeds</h4>
+<p>This endpoint is designed for victims and facilitators to view need all needs. </p>
+
+Response:
+[
+  {
+    "id": 0,
+    "userId": 0,
+    "categoryTreeId": "string",
+    "description": "string",
+    "quantity": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "requestId": 0,
+    "status": "INVOLVED",
+    "createdDate": "2023-11-30T23:00:21.821Z"
+  }
+]
+
+</li>
+
+<li>
+<h4>/need/filterByDistance</h4>
+<p>This endpoint is designed for victims and facilitators to view need by filtering distance. </p>
+
+Request Params:  
+<ul>
+<li>
+longitude: "integer"
+</li>
+<li>
+latitude: "integer"
+</li>
+<li>
+distance: "integer"
+</li>
+</ul>
+
+Response:
+[
+  {
+    "id": 0,
+    "userId": 0,
+    "categoryTreeId": "string",
+    "description": "string",
+    "quantity": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "requestId": 0,
+    "status": "INVOLVED",
+    "createdDate": "2023-11-30T23:00:57.950Z"
+  }
+]
+
+</li>
+</ul>
+
+---
+
+<h3>9. Action Endpoint</h3>
+<ul>
+<li>
+<h4>/action/createAction</h4>
+<p>This endpoint is designed for coordinators to create actions for the tasks they created. </p>
+
+Request Body:
+{
+  "taskId": 0,
+  "verifierId": 0,
+  "description": "string",
+  "startLatitude": 0,
+  "startLongitude": 0,
+  "endLatitude": 0,
+  "endLongitude": 0,
+  "dueDate": "2023-11-30T23:03:40.722Z",
+  "completed": true
+}
+
+</li>
+
+<li>
+<h4>/action/viewActions</h4>
+<p>This endpoint is designed for coordinators and responders to view actions for the tasks. </p>
+
+Request Params:  
+<ul>
+<li>
+taskId: "integer"
+</li>
+</ul>
+
+Response:
+[
+  {
+    "id": 0,
+    "taskId": 0,
+    "verifierId": 0,
+    "description": "string",
+    "startLatitude": 0,
+    "startLongitude": 0,
+    "endLatitude": 0,
+    "endLongitude": 0,
+    "dueDate": "2023-11-30T23:19:15.745Z",
+    "createdDate": "2023-11-30T23:19:15.745Z",
+    "completed": true
+  }
+]
+
+</li>
+</ul>
+
+---
+
+<h3>10. Notification Endpoint</h3>
+<ul>
+<li>
+<h4>/notification/viewNotificationById</h4>
+<p>This endpoint is designed for users to view their notifications by id. </p>
+
+Request Params:  
+<ul>
+<li>
+notificationId: "integer"
+</li>
+<li>
+userId: "integer"
+</li>
+</ul>
+
+Response:
+{
+  "id": 0,
+  "createdAt": "2023-11-30T23:22:12.471Z",
+  "modifiedAt": "2023-11-30T23:22:12.471Z",
+  "userId": 1,
+  "title": "string",
+  "body": "string",
+  "relatedEntityId": 0,
+  "notificationType": "REQUEST",
+  "read": true
+}
+
+</li>
+
+<li>
+<h4>/notification/viewAllNotifications</h4>
+<p>This endpoint is designed for users to view all of their notifications by userId. </p>
+
+Request Params:  
+<ul>
+<li>
+userId: "integer"
+</li>
+</ul>
+
+Response:
+[
+{
+  "id": 0,
+  "createdAt": "2023-11-30T23:22:12.471Z",
+  "modifiedAt": "2023-11-30T23:22:12.471Z",
+  "userId": 1,
+  "title": "string",
+  "body": "string",
+  "relatedEntityId": 0,
+  "notificationType": "REQUEST",
+  "read": true
+}
+]
+
+</li>
+</ul>
+
+---
+
+<h3>11. Category Tree Node Endpoint</h3>
+<ul>
+<li>
+<h4>/categorytreenode/getSubCategoryByName</h4>
+<p>This endpoint is designed to provide users sub categories of a parent category. </p>
+
+Request Params:  
+<ul>
+<li>
+name: "string"
+</li>
+</ul>
+
+Response:
+[
+  {
+    "id": 0,
+    "data": "string",
+    "parent": "string",
+    "children": [
+      "string"
+    ]
+  }
+]
+
+</li>
+<li>
+<h4>/categorytreenode/getMainCategories</h4>
+<p>This endpoint is designed to provide users main categories of the tree. </p>
+
+Response:
+[
+  {
+    "id": 0,
+    "data": "string",
+    "parent": "string",
+    "children": [
+      "string"
+    ]
+  }
+]
+
+</li>
+
+<li>
+<h4>/categorytreenode/getCategoryTree</h4>
+<p>This endpoint is designed to provide return the whole category tree. </p>
+</li>
+
+</ul>
 
    </details>
-
-
 
    <details>
       <summary><h2>The link to the API.</h2></summary>
 
-   </details>
-
-   <details>
-      <summary><h2>Example API Calls.</h2></summary>
-
+[Swagger API Documentation](https://api.resq.org.tr/resq/api/v1/swagger-ui/index.html)     
+  
    </details>
 
    </blockquote>
+</details>
+
+<details>
+   <summary><h2>Generated Unit Test Reports for Backend</h2></summary>
+
+![backendtestreport](https://github.com/bounswe/bounswe2023group1/assets/42305974/49f1a0d3-9e4a-42e5-a0e2-460fdc3063d4)
+
 </details>
