@@ -231,7 +231,26 @@
 
 ### As Reviewer
 
-- PR Title ([#PR Number](PR link)) - Brief description of the PR.
+1. **Implement category trees and integrate with backend for map page. Add victim page with quick add need**
+   - [PR_493](https://github.com/bounswe/bounswe2023group1/pull/493)
+
+2. **Remove bad testing data**
+   - [PR_475](https://github.com/bounswe/bounswe2023group1/pull/475)
+
+3. **Feature/frontend add filtering by amount, creation date and map area coordinates**
+   - [PR_469](https://github.com/bounswe/bounswe2023group1/pull/469)
+
+4. **Migrated to HTTPS**
+   - [PR_457](https://github.com/bounswe/bounswe2023group1/pull/457)
+
+5. **Feature/frontend notifications page**
+   - [PR_428](https://github.com/bounswe/bounswe2023group1/pull/428)
+
+6. **Migrate API endpoints to api.resq.org.tr**
+   - [PR_342](https://github.com/bounswe/bounswe2023group1/pull/342)
+
+7. **Feature/frontend add list and filtering**
+   - [PR_461](https://github.com/bounswe/bounswe2023group1/pull/461)
 
 ## Additional Information
 
