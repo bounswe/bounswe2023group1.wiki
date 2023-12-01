@@ -92,7 +92,9 @@
 27. **Write test plan for ML2 Report**  
     - Description of what was done in this issue.
 [issue_523](https://github.com/bounswe/bounswe2023group1/issues/523)
-28. 
+28. **Comprehensive Technical Assessment of Project Management Tools and Methodologies**  
+    - Description of what was done in this issue.
+[issue_530](https://github.com/bounswe/bounswe2023group1/issues/530)
 
 ## Management-related Significant Issues
 
