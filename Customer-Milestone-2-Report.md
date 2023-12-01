@@ -149,14 +149,15 @@ After a user's request for a new role is approved, the system shall dynamically 
      - Users shall have at least one of the roles below:
 
   - 1.1.2.1. Victim
-     - 1.1.2.1.1. Any user should be able to assume the role of a victim after providing the necessary information to the system. [COMPLETED]
-     - 1.1.2.1.2. Victims shall be able to report their current situation and needs. [COMPLETED]
+     - 1.1.2.1.1. Any user should be able to      - 1.1.2.1.8. Victim shall be able to get directions to nearby assistence locations. [IN PROGRESS]
+assume the role of a victim after providing the necessary information to the system. [COMPLETED]
+     - 1.1.2.1.2. Victims shall be able to report their current situation and needs. [IN_PROGRESS]
      - 1.1.2.1.3. Victims shall be able to view assistence locations on a map and as a list. (Help centers, soup kitchens etc.) [IN PROGRESS]
-     - 1.1.2.1.4. Victims shall be able to filter the assistence locations by type and distance. [IN PROGRESS]
-     - 1.1.2.1.5. Victims shall be able to view available resources on a map and as a list. [COMPLETED]
+     - 1.1.2.1.4. Victims shall be able to filter the assistance locations by type and distance. [IN PROGRESS]
+     - 1.1.2.1.5. Victims shall be able to view available resources on a map and as a list. [IN_PROGRESS]
      - 1.1.2.1.6. Victims shall be able to filter resources by name, category and distance. [COMPLETED]
-     - 1.1.2.1.7. Victim shall be notified when a relevant asistance location is nearby. [IN PROGRESS]
-     - 1.1.2.1.8. Victim shall be able to get directions to nearby asistance locations. [IN PROGRESS]
+     - 1.1.2.1.7. Victim shall be notified when a relevant assistence location is nearby. [IN PROGRESS]
+     - 1.1.2.1.8. Victim shall be able to get directions to nearby assistence locations. [IN PROGRESS]
 
   - 1.1.2.2. Responder
     - 1.1.2.2.1. Any user wishing to become a responder must upload a valid identification document as a necessity for their role transition in the system. [IN PROGRESS]
@@ -213,7 +214,7 @@ After a user's request for a new role is approved, the system shall dynamically 
 - 1.1.3. Location Services
     - Users shall be able to view the map and share their current location information on the map. [COMPLETED]
 - 1.1.4. Information Filtering
-    - Users shall be able to search and filter information provided by facilitators. [COMPLETED]
+    - Users shall be able to search and filter information provided by facilitators. [IN PROGRESS]
 - 1.1.5. Disaster Reporting
     - Users shall be able to add and view warnings about the current disaster to the map. [IN PROGRESS]
 
@@ -222,7 +223,7 @@ After a user's request for a new role is approved, the system shall dynamically 
 - Disaster Requirements
 
 - 1.2.1. Multi-hazard support
-   - 1.2.1.1. The system shall provide multi-hazard support. The system shall support various types of disasters and emergencies, including natural disasters (e.g. earthquakes, floods, hurricanes), man-made disasters (e.g. explosions, fires, terrorist attacks), and public health emergencies (e.g. pandemics, epidemics). The system must be flexible enough to accommodate different needs and response strategies based on the disaster type. [IN PROGRESS]
+   - 1.2.1.1. The system shall provide multi-hazard support. The system shall support various types of disasters and emergencies, including natural disasters (e.g. earthquakes, floods, hurricanes), man-made disasters (e.g. explosions, fires, terrorist attacks), and public health emergencies (e.g. pandemics, epidemics). The system must be flexible enough to accommodate different needs and response strategies based on the disaster type. [NOT_STARTED]
 
 - 1.2.2. Multilingual Support
     - 1.2.2.1. The platform must support multiple languages to cater to a diverse user base. [NOT STARTED]
@@ -1387,10 +1388,10 @@ After careful consideration, we have decided not to implement unit testing for o
 <details>
     <summary><h2>Annotation Plan and Progress</h2></summary>
 
-    
+    <p>
         The feature of the ResQ app that will be implemented using annotations is designating points on the map as warnings, 
         or useful places. This is reflected in requirement 1.1.5 as well as 1.2.7.1. As of Milestone 2, displaying points and
-        information about them is currently implemented in the frontend, and this UI element was demonstrated in the demo 
+        information about them is currently implemented in the frontend, and this UI element was demopnstrated in the demo 
         using mock data. In the mobile application, work is in progress for implementing the same feature. The integration of 
         these with an annotation server, as well as the UI for adding points, was planned for Milestone 3. To comply with the 
         W3C specifications, the annotations will be stored in a separate database and server. A backend that responds to HTTP 
@@ -1398,7 +1399,7 @@ After careful consideration, we have decided not to implement unit testing for o
         app and the frontend will consume this API to retrieve annotations. The annotations will contain a link to the JSON 
         content of the tag retrieved from the backend, as well as a Fragment Selector in the target field  signifying the map 
         coordinates of the annotation.
-    
+    </p>
 
 </details>
 
