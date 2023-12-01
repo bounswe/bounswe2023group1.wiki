@@ -1222,3 +1222,12 @@ Response:
 ![backendtestreport](https://github.com/bounswe/bounswe2023group1/assets/42305974/49f1a0d3-9e4a-42e5-a0e2-460fdc3063d4)
 
 </details>
+
+<details>
+<summary>
+<h2>Individual Contributions</h2>
+</summary>
+
+Muhammet Ali Topcu - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu's-Individual-Contribution-Report-2)  
+
+</details>
