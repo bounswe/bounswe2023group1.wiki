@@ -3,6 +3,37 @@
 
 ***
 
+## Project Overview and Project Status for Milestone 2: Disaster Response Group Project
+
+### Project Overview
+In the second milestone of our disaster response project, we focused on enhancing the functionalities of resource and request creation, and user account management. Our approach was grounded in realistic disaster response scenarios, ensuring that our platform's features are not only functional but also detailed and contextually relevant.
+
+### Project Status
+
+#### Detailed Request and Resource Creation
+- Implemented comprehensive steps for request and resource creation, tailored to capture specific disaster response needs.
+- Special attention to details such as the number of affected individuals, including babies and children, to address their unique needs and psychological impacts.
+
+#### Functional and Integrated Map Development
+- Developed a fully functional map feature with backend integration, making it a central component of our platform.
+- Created separate, specialized data tables for victims, responders, coordinators, and facilitators.
+
+#### Account Page Enhancement
+- Enhanced the account page to include vital health information like diseases and body weight, crucial in disaster scenarios.
+- Focused on detailed user profiles to tailor response efforts effectively.
+
+#### Collaboration and Continuous Improvement
+- Ongoing collaboration with stakeholders, with customer insights significantly influencing our development strategy.
+- Commitment to consistently responding to customer requests and revising requirements according to real-world needs.
+
+#### Reliability and User-Friendliness
+- Developing the software with a strong focus on reliability and user-friendliness, crucial for supporting responders in critical situations.
+
+Our progress in this milestone showcases our commitment to creating a responsive, detailed, and user-friendly platform for disaster response. We are continuously adapting and enhancing our features, guided by customer feedback and the evolving demands of disaster response scenarios.
+
+
+***
+
 <details>
    <summary><h2>Deliverables</h2></summary/>
 
