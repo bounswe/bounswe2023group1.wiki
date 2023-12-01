@@ -29,6 +29,11 @@
   - Adding date created field to actions, requests and resources.  
    _Issues:_ [#470](https://github.com/bounswe/bounswe2023group1/issues/70)
 
+- **Management-related significant issues:**
+  - Writing the feedback and reflection to customer milestone 2 demo presentation. Additionally, wrote the planning for the testing on the backend side.  
+   _Issues:_ [#517](https://github.com/bounswe/bounswe2023group1/issues/517). [#523](https://github.com/bounswe/bounswe2023group1/issues/523)
+
+
 
 - **Pull Requests:**
   - Pull request for Enhancement on Need API.  
