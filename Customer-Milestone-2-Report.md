@@ -1369,16 +1369,12 @@ Despite our adherence to customer requirements, the final presentation indicated
 #### Decision Against Implementing Unit Testing
 After careful consideration, we have decided not to implement unit testing for our frontend development. We found that our combination of integration tests and thorough manual testing processes is sufficient and efficient for our current needs. This decision aligns with our goal to streamline our testing strategy while still maintaining high standards of quality and functionality in our application.
 
-### Backend
 
 ### Mobile
 
-</details>
+### Backend
 
-***
-
-<details>
-   <summary><h2>Generated Unit Test Reports for Backend</h2></summary>
+#### Generated Unit Test Reports for Backend
 
 ![backendtestreport](https://github.com/bounswe/bounswe2023group1/assets/42305974/49f1a0d3-9e4a-42e5-a0e2-460fdc3063d4)
 
