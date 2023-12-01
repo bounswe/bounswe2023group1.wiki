@@ -34,6 +34,7 @@ Code-related significant issues:
 Management-related significant issues:
 
 -   [#526](https://github.com/bounswe/bounswe2023group1/issues/526) - Worked on editing project documents.
+-   [#534](https://github.com/bounswe/bounswe2023group1/issues/534) - Manual testing process for mobile.
 
 Pull requests:
 
