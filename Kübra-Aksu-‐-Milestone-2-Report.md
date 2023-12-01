@@ -7,7 +7,18 @@
 
 ## Responsibilities
 
-(List the general responsibilities here)
+My primary responsibilities included overseeing the strategic planning and development of frontend features to align with Milestone 2 requirements, focusing on enhancing user experience and functionality and also facilitating coordination between other teams. I took the lead to the meet requirements for the frontend as it can seen in my PRs with the mentions and understanding of the requirements.
+I have written most of the pages and components that was presented at presentation since I write code continuously as you can see from lab-reports and the frequency of my PRs. While I was doing that, I have always followed the customer meeting and customer requests. Following those, I have updated our frontend development and reassured my teammates to be aware of it. Also I have contributed to the facilitation of communication between the customer and the different teams of ResQ. This involved improving the Account Page for victim personalization, customizing the Map feature with advanced search and filtering capabilities, streamlining the victim request creation workflow and responder resource creation workflow completely. 
+
+My involvement was crucial in integrating Google Reverse Geocoding, significantly enhancing the user-friendliness of our location displays. This integration was a strategic response to customer feedback aimed at improving the usability of our data tables. I was instrumental in developing and refining workflows that streamlined the process for responders creating resources and victims making requests, thereby managing list views effectively across various user roles. This initiative was key to ensuring a seamless and efficient frontend development experience.
+
+In addition to these contributions, I created a sophisticated annotation logic, a feature that our customers highly value and is necessary for users, particularly victims, to easily understand and utilize facilities. Recognizing the importance of accurate and user-friendly geolocation information, I dedicated considerable effort to refining our geocoding capabilities. This focus on detail and user-centric design in geocoding and annotation has been a critical aspect of my work, reflecting my commitment to enhancing the overall user experience and functionality of our application.
+
+In my role, I consistently monitored and revised the project requirements, guiding the implementation of our code accordingly. This iterative process of requirement revision was crucial, especially when changes were necessary to align with evolving project objectives. My leadership in this area ensured that our development efforts remained closely tied to the updated requirements, effectively steering the project in the right direction as needs evolved.
+
+Also, as in every milestone report of ours, I took great responsibility to prepare our report and evaluating our progress, methodologies, and many other deliverables requested.
+
+For our project presentation, I focused heavily on creating a detailed user scenario that mirrored our development, aiming to gather comprehensive feedback. Additionally, I was instrumental in preparing and delivering the presentation, playing a significant role in its overall execution and success.
 
 ## Main Contributions
 
@@ -249,4 +260,8 @@
 
 ## Additional Information
 
-(Any other relevant information that doesn't fit into the above categories)
+In my active engagement with the project, as evidenced by the frequency and content of my pull requests (PRs) and issues, my continuous and diligent work is apparent. The project insights, which transparently reflect each team member's contributions, further corroborate my consistent effort and dedication. I firmly believe that meaningful project development cannot be relegated to the final week alone, and my sustained contributions throughout the project's lifecycle have been vital.
+
+Throughout the project, I consistently encountered the challenge of my pull requests (PRs) going unreviewed, often compelling me to proceed with self-merging due to sporadic engagement from my colleagues. This pattern of intermittent collaboration, particularly evident in the project's final week, occasionally resulted in unilateral decisions or modifications to the established features and code by other team members. In the crucial concluding days, despite my proactive efforts to secure reviews through calls and messages and the saying of the reviewing and helping to solve the problem, the feedback was opposite, I received ultimately led to the reversal of my contributions and not helping any at all.  This development was not only professionally challenging but also deeply disheartening, as it significantly undermined the essence of collective effort and teamwork, which are imperative for the success of any collaborative project.
+
+I initially developed a map table with list view and diverse filtering options, tailored for victim use. However, I later adapted this data table to suit all user roles, incorporating advanced features like filtering and exporting. Post a customer meeting where our data table received positive feedback, my teammate Ilgaz and I decided to repurpose it for facilitators and coordinators, while creating a new, more detailed table for victims, akin to Google Maps. Consequently, my earlier pull requests and issues, originally labeled for victims and responders, now cater to coordinators and facilitators. This strategic shift significantly influenced our project's planning direction. And since we did not have any other customer meeting after this change, I look forward to it!
