@@ -1413,5 +1413,6 @@ After careful consideration, we have decided not to implement unit testing for o
 Muhammet Ali Topcu - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu's-Individual-Contribution-Report-2)  
 Harun Reşid Ergen - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Re%C5%9Fid-Ergen's-ML2-Individual-Contribution-Report)  
 Alperen Dağı - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Da%C4%9F%C4%B1-CMPE-451-Milestone-2-Individual-Contribution-Report)  
-Furkan Bülbül - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül-Cmpe451-Milestone-2-Individual-Contribution-Report)      
+Furkan Bülbül - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül-Cmpe451-Milestone-2-Individual-Contribution-Report)    
+Huseyin Turker Erdem - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Huseyin-Turker-Erdem-%E2%80%90-Milestone-2-Individual-Contribution-Report)  
 </details>
