@@ -12,94 +12,94 @@
 ## Main Contributions
 
 1. **Frontend Milestone 2 Requirements Considerations- Future Plans**  
-   - Description of what was done in this issue.
+   - This issue focuses on strategizing and planning for the future development of the frontend, aligning with the requirements set for Milestone 2.
 [issue_366](https://github.com/bounswe/bounswe2023group1/issues/366)
 2. **Account Page Improvement for Victim Consideration**  
-   - Description of what was done in this issue.
+   - This issue focuses on adding weight and height input fields to improve support and personalization for victims with specific clothing needs.
 [issue_375](https://github.com/bounswe/bounswe2023group1/issues/375)
 3. **Map - Data Table Component Customized for Search and Filter**  
-   - Description of what was done in this issue.
+   - Enhancing the map search and filtering experience by developing a data table component that displays key information such as name, type, quantity, and location.
 [issue_378](https://github.com/bounswe/bounswe2023group1/issues/378)
 4. **Enhancement: Victim Request Creation Workflow**  
-   - Description of what was done in this issue.
+   - Streamlining the process for creating victim requests with key details like type, status, and urgency for improved efficiency and user-friendliness.
 [issue_380](https://github.com/bounswe/bounswe2023group1/issues/380)
 5. **Added Google Reverse Geocoding for Displaying Locations in Human Readable Format**  
-   - Description of what was done in this issue.
+   - Enhancing location data display in human-readable form for resources and requests using Google Reverse Geocoding.
 [issue_388](https://github.com/bounswe/bounswe2023group1/issues/388)
 6. **Data Table Revision After Customer Meeting and With Respect to User-Friendliness**  
-   - Description of what was done in this issue.
+   - Enhanced user control over data table display with customizable row count per page.
 [issue_418](https://github.com/bounswe/bounswe2023group1/issues/418)
 7. **Implementation of Responder Resource Creation Workflow**  
-   - Description of what was done in this issue.
+   - Improved the request creation process post-customer feedback, featuring an enhanced UI for better usability, new features like recurrent requests and custom fields, along with improved validation and error handling. Aimed at efficiency, user-friendliness, and accommodating diverse needs.
 [issue_421](https://github.com/bounswe/bounswe2023group1/issues/421)
 8. **Implementation of Responder Resource Creation Workflow**  
-   - Description of what was done in this issue.
+   - Developing a user-friendly and efficient workflow for responders to create and manage resources, with a focus on intuitive design and detailed resource management.
 [issue_422](https://github.com/bounswe/bounswe2023group1/issues/422)
 9. **Moved List View From Victims & Responders to Coordinators & Facilitators**  
-   - Description of what was done in this issue.
+   - Streamlining list views for coordinators with a condensed, exportable format, and enhancing detail and proximity focus for victims and responders.
 [issue_458](https://github.com/bounswe/bounswe2023group1/issues/458)
 10. **User Scenario for Customer Meeting is Necessary**  
-    - Description of what was done in this issue.
+    - User Scenario for customer meeting is necessary to get feedback so with this consideration I have created a detailed user sceanrio which aligns with our development and uses functionalities implemented. 
 [issue_503](https://github.com/bounswe/bounswe2023group1/issues/503)
 11. **Create Release and Tag for Milestone 2**  
-    - Description of what was done in this issue.
+    - I have created a new release with considering and covering all covered requirements at the scope of this milestone.
 [issue_506](https://github.com/bounswe/bounswe2023group1/issues/506)
 12. **Implement Enhanced Country Selection with Phone Codes on Account Page**  
-    - Description of what was done in this issue.
+    - Implemented telephone code selection to ensure accuracy and effective communication with users worldwide, recognizing the importance of precise contact details in a global context.
 [issue_507](https://github.com/bounswe/bounswe2023group1/issues/507)
 13. **Enhancement of Request Creation with Focus on Recurrent and Specific Needs**  
-    - description of what was done in this issue.
+    - Revamped for precise aid allocation, considering population-based quantification and dietary preferences.
 [issue_508](https://github.com/bounswe/bounswe2023group1/issues/508)
 14. **Integration of Google Reverse Geocoding for Human-Friendly Location Names**  
-    - Description of what was done in this issue.
+    - Implemented Google Reverse Geocoding to simplify location data presentation, improving user experience by automatically converting coordinates into place names.
 [issue_509](https://github.com/bounswe/bounswe2023group1/issues/509)
 15. **Integration of Advanced Filtering in Resource Data Table**  
-    - Description of what was done in this issue.
+    - Enhanced the resource data table with advanced filtering features for improved data management.
 [issue_510](https://github.com/bounswe/bounswe2023group1/issues/510)
 16. **Frontend Login and SignUp Process with Backend-Driven Feedback**  
-    - Description of what was done in this issue.
+    - Improved frontend login and signup processes with real-time backend feedback for a smoother user experience.
 [issue_511](https://github.com/bounswe/bounswe2023group1/issues/511)
 17. **Enhancement of Request Creation Process with Multi-Step Interface for Victims**  
-    - Description of what was done in this issue.
+    - Improved request creation with a multi-step interface for capturing multiple individuals' needs, recurring essentials, child-focused requirements, and health conditions.
 [issue_512](https://github.com/bounswe/bounswe2023group1/issues/512)
 18. **Enhance Aid Distribution with New 'Request Review & Summary' Page**  
-    - Description of what was done in this issue.
+    - Streamlined distribution with a 'Request Review & Summary' page for dynamic display, clear formatting, and comprehensive review of aid requests, ensuring accuracy and thoroughness.
 [issue_513](https://github.com/bounswe/bounswe2023group1/issues/513)
 19. **Resource Creation is Implemented with Respect to Requirements**  
-    - Description of what was done in this issue.
+    - Enabled responders to create resources with location, quantity, type, and category information, addressing resource management needs, including digitization and categorization.
 [issue_514](https://github.com/bounswe/bounswe2023group1/issues/514)
 20. **Annotation Logic for Date and Geographical Data and Additional Metadata**  
-    - Description of what was done in this issue.
+    - Created annotation logic for our map interface, enhancing readability, contextual data integration, expanded metadata display, and interactivity, resulting in a significantly improved user experience.
 [issue_515](https://github.com/bounswe/bounswe2023group1/issues/515)
 21. **Write our progress for our requirements for ML2 Report**  
-    - Description of what was done in this issue.
+    - I have evaluated and concluded our progress with respect to requirements.
 [issue_520](https://github.com/bounswe/bounswe2023group1/issues/520)
 22. **Write test plan for ML2 Report**  
-    - Description of what was done in this issue.
+    - I have added my test plan as a link to my issue which i have explained our frontend test plan in detail, also i filled the necessary part in project plan according to that. 
 [issue_523](https://github.com/bounswe/bounswe2023group1/issues/523)
 23. **Comprehensive Review and Documentation of Frontend Development Processes**  
-    - Description of what was done in this issue.
+    - This issue shows a summary of my detailed documentation to capture our frontend development cycle, including requirement validation, technical integration, customized testing, feedback integration, alignment with customer direction, and our rationale for not implementing unit testing, serving as a guide for maintaining high standards in our frontend development.
 [issue_527](https://github.com/bounswe/bounswe2023group1/issues/527)
 24. **Creation and Review of Release Documentation with Milestone Requirements - alpha 0.2.0**  
-    - Description of what was done in this issue.
+    - I have created our last release with revisiting requirements and indicating them at release body.
 [issue_528](https://github.com/bounswe/bounswe2023group1/issues/528)
-25. **Create Evaluation of Project Deliverables and Impact Analysis on Project Plan**  
-    - Description of what was done in this issue.
+25. **Create Evaluation of Project Deliverables and Impact Analysis on Project Plan.
+    - I have evaluated our status of deliverables with the consideration of the impact analysis of our project plan.
 [issue_529](https://github.com/bounswe/bounswe2023group1/issues/529)
 26. **Comprehensive Technical Assessment of Project Management Tools and Methodologies**  
-    - Description of what was done in this issue.
+    - I have evaluated our tools and methodologies with the consideration of the effectiveness of our project management.
 [issue_530](https://github.com/bounswe/bounswe2023group1/issues/530)
 27. **Requirement Progress Report**  
-    - Description of what was done in this issue.
+    - I have revised all requirement and stated their progress with the consideration of our current development stage.
 [issue_531](https://github.com/bounswe/bounswe2023group1/issues/531)
 28. **Requirements Revisio**  
-    - Description of what was done in this issue.
+    - While i was reviewing requirements for progress analysis, I also revised requirements with the consideration of our last customer meeting. 
 [issue_533](https://github.com/bounswe/bounswe2023group1/issues/533)
 29. **Create Individual Contribution Report for Milestone 2**  
-    - Description of what was done in this issue.
+    - I have created my personal report which shows my responsibilities and contributions.
 [issue_535](https://github.com/bounswe/bounswe2023group1/issues/535)
 30. **Development of New User Scenario for Upcoming Presentation**  
-    - Description of what was done in this issue.
+    - I have created a user scenario for our presentation with considering our development. 
 [issue_536](https://github.com/bounswe/bounswe2023group1/issues/536)
 
 ## Code-related Significant Issues:
