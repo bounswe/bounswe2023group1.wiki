@@ -140,8 +140,10 @@ The pre-release version of the software has been finalized and presented to stak
     - 1.1.1.2. Registration Confirmation and Login: After successful registration, users shall receive a notification confirming the approval of their registration, indicating that the registration process is successful.
 Users will be automatically redirected to the login page after registration. [COMPLETED]
     - 1.1.1.3. Convenient Sign-In: At the login page, users have the option to save their login information for a convenient sign-in process in subsequent visits, eliminating the need to re-enter their credentials.
-    - 1.1.1.4. Role Selection: Upon logging in, users must choose their role to proceed. Initially, users will only see the "victim" role.
-After submitting a successful role request, users will have access to view and select from their approved roles on the user role selection page after signing in. [COMPLETED]
+    - 1.1.1.4. Role Request and Emergent Functionalities:
+Upon logging in, users are initially assigned the "victim" role. After login, users can request new roles, each with its own verification methods. When a user's request for a new role is approved, they will gain access to emergent functionalities associated with that role. These emergent functionalities will include changes to the navbar and page view, with related buttons and options specific to the approved role.[IN_PROGRESS]
+    - 1.1.1.5. Emergent Roles
+After a user's request for a new role is approved, the system shall dynamically adjust the navigation bar (navbar) and page view to reflect the functionalities and options related to the approved role. This shall include displaying role-specific buttons and options that are relevant to the newly assigned role. [IN_PROGRESS]
 
 - 1.1.2. User Roles
      - Users shall have at least one of the roles below:
