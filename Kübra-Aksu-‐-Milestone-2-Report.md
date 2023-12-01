@@ -98,6 +98,9 @@
 29. **Create Individual Contribution Report for Milestone 2**  
     - Description of what was done in this issue.
 [issue_535](https://github.com/bounswe/bounswe2023group1/issues/535)
+30. **Development of New User Scenario for Upcoming Presentation**  
+    - Description of what was done in this issue.
+[issue_536](https://github.com/bounswe/bounswe2023group1/issues/536)
 
 ## Code-related Significant Issues:
 
@@ -139,8 +142,45 @@
 [issue_515](https://github.com/bounswe/bounswe2023group1/issues/515)
 
 ## Management-related Significant Issues
-
-- Description of any management-related issues faced and how they were addressed.
+1. **Frontend Milestone 2 Requirements Considerations- Future Plans**  
+   - Description of what was done in this issue.
+[issue_366](https://github.com/bounswe/bounswe2023group1/issues/366)
+2. **User Scenario for Customer Meeting is Necessary**  
+    - Description of what was done in this issue.
+[issue_503](https://github.com/bounswe/bounswe2023group1/issues/503)
+3. **Create Release and Tag for Milestone 2**  
+    - Description of what was done in this issue.
+[issue_506](https://github.com/bounswe/bounswe2023group1/issues/506)
+3. **Write our progress for our requirements for ML2 Report**  
+    - Description of what was done in this issue.
+[issue_520](https://github.com/bounswe/bounswe2023group1/issues/520)
+4. **Write test plan for ML2 Report**  
+    - Description of what was done in this issue.
+[issue_523](https://github.com/bounswe/bounswe2023group1/issues/523)
+5. **Comprehensive Review and Documentation of Frontend Development Processes**  
+    - Description of what was done in this issue.
+[issue_527](https://github.com/bounswe/bounswe2023group1/issues/527)
+6. **Creation and Review of Release Documentation with Milestone Requirements - alpha 0.2.0**  
+    - Description of what was done in this issue.
+[issue_528](https://github.com/bounswe/bounswe2023group1/issues/528)
+7. **Create Evaluation of Project Deliverables and Impact Analysis on Project Plan**  
+    - Description of what was done in this issue.
+[issue_529](https://github.com/bounswe/bounswe2023group1/issues/529)
+8. **Comprehensive Technical Assessment of Project Management Tools and Methodologies**  
+    - Description of what was done in this issue.
+[issue_530](https://github.com/bounswe/bounswe2023group1/issues/530)
+9. **Requirement Progress Report**  
+    - Description of what was done in this issue.
+[issue_531](https://github.com/bounswe/bounswe2023group1/issues/531)
+10. **Requirements Revisio**  
+    - Description of what was done in this issue.
+[issue_533](https://github.com/bounswe/bounswe2023group1/issues/533)
+11. **Create Individual Contribution Report for Milestone 2**  
+    - Description of what was done in this issue.
+[issue_535](https://github.com/bounswe/bounswe2023group1/issues/535)
+12. **Development of New User Scenario for Upcoming Presentation**  
+    - Description of what was done in this issue.
+[issue_536](https://github.com/bounswe/bounswe2023group1/issues/536)
 
 ## Pull Requests
 
