@@ -3,7 +3,7 @@
 
 ***
 
-details>
+<details>
    <summary><h2>Project Overview and Project Status for Milestone 2:</h2></summary/>
 
 
