@@ -76,12 +76,15 @@ Boğaziçi University - CMPE 352 Fundamentals of Software Engineering - Spring 2
 ### 1.1. User Requirements
 
 - 1.1.1. User Registration
-    - 1.1.1.1. User Account Creation: Users shall be able to create an account on the system. In emergency situations, account creation is not mandatory, and unregistered users are, by default, assigned the "victim" role for immediate access to essential features without mandatory account creation.
+    - 1.1.1.1. User Account Creation: Users shall be able to create an account on the system. Users are, by default, assigned the "victim" role.
     - 1.1.1.2. Registration Confirmation and Login: After successful registration, users shall receive a notification confirming the approval of their registration, indicating that the registration process is successful.
 Users will be automatically redirected to the login page after registration.
     - 1.1.1.3. Convenient Sign-In: At the login page, users have the option to save their login information for a convenient sign-in process in subsequent visits, eliminating the need to re-enter their credentials.
-    - 1.1.1.4. Role Selection: Upon logging in, users must choose their role to proceed. Initially, users will only see the "victim" role.
-After submitting a successful role request, users will have access to view and select from their approved roles on the user role selection page after signing in.
+       - 1.1.1.4. Role Request and Emergent Functionalities:
+Upon logging in, users are initially assigned the "victim" role. After login, users can request new roles, each with its own verification methods. When a user's request for a new role is approved, they will gain access to emergent functionalities associated with that role. These emergent functionalities will include changes to the navbar and page view, with related buttons and options specific to the approved role.
+    - 1.1.1.5. Emergent Roles
+After a user's request for a new role is approved, the system shall dynamically adjust the navigation bar (navbar) and page view to reflect the functionalities and options related to the approved role. This shall include displaying role-specific buttons and options that are relevant to the newly assigned role. 
+
 
 - 1.1.2. User Roles
      - Users shall have at least one of the roles below:
@@ -93,8 +96,8 @@ After submitting a successful role request, users will have access to view and s
      - 1.1.2.1.4. Victims shall be able to filter the assistence locations by type and distance.
      - 1.1.2.1.5. Victims shall be able to view available resources on a map and as a list.
      - 1.1.2.1.6. Victims shall be able to filter resources by name, category and distance.
-     - 1.1.2.1.7. Victim shall be notified when a relevant asistance location is nearby.
-     - 1.1.2.1.8. Victim shall be able to get directions to nearby asistance locations.
+     - 1.1.2.1.7. Victim shall be notified when a relevant assistence location is nearby.
+     - 1.1.2.1.8. Victim shall be able to get directions to nearby assistence locations.
 
   - 1.1.2.2. Responder
     - 1.1.2.2.1. Any user wishing to become a responder must upload a valid identification document as a necessity for their role transition in the system.
@@ -220,7 +223,8 @@ After submitting a successful role request, users will have access to view and s
 ### 2.1. Security and Privacy
 
 - 2.1.1. Data protection regulations
-  - 2.1.1.1. The platform shall prioritize and fully comply with applicable data protection regulations, including but not limited to the General Data Protection Regulation (GDPR) in Europe and the KVKK (Kişisel Verilerin Korunması Kanunu) in Turkey, to ensure the lawful and ethical handling of user data.
+  - 2.1.1.1. Data Protection Compliance:
+The platform shall fully comply with relevant data protection regulations, such as GDPR in Europe and KVKK in Turkey, to ensure lawful and ethical handling of user data. 
 
 - 2.1.2. Personal information protection and confidentiality
-  - 2.1.2.1. The platform shall implement robust measures to safeguard the personal information and contact details of individuals affected by disasters, ensuring their privacy and confidentiality are maintained at all times. This includes encryption, access controls, and secure data storage practices.
+  - 2.1.2.1. The platform shall implement robust security measures to protect the personal information and contact details of individuals affected by disasters, ensuring privacy and confidentiality at all times. This includes encryption, access controls, and secure data storage practices. 
