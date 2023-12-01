@@ -293,6 +293,39 @@ assume the role of a victim after providing the necessary information to the sys
 *** 
 
 <details>
+   <summary><h2>Summary of Workflow Changes Since Milestone 1</h2></summary>
+  
+Reflecting on our work in the first milestone and also in the process of preparing the deliverables for the second 
+milestone, we identified several key areas where our workflows could be improved to increase efficiency and reduce 
+needless conflict and communication.
+
+The first of these was modifying the way we wrote our weekly progress reports. Our workflow was as follows: Every week, 
+one person is tasked with communicating with every single member of the group about the progress on last week's items,
+and what their plan is for this week. Then, using this information and their general knowledge of the project's status, 
+this person creates the report. We found that having one person tasked with verifying the status of last week's items
+works quite well, it reduces the probability of some issues falling through the cracks and makes inaccuracies in the 
+report less likely. However, we found that asking everyone about their weekly plans, writing this in the report, then 
+having everyone open their own issues results in much duplication of effort. Therefore, we have migrated to a system 
+where every team makes their plan for next week in conjunction with other teams, then each person opens their issues for 
+the week. Following this, the reporter carries these newly opened issues into this week's tasks, and only asks people 
+their time estimates for each task. This successfully reduced the burden on the reporter, while preserving the accuracy
+of the report. We also tried every person inputting their own time estimates on the report themselves. However, this 
+was abandoned after some issues were forgotten about.
+
+Another shortcoming from the first milestone we later partially addressed was not having formal customer meetings. Up to
+the first milestone, we relied on informal feedback gathered in the weekly lab hours. However, after the first milestone,
+we discovered that there were significant differences between our concepts and the customer's. Thus, we planned a set of
+customer meetings, the first of which was held before the Milestone 2 demo. We found this meeting to be extremely 
+productive, and allowed us to sync our perspective of the app with the customer in a significant way. We expect to hold 
+a second customer meeting following the completion of Coordinator mockups on our side. 
+
+Overall, we have reflected on several of our process errors in the course of this project, and have successfully taken 
+steps to rectify them.
+</details>
+
+*** 
+
+<details>
    <summary><h2>API endpoints</h2></summary>
    <blockquote>
 
