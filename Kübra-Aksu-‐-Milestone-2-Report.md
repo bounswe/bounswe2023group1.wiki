@@ -92,10 +92,10 @@
 27. **Requirement Progress Report**  
     - Description of what was done in this issue.
 [issue_531](https://github.com/bounswe/bounswe2023group1/issues/531)
-28.  **Requirements Revision**  
+28. **Requirements Revisio**  
     - Description of what was done in this issue.
 [issue_533](https://github.com/bounswe/bounswe2023group1/issues/533)
-29.  **Create Individual Contribution Report for Milestone 2**
+29. **Create Individual Contribution Report for Milestone 2**  
     - Description of what was done in this issue.
 [issue_535](https://github.com/bounswe/bounswe2023group1/issues/535)
 
