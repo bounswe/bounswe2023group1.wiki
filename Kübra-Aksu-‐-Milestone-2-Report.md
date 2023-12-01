@@ -11,10 +11,10 @@
 
 ## Main Contributions
 
-1. ** Frontend Milestone 2 Requirements Considerations- Future Plans**  
+1. **Frontend Milestone 2 Requirements Considerations- Future Plans**  
    - Description of what was done in this issue.
 [issue_366](https://github.com/bounswe/bounswe2023group1/issues/366)
-2. ** Account Page Improvement for Victim Consideration**  
+2. **Account Page Improvement for Victim Consideration**  
    - Description of what was done in this issue.
 [issue_375](https://github.com/bounswe/bounswe2023group1/issues/375)
 3. **Map - Data Table Component Customized for Search and Filter**  
@@ -89,6 +89,10 @@
 26. **Requirements Revision**  
     - Description of what was done in this issue.
 [issue_533](https://github.com/bounswe/bounswe2023group1/issues/533)
+27. **Write test plan for ML2 Report**  
+    - Description of what was done in this issue.
+[issue_523](https://github.com/bounswe/bounswe2023group1/issues/523)
+28. 
 
 ## Management-related Significant Issues
 
