@@ -1410,7 +1410,11 @@ After careful consideration, we have decided not to implement unit testing for o
 
 ### Backend
 
+Backend team uses Unit tests to simulate edge cases and normal cases that can be encountered. Unit tests had already been implemented for the services that were already in place. We aim to expand the scenarios' cases. Additionally, if a test needs to be fixed, we should investigate the situation thoroughly to see if there are any other cases that might result in problems. A crucial part of our testing methodology is putting the unit tests into practice while we implement the services.
+
+
 #### Generated Unit Test Reports for Backend
+
 
 ![backendtestreport](https://github.com/bounswe/bounswe2023group1/assets/42305974/49f1a0d3-9e4a-42e5-a0e2-460fdc3063d4)
 
