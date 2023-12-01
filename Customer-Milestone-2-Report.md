@@ -4,6 +4,167 @@
 ***
 
 <details>
+   <summary><h2>Progress according to requirements</h2></summary>
+   
+# Requirements
+
+## 1. Functional Requirements
+
+### 1.1. User Requirements
+
+- 1.1.1. User Registration
+    - 1.1.1.1. User Account Creation: Users shall be able to create an account on the system. In emergency situations, account creation is not mandatory, and unregistered users are, by default, assigned the "victim" role for immediate access to essential features without mandatory account creation. [COMPLETED]
+    - 1.1.1.2. Registration Confirmation and Login: After successful registration, users shall receive a notification confirming the approval of their registration, indicating that the registration process is successful.
+Users will be automatically redirected to the login page after registration. [COMPLETED]
+    - 1.1.1.3. Convenient Sign-In: At the login page, users have the option to save their login information for a convenient sign-in process in subsequent visits, eliminating the need to re-enter their credentials.
+    - 1.1.1.4. Role Selection: Upon logging in, users must choose their role to proceed. Initially, users will only see the "victim" role.
+After submitting a successful role request, users will have access to view and select from their approved roles on the user role selection page after signing in. [COMPLETED]
+
+- 1.1.2. User Roles
+     - Users shall have at least one of the roles below:
+
+  - 1.1.2.1. Victim
+     - 1.1.2.1.1. Any user should be able to assume the role of a victim after providing the necessary information to the system. [COMPLETED]
+     - 1.1.2.1.2. Victims shall be able to report their current situation and needs. [COMPLETED]
+     - 1.1.2.1.3. Victims shall be able to view assistence locations on a map and as a list. (Help centers, soup kitchens etc.) [IN PROGRESS]
+     - 1.1.2.1.4. Victims shall be able to filter the assistence locations by type and distance. [IN PROGRESS]
+     - 1.1.2.1.5. Victims shall be able to view available resources on a map and as a list. [COMPLETED]
+     - 1.1.2.1.6. Victims shall be able to filter resources by name, category and distance. [COMPLETED]
+     - 1.1.2.1.7. Victim shall be notified when a relevant asistance location is nearby. [IN PROGRESS]
+     - 1.1.2.1.8. Victim shall be able to get directions to nearby asistance locations. [IN PROGRESS]
+
+  - 1.1.2.2. Responder
+    - 1.1.2.2.1. Any user wishing to become a responder must upload a valid identification document as a necessity for their role transition in the system. [IN PROGRESS]
+    - 1.1.2.2.2. Responders shall be able to create a resource for objects or services they can offer. [COMPLETED] 
+    - 1.1.2.2.3. Responders shall be able to set the following information regarding a resource: location, quantity, type, category [COMPLETED]
+    - 1.1.2.2.4. All users shall be able to view the resources a responder has added in the responder's profile. [IN PROGRESS]
+    - 1.1.2.2.5. Responders shall be able to accept or decline task assignments from coordinators. [IN PROGRESS]
+    - 1.1.2.2.6. Responders shall be able to comment on their actions using the sections on the windows provided for their actions. [NOT STARTED]
+    - 1.1.2.2.7. Responders shall be able to update the status of their tasks as: to do, in progress, completed. [IN PROGRESS]
+    - 1.1.2.2.8. Responders shall be able to view all information provided by facilitators. [IN PROGRESS]
+    - 1.1.2.2.9. Responders shall be able to see their current and previous tasks. [IN PROGRESS]
+    - 1.1.2.2.10. Responders shall be able to view all actions in a task assigned to them as a list and on a map. [NOT STARTED]
+    - 1.1.2.2.11. Responders shall be able to mark actions as completed. [NOT STARTED]
+
+  - 1.1.2.3. Facilitator
+    - 1.1.2.3.1. Responders and victims shall be able to apply for a facilitator role through an additional verification process. [IN PROGRESS]
+    - 1.1.2.3.2. Facilitators shall be able to create requests. [IN PROGRESS]
+    - 1.1.2.3.3. Facilitators shall be able to create resources. [IN PROGRESS]
+    - 1.1.2.3.4. Facilitators shall be able to view requests on a map and as a list. [COMPLETED]
+    - 1.1.2.1.5. Facilitators shall be able to filter requests by name, category and distance. [COMPLETED]
+    - 1.1.2.3.6. Facilitators shall be able to group requests made by victims into a larger request. [IN PROGRESS]
+    - 1.1.2.3.7. Facilitators shall be able to update the status of requests as: to do, in progress, completed. [IN PROGRESS]
+    - 1.1.2.3.8. Facilitator shall be able to provide feedback on any ongoing actions sent by the coordinators. [NOT STARTED]
+    - 1.1.2.3.9. Facilitators shall be able to verify action requests from responders. [NOT STARTED]
+    - 1.1.2.3.10. Facilitators shall be able to share and update information they provide. [IN PROGRESS]
+
+  - 1.1.2.2. Coordinator
+    - 1.1.2.2.1. Coordinators must be assigned by administrators. [NOT STARTED]
+    - 1.1.2.2.2. Coordinators shall be able to suspend non-coordinator or non-administrator users. [NOT STARTED]
+    - 1.1.2.2.3. Coordinators shall be able to create tasks consisting of a list of actions. [IN PROGRESS] 
+    - 1.1.2.2.3. Coordinators shall be able to specify details for actions, including name, type of action, location, recommended path from the previous action, and a comment in the form of free-form text. [IN PROGRESS]
+    - 1.1.2.2.4. Coordinators shall be able to assign tasks to responders. [IN PROGRESS]
+    - 1.1.2.2.5. Coordinators shall be able to remove assignees from tasks. [IN PROGRESS]
+    - 1.1.2.1.6. Coordinators shall be able to view resources, requests and tasks as a list and on a map. [IN PROGRESS]
+    - 1.1.2.1.7. Coordinators shall be able to filter resources, requests and tasks by whichever subset of name, category, amount, distance, urgency and status is applicable. [IN PROGRESS]
+    - 1.1.2.2.8. Coordinators shall receive notifications for new responders signing up. [IN PROGRESS]
+    - 1.1.2.2.9. Coordinators shall be able to view all user profiles, actions, and information provided by facilitators. [IN PROGRESS]
+    - 1.1.2.2.10. Coordinators shall be able to view, delete or reply to the requests. [IN PROGRESS]
+    - 1.1.2.2.11. Coordinators shall be able to share and update information they provide. [IN PROGRESS]
+    - 1.1.2.2.12. Coordinators shall be able to delete or update information shared by facilitators. [IN PROGRESS]
+    - 1.1.2.2.13. Coordinators shall be able to view, delete or reply to reported problems. [NOT STARTED]
+    - 1.1.2.2.14. Coordinators shall be able to send messages to admins. [NOT STARTED]
+
+  - 1.1.2.5. Administrator
+    - 1.1.2.5.1. Administrators shall be able to assign and unassign coordinator and facilitator roles to designated users. [NOT STARTED]
+    - 1.1.2.5.2. Administrators shall be able to revoke user roles in cases of abuse or misuse. [NOT STARTED]
+    - 1.1.2.5.4. Administrators shall be able to provide technical assistance to coordinators. [NOT STARTED]
+    - 1.1.2.5.5. Administrators shall be able to manually verify documents when needed. [NOT STARTED]
+    - 1.1.2.5.7. Adminstrator role is granted by project owners. [NOT STARTED]
+    - 1.1.2.5.8. Administrators shall be able to send notifications to other administrators. [NOT STARTED]
+    - 1.1.2.5.9. Administrators shall have access to live system statistics. [NOT STARTED]
+
+
+- 1.1.3. Location Services
+    - Users shall be able to view the map and share their current location information on the map. [COMPLETED]
+- 1.1.4. Information Filtering
+    - Users shall be able to search and filter information provided by facilitators. [COMPLETED]
+- 1.1.5. Disaster Reporting
+    - Users shall be able to add and view warnings about the current disaster to the map. [IN PROGRESS]
+
+### 1.2. System Requirements
+
+- Disaster Requirements
+
+- 1.2.1. Multi-hazard support
+   - 1.2.1.1. The system shall provide multi-hazard support. The system shall support various types of disasters and emergencies, including natural disasters (e.g. earthquakes, floods, hurricanes), man-made disasters (e.g. explosions, fires, terrorist attacks), and public health emergencies (e.g. pandemics, epidemics). The system must be flexible enough to accommodate different needs and response strategies based on the disaster type. [IN PROGRESS]
+
+- 1.2.2. Multilingual Support
+    - 1.2.2.1. The platform must support multiple languages to cater to a diverse user base. [NOT STARTED]
+
+- 1.2.3. Resource Management 
+
+  - 1.2.3.1. Digital Resources
+    - 1.2.3.1.2. Resources must be digitized and quantified in the system. [IN PROGRESS]
+
+  - 1.2.3.2. Categorization of resources
+    - 1.2.3.2.1. To facilitate distribution, sent resources should be categorized in detail, including the contents of each box, quantity, shoe/clothing size, etc. [IN PROGRESS]
+
+  - 1.2.3.3. Semantic relations between resources
+     - 1.2.3.3.1. Resources should have semantic relationships for efficient categorization. [IN PROGRESS]
+
+  - 1.2.3.4. Dynamic needs
+    - 1.2.3.4.1. The platform should be flexible enough to adapt to the changing needs of disaster areas, depending on the location and stage of the disaster. This includes different needs in urban and rural areas, as well as different needs for surviving the disaster and educational needs. [IN PROGRESS]
+
+- 1.2.4. Actions
+
+  - 1.2.4.1. Creating new actions
+    - 1.2.4.1.1. The system shall allow authorized users to create new actions in response to disaster events. [IN PROGRESS]
+    - 1.2.4.1.2. The system shall allow authorized users to provide action details such as the action type, the target group, and the due date. [IN PROGRESS]
+    - 1.2.4.1.3. The system shall ensure that all required fields are filled in before an action can be created. [IN PROGRESS]
+    - 1.2.4.1.4. The system shall provide a feature to categorize the actions based on different types of actions such as transportation, supply delivery, medical aid, etc. [IN PROGRESS]
+
+  - 1.2.4.2. Task Assignment:
+    - 1.2.4.2.1. The system shall allow authorized users to assign specific tasks to other users. [IN PROGRESS]
+    - 1.2.4.2.2. The system shall allow authorized users to set deadlines for task completion. [IN PROGRESS]
+
+  - 1.2.4.3. Prioritization
+    - 1.2.4.3.1. The system shall provide a feature to prioritize actions based on their urgency and impact on the affected population. [IN PROGRESS]
+
+  - 1.2.4.4. Linking Actions to Events
+    - 1.2.4.4.1. The system shall allow authorized users to link the action to the corresponding event. [IN PROGRESS]
+    - 1.2.4.4.2. The system shall notify users who have expressed interest in the event. [IN PROGRESS]
+
+  - 1.2.4.5. Actions Filtering 
+    - 1.2.4.5.1. The system shall allow users to filter actions based on various criteria, such as action type, location, and target audience. [IN PROGRESS]
+
+  - 1.2.4.6. Tracking action progress
+    - 1.2.4.6.1. The system shall allow authorized users to track the progress of each action and its associated tasks. [IN PROGRESS]
+    - 1.2.4.6.2. The system shall notify users when tasks are overdue or completed. [IN PROGRESS]
+    - 1.2.4.6.3. The system shall allow authorized users to update the status of each action and its associated tasks. [IN PROGRESS]
+   
+- 1.2.5. Reporting
+    - 1.2.5.1. The system shall generate a live report on outstanding requests, showing the deficit in materiel by location. [NOT STARTED]
+    - 1.2.5.2. The system shall generate a live report on the overall progress of the disaster response efforts, including completed and pending actions, as well as their impact on the affected population. [NOT STARTED]
+
+- 1.2.7. Map-based operations
+    - 1.2.7.1. The platform shall have a map interface that displays the appropriate subset of resources, requests, and tasks, along with warnings related to the current situation. [IN PROGRESS] 
+    - 1.2.7.2. The map shall be capable of filtering items by the applciable subset of name, category, amount, distance, urgency and status. [IN PROGRESS]
+
+
+## 2. Non Functional Requirements
+
+### 2.1. Security and Privacy
+
+- 2.1.1. Data protection regulations
+  - 2.1.1.1. The platform shall prioritize and fully comply with applicable data protection regulations, including but not limited to the General Data Protection Regulation (GDPR) in Europe and the KVKK (Kişisel Verilerin Korunması Kanunu) in Turkey, to ensure the lawful and ethical handling of user data. [IN PROGRESS]
+
+- 2.1.2. Personal information protection and confidentiality
+  - 2.1.2.1. The platform shall implement robust measures to safeguard the personal information and contact details of individuals affected by disasters, ensuring their privacy and confidentiality are maintained at all times. This includes encryption, access controls, and secure data storage practices. [IN PROGRESS]
+
+</details>
+
+<details>
    <summary><h2>API endpoints</h2></summary>
    <blockquote>
 
