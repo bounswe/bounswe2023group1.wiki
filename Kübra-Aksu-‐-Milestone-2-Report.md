@@ -95,6 +95,9 @@
 28. **Comprehensive Technical Assessment of Project Management Tools and Methodologies**  
     - Description of what was done in this issue.
 [issue_530](https://github.com/bounswe/bounswe2023group1/issues/530)
+29. **Write our progress for our requirements for ML2 Report**  
+    - Description of what was done in this issue.
+[issue_520](https://github.com/bounswe/bounswe2023group1/issues/520)
 
 ## Management-related Significant Issues
 
