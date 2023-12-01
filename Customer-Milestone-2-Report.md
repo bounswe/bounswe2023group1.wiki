@@ -72,52 +72,59 @@
   </tbody>
 </table>
 
+
+***
+
 <details>
    <summary><h4>Evaluation of Deliverables & Their Impact on Project Plan</h4></summary>
 
 <h5>Software Requirements Specification: [Status: Completed and In Progress]</h5>
-We have revised our requirements twice during this milestone in alignment with our project plan's scope. As we proceed through the project plan's life cycle, further adjustments will become necessary to ensure we continue to meet our evolving project goals. So, the status of Software Requirements Specification is completed for this milestone but in progress until the customer is happy.
+The requirements have undergone two major revisions in alignment with the scope of our project plan. As the project evolves through its lifecycle, further modifications will be necessary to meet dynamic project objectives. Thus, while the current milestone's requirements specification is complete, it remains an ongoing task until final client approval.
+
 <h5>Software Design (UML diagrams) and Mockups with Scenarios: [Status: Completed]</h5>
-Our UML diagrams and mockups have been thoroughly revised and updated. We adopted a meticulous approach in this process, recognizing that these elements serve as the foundation for our project's development. Mockups, in particular, play a crucial role in guiding web and mobile development and facilitating communication across all project groups. Additionally, scenarios helped us to undertand what can customer request and also they were affective to showcase our project to the customers at our latest meeting.
+UML diagrams and mockups have been rigorously updated and refined. Our approach to these foundational elements was systematic and detail-oriented, recognizing their crucial role in guiding both web and mobile development. Scenarios were particularly instrumental in understanding potential customer requests and proved effective in demonstrating our project's capabilities in recent meetings.
+
 <h5>Project Plan, Communication Plan, Responsibility Assignment Matrix: [Status: Completed and In Progress]</h5>
-Communication Plan and RAM are updated and completed. The project plan is currently finalized, but it will undergo frequent updates to align with the evolving project processes. 
-<h5>Weekly reports and any additional meeting notes: [Status: Completed]</h5>
-We have prioritized the production of our reports, ensuring that each one is completed, accurate, and presented in a polished and professional format.
+The Communication Plan and Responsibility Assignment Matrix (RAM) are finalized. Although the Project Plan is currently complete, it will be subject to ongoing revisions to stay in sync with the evolving project requirements.
+
+<h5>Weekly Lab Reports: [Status: Completed]</h5>
+We have ensured the timely completion of all weekly lab report, maintaining accuracy and professionalism in their presentation.
+
 <h5>Milestone Review (this document): [Status: Completed]</h5>
-We made a deliberate effort to present and document our work during the milestone review, aiming to establish a professional standard for our software project. This approach enhances our ability to communicate effectively with our customers, providing them with a comprehensive understanding of our progress and accomplishments.
+The milestone review was conducted with a focus on professionalism and comprehensive documentation. This approach facilitated effective communication with our clients, providing a detailed overview of our progress and achievements.
+
 <h5>Individual Contributions: [Status: Completed]</h5>
-We adopted a similar process for individual contribution reports. These reports effectively showcase each team member's specific contributions and the value they have added to the project, providing a clear and transparent account of each member's role and impact.
+Individual contribution reports were prepared with an emphasis on clarity and transparency, highlighting each team member's specific contributions and their impact on the project.
+
 <h5>Pre-release version of the software: [Status: Completed]</h5>
-Our pre-release version of the software is now fully prepared and completed. We showcased it during our presentation and received positive feedback, indicating that it has been well-received and effectively developed.
-
-<h2>Evaluation of Deliverables and Their Impact on the Project Plan</h2>
-Reflect on the status of each deliverable and its effect on the project plan.
-Discuss whether any adjustments to timelines, resource allocation, or objectives are necessary based on the deliverables' status.
+The pre-release version of the software has been finalized and presented to stakeholders, receiving positive feedback indicative of its successful development and alignment with project goals.
 </details>
 </details>
 
-*** 
+***
 
 <details>
-<summary>
-<h2>Tools and Processes</h2>
-</summary>
-<h4>Evaluation of Tools and Processes</h4>
-In our project management, we leveraged various tools and processes to ensure effective coordination and progress tracking. Specifically, we utilized GitHub as our central platform for project management. Additionally, we maintained an up-to-date project plan and placed a strong emphasis on punctuality.
+   <summary><h2>Technical Evaluation of Project Management Tools and Methods</h2></summary>
+   Our project management approach is characterized by the strategic use of various tools and methods to optimize coordination and monitor development milestones. Central to this approach is GitHub, our primary platform for managing project activities.
 
-<h4>GitHub Usage:</h4>
-GitHub played a pivotal role in our project management, facilitating task tracking and issue resolution. It was a reliable hub for documenting and resolving issues. Moreover, it served as a valuable communication channel, enabling seamless collaboration with other sub-teams. However, it's worth noting that there were some challenges related to parallel work with other teams, and certain discussions remained unresolved. We anticipate addressing these issues in the next milestone. To further streamline our task management, we plan to make full use of GitHub's project features. This will provide a faster and more comprehensive overview of task statuses, allowing us to track progress effectively, similar to our one-week sprints in labs.
+   <h5>Optimized GitHub Utilization:</h5>
+   GitHub serves as a critical tool for issue tracking, code versioning, and collaborative problem-solving in our project. It functions as a dynamic repository for code management and an interactive platform for addressing project challenges. Challenges encountered in synchronous operations with parallel teams are noted and are set to be resolved in forthcoming project cycles. We plan to enhance our use of GitHub's advanced project management features to enable more efficient tracking of tasks and project progress, mirroring our agile methodology of one-week sprints.
 
-<h4>Project Planning and Reporting:</h4>
-Our commitment to project planning and regular reporting was integral to maintaining our project's momentum. During our weekly labs, we diligently reviewed the previous week's unfinished tasks, identifying reasons and addressing any issues that arose. Additionally, we remained proactive in resolving any problems faced by team members, whether by providing assistance or reassigning tasks to ensure adherence to our project plan. Our ability to estimate task durations and set achievable one-week sprints was a result of our ongoing experience and previous work. We consistently assessed our progress in these reports, which greatly informed our future planning.
+   <h5>Advanced Project Planning and Analytical Reporting:</h5>
+   We maintain a robust project planning system, underpinned by detailed weekly reporting mechanisms. These reports provide insights into task completion rates, pinpoint bottlenecks, and facilitate proactive solutions for team members facing hurdles. Our evolving proficiency in task duration estimation and sprint planning is evident in our progressively refined project timelines.
 
-<h4>Documentation:</h4>
-Some team members took the initiative to document their work as well as the overall team's situation. These documents proved to be invaluable, as they helped identify pending tasks and inconsistencies within our project. The documentation from this milestone will continue to be beneficial in the upcoming phases of the project.
+   <h5>Unified Documentation Strategy:</h5>
+   Comprehensive documentation, encompassing requirement specifications, design frameworks, and testing protocols, forms the foundation of our project's knowledge base. This consolidated documentation assists in tracking project evolution and ensures uniform understanding across all team members. 
 
-<h4>In conclusion,</h4> our project management during this milestone was effective in keeping us on track. We recognize that there were challenges, particularly in communication with other teams, but we are actively working to address these issues in the next milestone. Our commitment to project planning, reporting, and documentation has been instrumental in our progress, and we anticipate that these practices will continue to serve us well in the future.
+   <h5>Systematic Testing and Quality Assurance:</h5>
+   Our testing methodology integrates requirement validation, manual functionality testing, and technical integration assessments to ensure compliance with user needs and system specifications. Despite opting out of unit testing, our current testing matrix, which includes integration and manual testing, has been efficient in maintaining software quality standards.
+
+   <h5>Conclusion:</h5>
+   Our project management tactics, though faced with inter-team communication challenges, have proven effective in maintaining project trajectory. We are committed to enhancing these strategies, with a particular focus on inter-team coordination in the next phase of our project. Our dedication to rigorous planning, detailed reporting, comprehensive documentation, and systematic testing is anticipated to continually elevate our project's success.
 </details>
 
-*** 
+
+***
 
 <details>
    <summary><h2>Progress according to requirements</h2></summary>
@@ -1337,6 +1344,34 @@ Response:
 *** 
 
 <details>
+   <summary><h2>Frontend Testing</h2></summary>
+
+# Requirement Validation and Frontend Functionality Review
+In our frontend development cycle, comprehensive requirement validation was a priority to ensure our deliverables aligned with project specifications. This involved a systematic review of frontend functionalities, encompassing user interface elements and interaction flows. Our primary focus was on verifying feature completeness and adherence to predefined user experience guidelines, ensuring that every aspect of the frontend met design and functional specifications. This stage also included manual testing by our developers to validate the functionalities in real-world scenarios.
+
+# Technical Integration and Cross-Platform Collaboration
+Concurrently, we engaged in detailed technical integration testing with backend systems, verifying the compatibility of frontend calls with backend APIs, and ensuring data consistency. Correct implementation of business logic in the integration layer was confirmed through rigorous testing. Our collaboration with the mobile development team was key to align our development strategies. This included focusing on API contract consistency and uniform cross-platform user experience, instrumental in maintaining a cohesive development approach across web and mobile platforms.
+
+# Customized Testing for User-Centric Features and Scenario-Based Validation
+We implemented a customized testing strategy for user-centric features. This involved scenario-based validation to ensure the application accurately mirrored real-world user scenarios, particularly focusing on functionalities like victim assistance, resource allocation, and request logging. This approach was crucial for ensuring the application not only functioned as intended but also catered effectively to user needs.
+
+# Iterative Demonstrations and Feedback Integration
+We regularly showcased our application to stakeholders and potential users, gathering feedback and integrating it into development. This ongoing process was not a formal UAT but served a similar purpose, ensuring each development phase met user requirements and expectations. Through this, we ensured that our features remained user-centric and aligned with project goals.
+
+# Alignment with Customer Direction and Enhanced User Interface
+Throughout the development process, aligning our efforts with the customer's direction was crucial. We addressed ease of use in critical functionalities, ensuring interfaces were user-friendly and capable of capturing detailed information. Our commitment to enhancing the user interface was evident in how we incorporated customer feedback into our design and development processes.
+
+# Responsive Adaptation to Customer Feedback and Future Planning
+Despite our adherence to customer requirements, the final presentation indicated areas for improvement. We are planning further meetings to understand and address these concerns. This adaptive approach is a natural part of our development lifecycle, ensuring that our product continuously evolves with customer feedback and current project status.
+
+# Decision Against Implementing Unit Testing
+After careful consideration, we have decided not to implement unit testing for our frontend development. We found that our combination of integration tests and thorough manual testing processes is sufficient and efficient for our current needs. This decision aligns with our goal to streamline our testing strategy while still maintaining high standards of quality and functionality in our application.
+
+</details>
+
+***
+
+<details>
    <summary><h2>Generated Unit Test Reports for Backend</h2></summary>
 
 ![backendtestreport](https://github.com/bounswe/bounswe2023group1/assets/42305974/49f1a0d3-9e4a-42e5-a0e2-460fdc3063d4)
@@ -1371,5 +1406,6 @@ Response:
 </summary>
 
 Muhammet Ali Topcu - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu's-Individual-Contribution-Report-2)  
-
+Harun Reşid Ergen - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Re%C5%9Fid-Ergen's-ML2-Individual-Contribution-Report)  
+Alperen Dağı - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Da%C4%9F%C4%B1-CMPE-451-Milestone-2-Individual-Contribution-Report)     
 </details>
