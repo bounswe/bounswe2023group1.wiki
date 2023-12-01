@@ -66,8 +66,8 @@
     </tr>
     <tr>
       <td>A pre-release version of software</td>
-      <td>Delivered on time</td>
-      <td>Friday, Dec 01 2023, 17:00 PM</td>
+      <td>Delivered late</td>
+      <td>Tuesday, Nov 28 2023, 03:43 AM</td>
     </tr>
   </tbody>
 </table>
