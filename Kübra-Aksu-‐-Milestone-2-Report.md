@@ -173,7 +173,61 @@
 
 ### As Author
 
-- PR Title ([#PR Number](PR link)) - Brief description of the PR.
+1. **Backend integration for resource creation is further implemented**
+   - Details of what was done in this PR.
+   [PR_501](https://github.com/bounswe/bounswe2023group1/pull/501)
+
+2. **Resource Creation Implemented In Detail**
+   - Details of what was done in this PR.
+   [PR_495](https://github.com/bounswe/bounswe2023group1/pull/495)
+
+3. **Resource Creation is implemented with respect to requirements.**
+   - Details of what was done in this PR.
+   [PR_488](https://github.com/bounswe/bounswe2023group1/pull/488)
+
+4. **Enhanced annotation logic for Date and Geographical Data and Additional Metadata**
+   - Details of what was done in this PR.
+   [PR_474](https://github.com/bounswe/bounswe2023group1/pull/474)
+
+5. **Request creation is enhanced with the focus on recurrent needs, multiple victim needs, in-depth analysis of needs**
+   - Details of what was done in this PR.
+   [PR_462](https://github.com/bounswe/bounswe2023group1/pull/462)
+
+6. **Advanced Countries Selection at Account Page for Accuracy of Phone Numbers**
+   - Details of what was done in this PR.
+   [PR_459](https://github.com/bounswe/bounswe2023group1/pull/459)
+
+7. **Enhance Aid Distribution with New 'Request Review & Summary' Page**
+   - Details of what was done in this PR.
+   [PR_410](https://github.com/bounswe/bounswe2023group1/pull/410)
+
+8. **Enhancement of Request Creation Process with Multi-Step Interface**
+   - Details of what was done in this PR.
+   [PR_409](https://github.com/bounswe/bounswe2023group1/pull/409)
+
+9. **Initial Draft for Victim Request Creation Feature**
+   - Details of what was done in this PR.
+   [PR_408](https://github.com/bounswe/bounswe2023group1/pull/408)
+
+10. **Frontend Login and SignUp Process with Backend-Driven Feedback**
+    - Details of what was done in this PR.
+    [PR_399](https://github.com/bounswe/bounswe2023group1/pull/399)
+
+11. **Implement Enhanced Resource Data Table with Advanced Filtering Features**
+    - Details of what was done in this PR.
+    [PR_385](https://github.com/bounswe/bounswe2023group1/pull/385)
+
+12. **Added Google Reverse Geocoding for Displaying Locations in human readable format - Geolocation/Annotation**
+    - Details of what was done in this PR.
+    [PR_382](https://github.com/bounswe/bounswe2023group1/pull/382)
+
+13. **Enhanced Account Page Layout and Including the Addition of Weight and Height Selection to Assist in Determining Appropriate Clothing Sizes for Victims**
+    - Details of what was done in this PR.
+    [PR_367](https://github.com/bounswe/bounswe2023group1/pull/367)
+
+14. **Implement sign up and localStorage based persistent login**
+    - Details of what was done in this PR.
+    [PR_330](https://github.com/bounswe/bounswe2023group1/pull/330)
 
 ### As Reviewer
 
