@@ -4,6 +4,122 @@
 ***
 
 <details>
+   <summary><h2>Deliverables</h2></summary/>
+
+
+<h4>List of Deliverables</h4>
+
+   *  3.1. Software Requirements Specification [Report v0.3](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v1-%E2%80%90%E2%80%90-Req-Version-0.3) | [Report v0.3.1](https://github.com/bounswe/bounswe2023group1/wiki/Requirements-Revision-for-Cmpe451-%E2%80%90v2-%E2%80%90%E2%80%90-Req-Version-0.3.1) | [Requirements latest v](https://github.com/bounswe/bounswe2023group1/wiki/Requirements)
+   *  3.2. Software Design (UML diagrams)
+   *  3.3. Scenarios and Mockups Web: [Web Scenario](https://github.com/bounswe/bounswe2023group1/wiki/User-Case-Scenario-For-Web) | [Web Refactored Mockups](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=542-696&mode=design&t=00ut9TFGLm9C5DV3-0)
+   *  3.4. Scenarios and Mockups Mobile [Mobile Scenario](https://github.com/bounswe/bounswe2023group1/wiki/Milestone-1-Customer-Presentation-%7C-Mobile-Use-Case-Scenario) | [Mobile Refactored Mockups](https://www.figma.com/file/LmUQJGetWO7oD8qCHAwtbl/ResQ?type=design&node-id=597-4381&mode=design&t=BW7N3xzGo9uES6lV-0)
+   *  3.5. Project Plan, Communication Plan, Responsibility Assignment Matrix [Project Plan](https://github.com/bounswe/bounswe2023group1/...) | [Communication Plan](https://github.com/bounswe/bounswe2023group1/wiki/Cmpe-451-Communication-Plan) | [RAM](https://docs.google.com/spreadsheets/d/1b1dIveiJImE1Wcf5tkhszOjz0kskqKGf8slYZ5rLzKE/edit#gid=0)
+   *  3.6. Weekly reports and any additional meeting notes [Reports](https://github.com/bounswe/bounswe2023group1/tree/main/reports)
+   *  3.7. [Milestone Review](https://github.com/bounswe/bounswe2023group1/wiki/Customer-Milestone-2-Report)
+   *  3.8. Individual Contributions [Check below] 
+   *  3.9. A pre-release version of our software [Software](https://github.com/bounswe/bounswe2023group1)
+
+<h4>Status of Deliverables</h4>
+<table>
+  <thead align="center">
+    <tr>
+      <th>Deliverable</a></td>
+      <th>Status</td>
+      <th>Due Date</td>
+    </tr>
+  </thead>
+  <tbody align="center">
+    <tr>
+      <td>Software Requirements Specification</td>
+      <td>Delivered on time</td>
+      <td>Friday, Dec 01 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>Software Design (UML diagrams)</td>
+      <td>Delivered on time</td>
+      <td>Friday, Dec 01 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>Scenarios and Mockups</td>
+      <td>Delivered on time</td>
+      <td>Friday, Dec 01 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>Project Plan, Communication Plan, Responsibility Assignment Matrix</td>
+      <td>Delivered on time</td>
+      <td>Friday, Dec 01 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>Weekly reports and any additional meeting notes</td>
+      <td>Delivered on time</td>
+      <td>Friday, Dec 01 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>Milestone Review</td>
+      <td>Delivered on time</td>
+      <td>Friday, Dec 01 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>Individual Contributions</td>
+      <td>Delivered on time</td>
+      <td>Friday, Dec 01 2023, 17:00 PM</td>
+    </tr>
+    <tr>
+      <td>A pre-release version of software</td>
+      <td>Delivered on time</td>
+      <td>Friday, Dec 01 2023, 17:00 PM</td>
+    </tr>
+  </tbody>
+</table>
+
+<details>
+   <summary><h4>Evaluation of Deliverables & Their Impact on Project Plan</h4></summary>
+
+<h5>Software Requirements Specification: [Status: Completed and In Progress]</h5>
+We have revised our requirements twice during this milestone in alignment with our project plan's scope. As we proceed through the project plan's life cycle, further adjustments will become necessary to ensure we continue to meet our evolving project goals. So, the status of Software Requirements Specification is completed for this milestone but in progress until the customer is happy.
+<h5>Software Design (UML diagrams) and Mockups with Scenarios: [Status: Completed]</h5>
+Our UML diagrams and mockups have been thoroughly revised and updated. We adopted a meticulous approach in this process, recognizing that these elements serve as the foundation for our project's development. Mockups, in particular, play a crucial role in guiding web and mobile development and facilitating communication across all project groups. Additionally, scenarios helped us to undertand what can customer request and also they were affective to showcase our project to the customers at our latest meeting.
+<h5>Project Plan, Communication Plan, Responsibility Assignment Matrix: [Status: Completed and In Progress]</h5>
+Communication Plan and RAM are updated and completed. The project plan is currently finalized, but it will undergo frequent updates to align with the evolving project processes. 
+<h5>Weekly reports and any additional meeting notes: [Status: Completed]</h5>
+We have prioritized the production of our reports, ensuring that each one is completed, accurate, and presented in a polished and professional format.
+<h5>Milestone Review (this document): [Status: Completed]</h5>
+We made a deliberate effort to present and document our work during the milestone review, aiming to establish a professional standard for our software project. This approach enhances our ability to communicate effectively with our customers, providing them with a comprehensive understanding of our progress and accomplishments.
+<h5>Individual Contributions: [Status: Completed]</h5>
+We adopted a similar process for individual contribution reports. These reports effectively showcase each team member's specific contributions and the value they have added to the project, providing a clear and transparent account of each member's role and impact.
+<h5>Pre-release version of the software: [Status: Completed]</h5>
+Our pre-release version of the software is now fully prepared and completed. We showcased it during our presentation and received positive feedback, indicating that it has been well-received and effectively developed.
+
+<h2>Evaluation of Deliverables and Their Impact on the Project Plan</h2>
+Reflect on the status of each deliverable and its effect on the project plan.
+Discuss whether any adjustments to timelines, resource allocation, or objectives are necessary based on the deliverables' status.
+</details>
+</details>
+
+*** 
+
+<details>
+<summary>
+<h2>Tools and Processes</h2>
+</summary>
+<h4>Evaluation of Tools and Processes</h4>
+In our project management, we leveraged various tools and processes to ensure effective coordination and progress tracking. Specifically, we utilized GitHub as our central platform for project management. Additionally, we maintained an up-to-date project plan and placed a strong emphasis on punctuality.
+
+<h4>GitHub Usage:</h4>
+GitHub played a pivotal role in our project management, facilitating task tracking and issue resolution. It was a reliable hub for documenting and resolving issues. Moreover, it served as a valuable communication channel, enabling seamless collaboration with other sub-teams. However, it's worth noting that there were some challenges related to parallel work with other teams, and certain discussions remained unresolved. We anticipate addressing these issues in the next milestone. To further streamline our task management, we plan to make full use of GitHub's project features. This will provide a faster and more comprehensive overview of task statuses, allowing us to track progress effectively, similar to our one-week sprints in labs.
+
+<h4>Project Planning and Reporting:</h4>
+Our commitment to project planning and regular reporting was integral to maintaining our project's momentum. During our weekly labs, we diligently reviewed the previous week's unfinished tasks, identifying reasons and addressing any issues that arose. Additionally, we remained proactive in resolving any problems faced by team members, whether by providing assistance or reassigning tasks to ensure adherence to our project plan. Our ability to estimate task durations and set achievable one-week sprints was a result of our ongoing experience and previous work. We consistently assessed our progress in these reports, which greatly informed our future planning.
+
+<h4>Documentation:</h4>
+Some team members took the initiative to document their work as well as the overall team's situation. These documents proved to be invaluable, as they helped identify pending tasks and inconsistencies within our project. The documentation from this milestone will continue to be beneficial in the upcoming phases of the project.
+
+<h4>In conclusion,</h4> our project management during this milestone was effective in keeping us on track. We recognize that there were challenges, particularly in communication with other teams, but we are actively working to address these issues in the next milestone. Our commitment to project planning, reporting, and documentation has been instrumental in our progress, and we anticipate that these practices will continue to serve us well in the future.
+</details>
+
+*** 
+
+<details>
    <summary><h2>Progress according to requirements</h2></summary>
    
 # Requirements
@@ -163,6 +279,8 @@ After submitting a successful role request, users will have access to view and s
   - 2.1.2.1. The platform shall implement robust measures to safeguard the personal information and contact details of individuals affected by disasters, ensuring their privacy and confidentiality are maintained at all times. This includes encryption, access controls, and secure data storage practices. [IN PROGRESS]
 
 </details>
+
+*** 
 
 <details>
    <summary><h2>API endpoints</h2></summary>
@@ -1216,12 +1334,16 @@ Response:
    </blockquote>
 </details>
 
+*** 
+
 <details>
    <summary><h2>Generated Unit Test Reports for Backend</h2></summary>
 
 ![backendtestreport](https://github.com/bounswe/bounswe2023group1/assets/42305974/49f1a0d3-9e4a-42e5-a0e2-460fdc3063d4)
 
 </details>
+
+*** 
 
 <details>
 <summary>
