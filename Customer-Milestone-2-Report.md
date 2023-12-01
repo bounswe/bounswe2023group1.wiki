@@ -1407,7 +1407,52 @@ After careful consideration, we have decided not to implement unit testing for o
 
 
 ### Mobile
+Functional Testing:
 
+* Feature Verification: Manually test each feature for correct operation.
+* Form Input Validation: Check all forms for validation rules, ensuring correct prompts for invalid inputs.
+* Navigation and Workflow: Ensure the app's navigation is intuitive and all workflows function as expected.
+
+User Interface (UI) Testing:
+
+* Layout and Design: Verify that the UI elements are aligned, appropriately sized, and visually consistent across different screens.
+* Responsiveness: Test on various screen sizes to ensure UI elements adjust properly.
+* Graphics and Images: Check for clarity and proper loading of graphics and images.
+
+User Experience (UX) Testing:
+
+* Ease of Use: Evaluate the ease of performing common tasks.
+* Error Messages: Ensure error messages are informative and guide the user towards resolving issues.
+* User Journey: Follow typical user paths to assess overall experience and identify any friction points.
+
+Performance Testing:
+
+* Speed and Responsiveness: Check the application's response time and ensure it performs well under different network conditions.
+* Resource Usage: Monitor the app's consumption of system resources like memory and battery.
+
+Compatibility Testing:
+
+* Different Devices: Test the app on various devices with different specifications to ensure compatibility.
+* Operating System Versions: Verify the app's functionality across different OS versions.
+
+Security Testing:
+
+* Data Protection: Validate that sensitive data is appropriately protected and encrypted where necessary.
+* Authentication and Authorization: Test login mechanisms and access controls.
+
+Scenario-Based Testing:
+
+* Real-World Scenarios: Simulate real-world use cases specific to your app's purpose, like resource allocation or request logging.
+* Edge Cases: Test unusual or extreme scenarios to see how the app handles unexpected or rare situations.
+
+Accessibility Testing:
+
+* Screen Reader Compatibility: Ensure the app is navigable and understandable via screen readers.
+* Color Contrast and Font Size: Check for adequate color contrast and adjustable font sizes for visually impaired users.
+
+Regression Testing:
+
+* After Updates: Re-test functionalities after each update to ensure new changes haven't affected existing features.
 ### Backend
 
 Backend team uses Unit tests to simulate edge cases and normal cases that can be encountered. Unit tests had already been implemented for the services that were already in place. We aim to expand the scenarios' cases. Additionally, if a test needs to be fixed, we should investigate the situation thoroughly to see if there are any other cases that might result in problems. A crucial part of our testing methodology is putting the unit tests into practice while we implement the services.
