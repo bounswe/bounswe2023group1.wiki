@@ -1516,11 +1516,18 @@ Backend team uses Unit tests to simulate edge cases and normal cases that can be
 </summary>
 
 Muhammet Ali Topcu - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu's-Individual-Contribution-Report-2)  
+
 Harun Reşid Ergen - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Re%C5%9Fid-Ergen's-ML2-Individual-Contribution-Report)  
+
 Alperen Dağı - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Da%C4%9F%C4%B1-CMPE-451-Milestone-2-Individual-Contribution-Report)  
+
 Furkan Bülbül - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül-Cmpe451-Milestone-2-Individual-Contribution-Report)    
-Huseyin Turker Erdem - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Huseyin-Turker-Erdem-%E2%80%90-Milestone-2-Individual-Contribution-Report)  
+
+Huseyin Turker Erdem - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Huseyin-Turker-Erdem-%E2%80%90-Milestone-2-Individual-Contribution-Report)
+  
 Elif Tokluoğlu - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Elif-Tokluo%C4%9Flu-CMPE-451-Milestone-2-Individual-Contribution-Report)
+
 Ilgaz Er - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Ilgaz%20Er-CMPE-451-Milestone-2-Individual-Contribution-Report)
+
 Volkan Öztürk - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Volkan-%C3%96zt%C3%BCrk-CMPE-451-Milestone-2-Individual-Contribution-Report)
 </details>
