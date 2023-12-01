@@ -110,6 +110,9 @@ For our project presentation, I focused heavily on creating a detailed user scen
 30. **Development of New User Scenario for Upcoming Presentation**  
     - I have created a user scenario for our presentation with considering our development. 
 [issue_536](https://github.com/bounswe/bounswe2023group1/issues/536)
+30. **Preparation and Submission of Milestone 2 Report Section: Project Overview and Status**  
+    - Completed and submitted a detailed section on 'Project Overview and Project Status' for the Milestone 2 report, highlighting key advancements in our disaster response project.
+[issue_537](https://github.com/bounswe/bounswe2023group1/issues/537)
 
 ## Code-related Significant Issues:
 
