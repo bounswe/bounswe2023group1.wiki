@@ -206,9 +206,6 @@ We adopted a similar process for individual contribution reports. These reports 
 <h5>Pre-release version of the software: [Status: Completed]</h5>
 Our pre-release version of the software is now fully prepared and completed. We showcased it during our presentation and received positive feedback, indicating that it has been well-received and effectively developed.
 
-<h2>Evaluation of Deliverables and Their Impact on the Project Plan</h2>
-Reflect on the status of each deliverable and its effect on the project plan.
-Discuss whether any adjustments to timelines, resource allocation, or objectives are necessary based on the deliverables' status.
 </details>
 </details>
 
