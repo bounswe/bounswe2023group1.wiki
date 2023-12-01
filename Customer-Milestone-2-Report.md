@@ -1351,6 +1351,6 @@ Response:
 </summary>
 
 Muhammet Ali Topcu - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu's-Individual-Contribution-Report-2)  
-Harun Reşid Ergen - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Re%C5%9Fid-Ergen's-ML2-Individual-Contribution-Report
-)  
+Harun Reşid Ergen - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Harun-Re%C5%9Fid-Ergen's-ML2-Individual-Contribution-Report)  
+Alperen Dağı - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Da%C4%9F%C4%B1-CMPE-451-Milestone-2-Individual-Contribution-Report)     
 </details>
