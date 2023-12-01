@@ -38,7 +38,7 @@ For our project presentation, I focused heavily on creating a detailed user scen
 6. **Data Table Revision After Customer Meeting and With Respect to User-Friendliness**  
    - Enhanced user control over data table display with customizable row count per page.
 [issue_418](https://github.com/bounswe/bounswe2023group1/issues/418)
-7. **Implementation of Responder Resource Creation Workflow**  
+7. **Further Implementation for Request Creation Workflow with Respect to Customer Meeting**  
    - Improved the request creation process post-customer feedback, featuring an enhanced UI for better usability, new features like recurrent requests and custom fields, along with improved validation and error handling. Aimed at efficiency, user-friendliness, and accommodating diverse needs.
 [issue_421](https://github.com/bounswe/bounswe2023group1/issues/421)
 8. **Implementation of Responder Resource Creation Workflow**  
