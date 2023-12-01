@@ -1,5 +1,5 @@
 <div align="center"><img src="https://user-images.githubusercontent.com/83069560/230832649-1788da25-6212-40a5-8eff-40955922ab59.png" alt="" width="150px" height="150px"><h1> ResQ </h1></div>
-<h2>CMPE451 Group 1 - Milestone 1 Review</h2>
+<h2>CMPE451 Group 1 - Milestone 2 Review</h2>
 
 ***
 
