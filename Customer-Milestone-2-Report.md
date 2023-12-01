@@ -1346,6 +1346,26 @@ Response:
 *** 
 
 <details>
+    <summary><h2>Annotation Plan and Progress</h2></summary>
+
+    <p>
+        The feature of the ResQ app that will be implemented using annotations is designating points on the map as warnings, 
+        or useful places. This is reflected in requirement 1.1.5 as well as 1.2.7.1. As of Milestone 2, displaying points and
+        information about them is currently implemented in the frontend, and this UI element was demopnstrated in the demo 
+        using mock data. In the mobile application, work is in progress for implementing the same feature. The integration of 
+        these with an annotation server, as well as the UI for adding points, was planned for Milestone 3. To comply with the 
+        W3C specifications, the annotations will be stored in a separate database and server. A backend that responds to HTTP 
+        GET, POST and DELETE requests to serve, add/edit and delete annotations will be implemented and dockerised. The mobile 
+        app and the frontend will consume this API to retrieve annotations. The annotations will contain a link to the JSON 
+        content of the tag retrieved from the backend, as well as a Fragment Selector in the target field  signifying the map 
+        coordinates of the annotation.
+    </p>
+
+</details>
+
+*** 
+
+<details>
 <summary>
 <h2>Individual Contributions</h2>
 </summary>
