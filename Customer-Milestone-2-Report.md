@@ -1515,7 +1515,7 @@ Backend team uses Unit tests to simulate edge cases and normal cases that can be
 <h2>Individual Contributions</h2>
 </summary>
 
-Kübra Aksu - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/K%C3%BCbra-Aksu-%E2%80%90-Milestone-2-%E2%80%90-Individual-Contribution-Report)  
+Kübra Aksu - [Individual Contribution Report 2]()  
 
 Muhammet Ali Topcu - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Muhammet-Ali-Topcu's-Individual-Contribution-Report-2)  
 
