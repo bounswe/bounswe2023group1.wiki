@@ -3,7 +3,9 @@
 
 ***
 
-## Project Overview and Project Status for Milestone 2: Disaster Response Group Project
+details>
+   <summary><h2>Project Overview and Project Status for Milestone 2:</h2></summary/>
+
 
 ### Project Overview
 In the second milestone of our disaster response project, we focused on enhancing the functionalities of resource and request creation, and user account management. Our approach was grounded in realistic disaster response scenarios, ensuring that our platform's features are not only functional but also detailed and contextually relevant.
@@ -31,6 +33,7 @@ In the second milestone of our disaster response project, we focused on enhancin
 
 Our progress in this milestone showcases our commitment to creating a responsive, detailed, and user-friendly platform for disaster response. We are continuously adapting and enhancing our features, guided by customer feedback and the evolving demands of disaster response scenarios.
 
+</details>
 
 ***
 
