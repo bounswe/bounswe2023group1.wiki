@@ -71,33 +71,33 @@
 20. **Annotation Logic for Date and Geographical Data and Additional Metadata**  
     - Description of what was done in this issue.
 [issue_515](https://github.com/bounswe/bounswe2023group1/issues/515)
-21. **Comprehensive Review and Documentation of Frontend Development Processes**  
-    - Description of what was done in this issue.
-[issue_527](https://github.com/bounswe/bounswe2023group1/issues/527)
-22. **Creation and Review of Release Documentation with Milestone Requirements - alpha 0.2.0**  
-    - Description of what was done in this issue.
-[issue_528](https://github.com/bounswe/bounswe2023group1/issues/528)
-23. **Create Evaluation of Project Deliverables and Impact Analysis on Project Plan**  
-    - Description of what was done in this issue.
-[issue_529](https://github.com/bounswe/bounswe2023group1/issues/529)
-24. **Comprehensive Technical Assessment of Project Management Tools and Methodologies**  
-    - Description of what was done in this issue.
-[issue_539](https://github.com/bounswe/bounswe2023group1/issues/530)
-25. **Requirement Progress Report**  
-    - Description of what was done in this issue.
-[issue_531](https://github.com/bounswe/bounswe2023group1/issues/531)
-26. **Requirements Revision**  
-    - Description of what was done in this issue.
-[issue_533](https://github.com/bounswe/bounswe2023group1/issues/533)
-27. **Write test plan for ML2 Report**  
-    - Description of what was done in this issue.
-[issue_523](https://github.com/bounswe/bounswe2023group1/issues/523)
-28. **Comprehensive Technical Assessment of Project Management Tools and Methodologies**  
-    - Description of what was done in this issue.
-[issue_530](https://github.com/bounswe/bounswe2023group1/issues/530)
-29. **Write our progress for our requirements for ML2 Report**  
+21. **Write our progress for our requirements for ML2 Report**  
     - Description of what was done in this issue.
 [issue_520](https://github.com/bounswe/bounswe2023group1/issues/520)
+22. **Write test plan for ML2 Report**  
+    - Description of what was done in this issue.
+[issue_523](https://github.com/bounswe/bounswe2023group1/issues/523)
+23. **Comprehensive Review and Documentation of Frontend Development Processes**  
+    - Description of what was done in this issue.
+[issue_527](https://github.com/bounswe/bounswe2023group1/issues/527)
+24. **Creation and Review of Release Documentation with Milestone Requirements - alpha 0.2.0**  
+    - Description of what was done in this issue.
+[issue_528](https://github.com/bounswe/bounswe2023group1/issues/528)
+25. **Create Evaluation of Project Deliverables and Impact Analysis on Project Plan**  
+    - Description of what was done in this issue.
+[issue_529](https://github.com/bounswe/bounswe2023group1/issues/529)
+26. **Comprehensive Technical Assessment of Project Management Tools and Methodologies**  
+    - Description of what was done in this issue.
+[issue_530](https://github.com/bounswe/bounswe2023group1/issues/530)
+27. **Requirement Progress Report**  
+    - Description of what was done in this issue.
+[issue_531](https://github.com/bounswe/bounswe2023group1/issues/531)
+28.  **Requirements Revision**  
+    - Description of what was done in this issue.
+[issue_533](https://github.com/bounswe/bounswe2023group1/issues/533)
+29. 
+
+
 
 ## Management-related Significant Issues
 
