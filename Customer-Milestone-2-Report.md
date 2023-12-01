@@ -138,7 +138,7 @@ The pre-release version of the software has been finalized and presented to stak
 - 1.1.1. User Registration
     - 1.1.1.1. User Account Creation: Users shall be able to create an account on the system. In emergency situations, account creation is not mandatory, and unregistered users are, by default, assigned the "victim" role for immediate access to essential features without mandatory account creation. [COMPLETED]
     - 1.1.1.2. Registration Confirmation and Login: After successful registration, users shall receive a notification confirming the approval of their registration, indicating that the registration process is successful.
-Users will be automatically redirected to the login page after registration. [COMPLETED]
+Users will be automatically redirected to the login page after registration. [IN_PROGRESS]
     - 1.1.1.3. Convenient Sign-In: At the login page, users have the option to save their login information for a convenient sign-in process in subsequent visits, eliminating the need to re-enter their credentials.
     - 1.1.1.4. Role Request and Emergent Functionalities:
 Upon logging in, users are initially assigned the "victim" role. After login, users can request new roles, each with its own verification methods. When a user's request for a new role is approved, they will gain access to emergent functionalities associated with that role. These emergent functionalities will include changes to the navbar and page view, with related buttons and options specific to the approved role.[IN_PROGRESS]
