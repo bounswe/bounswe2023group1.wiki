@@ -177,52 +177,52 @@
    [PR_501](https://github.com/bounswe/bounswe2023group1/pull/501)
 
 2. **Resource Creation Implemented In Detail**
-   - Solves: [issue_514](https://github.com/bounswe/bounswe2023group1/issues/514)
    [PR_495](https://github.com/bounswe/bounswe2023group1/pull/495)
+   - Solves: [issue_514](https://github.com/bounswe/bounswe2023group1/issues/514)
 
 3. **Resource Creation is implemented with respect to requirements.**
-   - Solves: [issue_514](https://github.com/bounswe/bounswe2023group1/issues/514)
    [PR_488](https://github.com/bounswe/bounswe2023group1/pull/488)
+   - Solves: [issue_514](https://github.com/bounswe/bounswe2023group1/issues/514)
 
 4. **Enhanced annotation logic for Date and Geographical Data and Additional Metadata**
-   - Solves: [issue_515](https://github.com/bounswe/bounswe2023group1/issues/515)
    [PR_474](https://github.com/bounswe/bounswe2023group1/pull/474)
+   - Solves: [issue_515](https://github.com/bounswe/bounswe2023group1/issues/515)
 
 5. **Request creation is enhanced with the focus on recurrent needs, multiple victim needs, in-depth analysis of needs**
-   - Solves: [issue_421](https://github.com/bounswe/bounswe2023group1/issues/421) [issue_508](https://github.com/bounswe/bounswe2023group1/issues/508) [issue_512](https://github.com/bounswe/bounswe2023group1/issues/508) 
    [PR_462](https://github.com/bounswe/bounswe2023group1/pull/462)
+   - Solves: [issue_421](https://github.com/bounswe/bounswe2023group1/issues/421) [issue_508](https://github.com/bounswe/bounswe2023group1/issues/508) [issue_512](https://github.com/bounswe/bounswe2023group1/issues/508) 
 
 6. **Advanced Countries Selection at Account Page for Accuracy of Phone Numbers**
-   - Solves: [issue_507](https://github.com/bounswe/bounswe2023group1/issues/507)
    [PR_459](https://github.com/bounswe/bounswe2023group1/pull/459)
+   - Solves: [issue_507](https://github.com/bounswe/bounswe2023group1/issues/507)
 
 7. **Enhance Aid Distribution with New 'Request Review & Summary' Page**
-   - Solves: [issue_513](https://github.com/bounswe/bounswe2023group1/issues/513)
    [PR_410](https://github.com/bounswe/bounswe2023group1/pull/410)
+   - Solves: [issue_513](https://github.com/bounswe/bounswe2023group1/issues/513)
 
 8. **Enhancement of Request Creation Process with Multi-Step Interface**
-   - Solves: [issue_512](https://github.com/bounswe/bounswe2023group1/issues/512)
    [PR_409](https://github.com/bounswe/bounswe2023group1/pull/409)
+   - Solves: [issue_512](https://github.com/bounswe/bounswe2023group1/issues/512)
 
 9. **Initial Draft for Victim Request Creation Feature**
-   - Solves: [issue_380](https://github.com/bounswe/bounswe2023group1/issues/380)
    [PR_408](https://github.com/bounswe/bounswe2023group1/pull/408)
+   - Solves: [issue_380](https://github.com/bounswe/bounswe2023group1/issues/380)
 
 10. **Frontend Login and SignUp Process with Backend-Driven Feedback**
-   - Solves: [issue_511](https://github.com/bounswe/bounswe2023group1/issues/511)[issue_354](https://github.com/bounswe/bounswe2023group1/issues/354)[issue_353](https://github.com/bounswe/bounswe2023group1/issues/353)
     [PR_399](https://github.com/bounswe/bounswe2023group1/pull/399)
+   - Solves: [issue_511](https://github.com/bounswe/bounswe2023group1/issues/511)[issue_354](https://github.com/bounswe/bounswe2023group1/issues/354)[issue_353](https://github.com/bounswe/bounswe2023group1/issues/353)
 
 11. **Implement Enhanced Resource Data Table with Advanced Filtering Features**
-   - Solves: [issue_378](https://github.com/bounswe/bounswe2023group1/issues/378)
     [PR_385](https://github.com/bounswe/bounswe2023group1/pull/385)
+   - Solves: [issue_378](https://github.com/bounswe/bounswe2023group1/issues/378)
 
 12. **Added Google Reverse Geocoding for Displaying Locations in human readable format - Geolocation/Annotation**
-   - Solves: [issue_509](https://github.com/bounswe/bounswe2023group1/issues/509)
     [PR_382](https://github.com/bounswe/bounswe2023group1/pull/382)
+   - Solves: [issue_509](https://github.com/bounswe/bounswe2023group1/issues/509)
 
 13. **Enhanced Account Page Layout and Including the Addition of Weight and Height Selection to Assist in Determining Appropriate Clothing Sizes for Victims**
-   - Solves: [issue_375](https://github.com/bounswe/bounswe2023group1/issues/375)
     [PR_367](https://github.com/bounswe/bounswe2023group1/pull/367)
+   - Solves: [issue_375](https://github.com/bounswe/bounswe2023group1/issues/375)
 
 ### As Reviewer
 
