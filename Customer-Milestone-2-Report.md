@@ -293,6 +293,29 @@ assume the role of a victim after providing the necessary information to the sys
 *** 
 
 <details>
+   <summary><h2>Summary of Customer Feedback and Reflections</h2></summary>
+  
+Feedbacks to and Reflections to our Customer Milestone 2 Demo are collected, listed and explained. 
+
+The feedback received during Milestone 2 includes a point for improvement in the Mobile Responder application. Firstly, it is suggested that the Mobile Responder should allow users to manually adjust their location rather than relying solely on the current location. 
+
+Concerns are raised about the abstract nature of resource types, as users may not be aware of specific details such as the presence of baby food. The hierarchical category feature is deemed useful, but there are difficulties in understanding the category tree, especially on mobile devices.
+
+Suggesting the utilization of the entire page instead of multiple pages to enhance user experience. There is also a comment about the lack of clarity in the skipping functionality.
+
+Commented on the step-by-step design, acknowledging its effectiveness but suggesting that users should be able to see what they have already selected in each step. The concern is raised that users might forget their selections as they progress through the steps, and returning back becomes cumbersome in the current design.
+
+Asked about a use case including a local lead collection needs of victims and gathering into a bigger request which was thought in requirements already. A feature proposed in that scenario was suggested, so that calculation of total people need should be available the local lead.
+
+Suggestions and questions about the further plans on the application are asked, especially resource - request mapping which are included in the coordinates requirements. Those requirements are already planned to be implemented until the Customer Milestone 3. 
+
+
+
+</details>
+
+*** 
+
+<details>
    <summary><h2>Summary of Workflow Changes Since Milestone 1</h2></summary>
   
 Reflecting on our work in the first milestone and also in the process of preparing the deliverables for the second 
