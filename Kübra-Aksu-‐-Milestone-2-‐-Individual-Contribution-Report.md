@@ -1,5 +1,3 @@
-# Milestone 2 Report
-
 ## Member Information
 
 - **Name:** Hatice Kübra Aksu
