@@ -9,6 +9,7 @@
 - Updating the user profile pages
 - Writing lab report 5
 - Presenting the results of the mobile team to our customers
+- Updating the RAM for the Milestone 2.
 
 **Main contributions:**
 * I have created our ongoing tasks screen for the mobile application. It will be used by facilitators so that they can follow the tasks of responders and help them.
