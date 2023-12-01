@@ -55,8 +55,8 @@ _Issues:_  [#446](https://github.com/bounswe/bounswe2023group1/issues/446)
 _Issues:_  [#521](https://github.com/bounswe/bounswe2023group1/issues/521)  
 - Contributed to writing our progress for our requirements in the milestone report.    
 _Issues:_  [#520](https://github.com/bounswe/bounswe2023group1/issues/520)  
-- Generated unit test report for backend and added in the milestone report.    
-_Issues:_  [#522](https://github.com/bounswe/bounswe2023group1/issues/522)
+- Generated unit test report for backend and added in the milestone report. In addition, contributed to the test plan writing in docs.   
+_Issues:_  [#522](https://github.com/bounswe/bounswe2023group1/issues/522), [#523](https://github.com/bounswe/bounswe2023group1/issues/523)
 
 
 **Pull Requests:**

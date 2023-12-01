@@ -293,6 +293,29 @@ assume the role of a victim after providing the necessary information to the sys
 *** 
 
 <details>
+   <summary><h2>Summary of Customer Feedback and Reflections</h2></summary>
+  
+Feedbacks to and Reflections to our Customer Milestone 2 Demo are collected, listed and explained. 
+
+The feedback received during Milestone 2 includes a point for improvement in the Mobile Responder application. Firstly, it is suggested that the Mobile Responder should allow users to manually adjust their location rather than relying solely on the current location. 
+
+Concerns are raised about the abstract nature of resource types, as users may not be aware of specific details such as the presence of baby food. The hierarchical category feature is deemed useful, but there are difficulties in understanding the category tree, especially on mobile devices.
+
+Suggesting the utilization of the entire page instead of multiple pages to enhance user experience. There is also a comment about the lack of clarity in the skipping functionality.
+
+Commented on the step-by-step design, acknowledging its effectiveness but suggesting that users should be able to see what they have already selected in each step. The concern is raised that users might forget their selections as they progress through the steps, and returning back becomes cumbersome in the current design.
+
+Asked about a use case including a local lead collection needs of victims and gathering into a bigger request which was thought in requirements already. A feature proposed in that scenario was suggested, so that calculation of total people need should be available the local lead.
+
+Suggestions and questions about the further plans on the application are asked, especially resource - request mapping which are included in the coordinates requirements. Those requirements are already planned to be implemented until the Customer Milestone 3. 
+
+
+
+</details>
+
+*** 
+
+<details>
    <summary><h2>Summary of Workflow Changes Since Milestone 1</h2></summary>
   
 Reflecting on our work in the first milestone and also in the process of preparing the deliverables for the second 
@@ -1407,10 +1430,59 @@ After careful consideration, we have decided not to implement unit testing for o
 
 
 ### Mobile
+Functional Testing:
 
+* Feature Verification: Manually test each feature for correct operation.
+* Form Input Validation: Check all forms for validation rules, ensuring correct prompts for invalid inputs.
+* Navigation and Workflow: Ensure the app's navigation is intuitive and all workflows function as expected.
+
+User Interface (UI) Testing:
+
+* Layout and Design: Verify that the UI elements are aligned, appropriately sized, and visually consistent across different screens.
+* Responsiveness: Test on various screen sizes to ensure UI elements adjust properly.
+* Graphics and Images: Check for clarity and proper loading of graphics and images.
+
+User Experience (UX) Testing:
+
+* Ease of Use: Evaluate the ease of performing common tasks.
+* Error Messages: Ensure error messages are informative and guide the user towards resolving issues.
+* User Journey: Follow typical user paths to assess overall experience and identify any friction points.
+
+Performance Testing:
+
+* Speed and Responsiveness: Check the application's response time and ensure it performs well under different network conditions.
+* Resource Usage: Monitor the app's consumption of system resources like memory and battery.
+
+Compatibility Testing:
+
+* Different Devices: Test the app on various devices with different specifications to ensure compatibility.
+* Operating System Versions: Verify the app's functionality across different OS versions.
+
+Security Testing:
+
+* Data Protection: Validate that sensitive data is appropriately protected and encrypted where necessary.
+* Authentication and Authorization: Test login mechanisms and access controls.
+
+Scenario-Based Testing:
+
+* Real-World Scenarios: Simulate real-world use cases specific to your app's purpose, like resource allocation or request logging.
+* Edge Cases: Test unusual or extreme scenarios to see how the app handles unexpected or rare situations.
+
+Accessibility Testing:
+
+* Screen Reader Compatibility: Ensure the app is navigable and understandable via screen readers.
+* Color Contrast and Font Size: Check for adequate color contrast and adjustable font sizes for visually impaired users.
+
+Regression Testing:
+
+* After Updates: Re-test functionalities after each update to ensure new changes haven't affected existing features.
 ### Backend
 
+Backend team uses Unit tests to simulate edge cases and normal cases that can be encountered. Unit tests had already been implemented for the services that were already in place. We aim to expand the scenarios' cases. Additionally, if a test needs to be fixed, we should investigate the situation thoroughly to see if there are any other cases that might result in problems. A crucial part of our testing methodology is putting the unit tests into practice while we implement the services.
+
+
 #### Generated Unit Test Reports for Backend
+
 
 ![backendtestreport](https://github.com/bounswe/bounswe2023group1/assets/42305974/49f1a0d3-9e4a-42e5-a0e2-460fdc3063d4)
 
@@ -1448,4 +1520,5 @@ Harun Reşid Ergen - [Individual Contribution Report 2](https://github.com/bouns
 Alperen Dağı - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Alperen-Da%C4%9F%C4%B1-CMPE-451-Milestone-2-Individual-Contribution-Report)  
 Furkan Bülbül - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Furkan-Bülbül-Cmpe451-Milestone-2-Individual-Contribution-Report)    
 Huseyin Turker Erdem - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Huseyin-Turker-Erdem-%E2%80%90-Milestone-2-Individual-Contribution-Report)  
+Elif Tokluoğlu - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Elif-Tokluo%C4%9Flu-CMPE-451-Milestone-2-Individual-Contribution-Report)
 </details>

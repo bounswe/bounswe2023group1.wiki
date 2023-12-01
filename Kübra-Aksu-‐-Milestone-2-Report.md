@@ -1,0 +1,118 @@
+# Milestone 2 Report
+
+## Member Information
+
+- **Name:** Hatice Kübra Aksu
+- **Team:** Frontend Team
+
+## Responsibilities
+
+(List the general responsibilities here)
+
+## Main Contributions
+
+1. **Frontend Milestone 2 Requirements Considerations- Future Plans**  
+   - Description of what was done in this issue.
+[issue_366](https://github.com/bounswe/bounswe2023group1/issues/366)
+2. **Account Page Improvement for Victim Consideration**  
+   - Description of what was done in this issue.
+[issue_375](https://github.com/bounswe/bounswe2023group1/issues/375)
+3. **Map - Data Table Component Customized for Search and Filter**  
+   - Description of what was done in this issue.
+[issue_378](https://github.com/bounswe/bounswe2023group1/issues/378)
+4. **Enhancement: Victim Request Creation Workflow**  
+   - Description of what was done in this issue.
+[issue_380](https://github.com/bounswe/bounswe2023group1/issues/380)
+5. **Added Google Reverse Geocoding for Displaying Locations in Human Readable Format**  
+   - Description of what was done in this issue.
+[issue_388](https://github.com/bounswe/bounswe2023group1/issues/388)
+6. **Data Table Revision After Customer Meeting and With Respect to User-Friendliness**  
+   - Description of what was done in this issue.
+[issue_418](https://github.com/bounswe/bounswe2023group1/issues/418)
+7. **Implementation of Responder Resource Creation Workflow**  
+   - Description of what was done in this issue.
+[issue_421](https://github.com/bounswe/bounswe2023group1/issues/421)
+8. **Implementation of Responder Resource Creation Workflow**  
+   - Description of what was done in this issue.
+[issue_422](https://github.com/bounswe/bounswe2023group1/issues/422)
+9. **Moved List View From Victims & Responders to Coordinators & Facilitators**  
+   - Description of what was done in this issue.
+[issue_458](https://github.com/bounswe/bounswe2023group1/issues/458)
+10. **User Scenario for Customer Meeting is Necessary**  
+    - Description of what was done in this issue.
+[issue_503](https://github.com/bounswe/bounswe2023group1/issues/503)
+11. **Create Release and Tag for Milestone 2**  
+    - Description of what was done in this issue.
+[issue_506](https://github.com/bounswe/bounswe2023group1/issues/506)
+12. **Implement Enhanced Country Selection with Phone Codes on Account Page**  
+    - Description of what was done in this issue.
+[issue_507](https://github.com/bounswe/bounswe2023group1/issues/507)
+13. **Enhancement of Request Creation with Focus on Recurrent and Specific Needs**  
+    - description of what was done in this issue.
+[issue_508](https://github.com/bounswe/bounswe2023group1/issues/508)
+14. **Integration of Google Reverse Geocoding for Human-Friendly Location Names**  
+    - Description of what was done in this issue.
+[issue_509](https://github.com/bounswe/bounswe2023group1/issues/509)
+15. **Integration of Advanced Filtering in Resource Data Table**  
+    - Description of what was done in this issue.
+[issue_510](https://github.com/bounswe/bounswe2023group1/issues/510)
+16. **Frontend Login and SignUp Process with Backend-Driven Feedback**  
+    - Description of what was done in this issue.
+[issue_511](https://github.com/bounswe/bounswe2023group1/issues/511)
+17. **Enhancement of Request Creation Process with Multi-Step Interface for Victims**  
+    - Description of what was done in this issue.
+[issue_512](https://github.com/bounswe/bounswe2023group1/issues/512)
+18. **Enhance Aid Distribution with New 'Request Review & Summary' Page**  
+    - Description of what was done in this issue.
+[issue_513](https://github.com/bounswe/bounswe2023group1/issues/513)
+19. **Resource Creation is Implemented with Respect to Requirements**  
+    - Description of what was done in this issue.
+[issue_514](https://github.com/bounswe/bounswe2023group1/issues/514)
+20. **Annotation Logic for Date and Geographical Data and Additional Metadata**  
+    - Description of what was done in this issue.
+[issue_515](https://github.com/bounswe/bounswe2023group1/issues/515)
+21. **Comprehensive Review and Documentation of Frontend Development Processes**  
+    - Description of what was done in this issue.
+[issue_527](https://github.com/bounswe/bounswe2023group1/issues/527)
+22. **Creation and Review of Release Documentation with Milestone Requirements - alpha 0.2.0**  
+    - Description of what was done in this issue.
+[issue_528](https://github.com/bounswe/bounswe2023group1/issues/528)
+23. **Create Evaluation of Project Deliverables and Impact Analysis on Project Plan**  
+    - Description of what was done in this issue.
+[issue_529](https://github.com/bounswe/bounswe2023group1/issues/529)
+24. **Comprehensive Technical Assessment of Project Management Tools and Methodologies**  
+    - Description of what was done in this issue.
+[issue_539](https://github.com/bounswe/bounswe2023group1/issues/530)
+25. **Requirement Progress Report**  
+    - Description of what was done in this issue.
+[issue_531](https://github.com/bounswe/bounswe2023group1/issues/531)
+26. **Requirements Revision**  
+    - Description of what was done in this issue.
+[issue_533](https://github.com/bounswe/bounswe2023group1/issues/533)
+27. **Write test plan for ML2 Report**  
+    - Description of what was done in this issue.
+[issue_523](https://github.com/bounswe/bounswe2023group1/issues/523)
+28. **Comprehensive Technical Assessment of Project Management Tools and Methodologies**  
+    - Description of what was done in this issue.
+[issue_530](https://github.com/bounswe/bounswe2023group1/issues/530)
+29. **Write our progress for our requirements for ML2 Report**  
+    - Description of what was done in this issue.
+[issue_520](https://github.com/bounswe/bounswe2023group1/issues/520)
+
+## Management-related Significant Issues
+
+- Description of any management-related issues faced and how they were addressed.
+
+## Pull Requests
+
+### As Author
+
+- PR Title ([#PR Number](PR link)) - Brief description of the PR.
+
+### As Reviewer
+
+- PR Title ([#PR Number](PR link)) - Brief description of the PR.
+
+## Additional Information
+
+(Any other relevant information that doesn't fit into the above categories)
