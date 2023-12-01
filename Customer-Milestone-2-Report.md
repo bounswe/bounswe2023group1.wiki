@@ -1391,7 +1391,7 @@ After careful consideration, we have decided not to implement unit testing for o
     <p>
         The feature of the ResQ app that will be implemented using annotations is designating points on the map as warnings, 
         or useful places. This is reflected in requirement 1.1.5 as well as 1.2.7.1. As of Milestone 2, displaying points and
-        information about them is currently implemented in the frontend, and this UI element was demoonstrated in the demo 
+        information about them is currently implemented in the frontend, and this UI element was demonstrated in the demo 
         using mock data. In the mobile application, work is in progress for implementing the same feature. The integration of 
         these with an annotation server, as well as the UI for adding points, was planned for Milestone 3. To comply with the 
         W3C specifications, the annotations will be stored in a separate database and server. A backend that responds to HTTP 
