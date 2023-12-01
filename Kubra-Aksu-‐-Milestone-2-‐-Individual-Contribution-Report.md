@@ -92,7 +92,7 @@ For our project presentation, I focused heavily on creating a detailed user scen
 24. **Creation and Review of Release Documentation with Milestone Requirements - alpha 0.2.0**  
     - I have created our last release with revisiting requirements and indicating them at release body.
 [issue_528](https://github.com/bounswe/bounswe2023group1/issues/528)
-25. **Create Evaluation of Project Deliverables and Impact Analysis on Project Plan.
+25. **Create Evaluation of Project Deliverables and Impact Analysis on Project Plan.**
     - I have evaluated our status of deliverables with the consideration of the impact analysis of our project plan.
 [issue_529](https://github.com/bounswe/bounswe2023group1/issues/529)
 26. **Comprehensive Technical Assessment of Project Management Tools and Methodologies**  
