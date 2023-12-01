@@ -1567,5 +1567,5 @@ Ilgaz Er - [Individual Contribution Report 2](https://github.com/bounswe/bounswe
 
 Volkan Öztürk - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/Volkan-%C3%96zt%C3%BCrk-CMPE-451-Milestone-2-Individual-Contribution-Report)
 
-Çağrı GÜlbeycan - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/%C3%87a%C4%9Fr%C4%B1-G%C3%BClbeycan-CMPE-451-Milestone-2-Individual-Contribution-Report)
+Çağrı Gülbeycan - [Individual Contribution Report 2](https://github.com/bounswe/bounswe2023group1/wiki/%C3%87a%C4%9Fr%C4%B1-G%C3%BClbeycan-CMPE-451-Milestone-2-Individual-Contribution-Report)
 </details>
