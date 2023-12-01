@@ -99,6 +99,44 @@
     - Description of what was done in this issue.
 [issue_535](https://github.com/bounswe/bounswe2023group1/issues/535)
 
+## Code-related Significant Issues:
+
+1. **Account Page Improvement for Victim Consideration**  
+[issue_375](https://github.com/bounswe/bounswe2023group1/issues/375)
+2. **Map - Data Table Component Customized for Search and Filter**  
+[issue_378](https://github.com/bounswe/bounswe2023group1/issues/378)
+3. **Enhancement: Victim Request Creation Workflow**  
+[issue_380](https://github.com/bounswe/bounswe2023group1/issues/380)
+4. **Added Google Reverse Geocoding for Displaying Locations in Human Readable Format**  
+[issue_388](https://github.com/bounswe/bounswe2023group1/issues/388)
+5. **Data Table Revision After Customer Meeting and With Respect to User-Friendliness**  
+[issue_418](https://github.com/bounswe/bounswe2023group1/issues/418)
+6. **Implementation of Responder Resource Creation Workflow**  
+[issue_421](https://github.com/bounswe/bounswe2023group1/issues/421)
+7. **Implementation of Responder Resource Creation Workflow**  
+[issue_422](https://github.com/bounswe/bounswe2023group1/issues/422)
+8. **Moved List View From Victims & Responders to Coordinators & Facilitators**  
+[issue_458](https://github.com/bounswe/bounswe2023group1/issues/458)
+10. **Create Release and Tag for Milestone 2**  
+[issue_506](https://github.com/bounswe/bounswe2023group1/issues/506)
+11. **Implement Enhanced Country Selection with Phone Codes on Account Page**  
+[issue_507](https://github.com/bounswe/bounswe2023group1/issues/507)
+12. **Enhancement of Request Creation with Focus on Recurrent and Specific Needs**  
+[issue_508](https://github.com/bounswe/bounswe2023group1/issues/508)
+13. **Integration of Google Reverse Geocoding for Human-Friendly Location Names**  
+[issue_509](https://github.com/bounswe/bounswe2023group1/issues/509)
+14. **Integration of Advanced Filtering in Resource Data Table**  
+[issue_510](https://github.com/bounswe/bounswe2023group1/issues/510)
+15. **Frontend Login and SignUp Process with Backend-Driven Feedback**  
+[issue_511](https://github.com/bounswe/bounswe2023group1/issues/511)
+16. **Enhancement of Request Creation Process with Multi-Step Interface for Victims**  
+[issue_512](https://github.com/bounswe/bounswe2023group1/issues/512)
+17. **Enhance Aid Distribution with New 'Request Review & Summary' Page**  
+[issue_513](https://github.com/bounswe/bounswe2023group1/issues/513)
+18. **Resource Creation is Implemented with Respect to Requirements**  
+[issue_514](https://github.com/bounswe/bounswe2023group1/issues/514)
+19. **Annotation Logic for Date and Geographical Data and Additional Metadata**  
+[issue_515](https://github.com/bounswe/bounswe2023group1/issues/515)
 
 ## Management-related Significant Issues
 
