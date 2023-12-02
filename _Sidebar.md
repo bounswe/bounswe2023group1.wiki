@@ -95,6 +95,7 @@
 </summary>
 <ul>
         <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Customer-Milestone-1-Report">Customer Milestone Report 1</li>
+        <li><a href="https://github.com/bounswe/bounswe2023group1/wiki/Customer-Milestone-2-Report">Customer Milestone Report 2</li>
 </ul>
 
 </details>
