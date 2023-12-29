@@ -35,6 +35,7 @@ My role was centered around key areas of system development and continuous impro
 - [Video for Final Milestone](https://github.com/bounswe/bounswe2023group1/issues/655)
 - [Preparing Scenarios for the Final Milestone](https://github.com/bounswe/bounswe2023group1/issues/657)
 - [Executive Summary for Final Milestone](https://github.com/bounswe/bounswe2023group1/issues/659)
+- [Frontend - Tie Backend - Handle Image Upload That Will be Annotated Later](https://github.com/bounswe/bounswe2023group1/issues/591)
 
 Code-Related Significant Issues
 - [Request Creation Integration with Backend](https://github.com/bounswe/bounswe2023group1/issues/548)
@@ -57,6 +58,7 @@ Management-Related Significant Issues
 - [Video for Final Milestone](https://github.com/bounswe/bounswe2023group1/issues/655)
 - [Preparing Scenarios for the Final Milestone](https://github.com/bounswe/bounswe2023group1/issues/657)
 - [Executive Summary for Final Milestone](https://github.com/bounswe/bounswe2023group1/issues/659)
+- [Frontend - Tie Backend - Handle Image Upload That Will be Annotated Later](https://github.com/bounswe/bounswe2023group1/issues/591)
 
 ## Pull Requests
 
