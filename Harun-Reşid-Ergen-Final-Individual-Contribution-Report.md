@@ -33,12 +33,10 @@
 
 ## Main Contributions
 ### Issues
+
+#### Code-Related
 - [#329](https://github.com/bounswe/bounswe2023group1/issues/329) Unit tests for registration/login validation.
-- [#286](https://github.com/bounswe/bounswe2023group1/issues/286) Deployment preparation for mobile app.
 - [#275](https://github.com/bounswe/bounswe2023group1/issues/275) Development of mobile login and registration pages.
-- [#270](https://github.com/bounswe/bounswe2023group1/issues/270) Figma design for mobile pages.
-- [#266](https://github.com/bounswe/bounswe2023group1/issues/266) Learning Jetpack Compose for app development.
-- [#265](https://github.com/bounswe/bounswe2023group1/issues/265) Mastery of MVVM architecture for the app.
 - [#364](https://github.com/bounswe/bounswe2023group1/issues/364) Enhancements to sign-in and sign-up pages.
 - [#369](https://github.com/bounswe/bounswe2023group1/issues/369) Customizing button visibility based on user roles.
 - [#370](https://github.com/bounswe/bounswe2023group1/issues/370) Addition of responder buttons for user interaction.
@@ -48,15 +46,21 @@
 - [#452](https://github.com/bounswe/bounswe2023group1/issues/452) Implementing CategoryNodeTree services.
 - [#496](https://github.com/bounswe/bounswe2023group1/issues/496) Backend integration for resource management.
 - [#581](https://github.com/bounswe/bounswe2023group1/issues/581) Implement annotation rendering for mobile.
-- [#582](https://github.com/bounswe/bounswe2023group1/issues/582) Implement annotation creation for mobile
+- [#582](https://github.com/bounswe/bounswe2023group1/issues/582) Implement annotation creation for mobile.
 - [#600](https://github.com/bounswe/bounswe2023group1/issues/600) Add Need and Resource Lists on Map Screen.
 - [#616](https://github.com/bounswe/bounswe2023group1/issues/616) Implement current location saving.
 - [#625](https://github.com/bounswe/bounswe2023group1/issues/625) Update resource services and fetching.
 
+#### Management-Related
+- [#286](https://github.com/bounswe/bounswe2023group1/issues/286) Deployment preparation for mobile app.
+- [#270](https://github.com/bounswe/bounswe2023group1/issues/270) Figma design for mobile pages.
+- [#266](https://github.com/bounswe/bounswe2023group1/issues/266) Learning Jetpack Compose for app development.
+- [#265](https://github.com/bounswe/bounswe2023group1/issues/265) Mastery of MVVM architecture for the app.
+
 ### Pull Requests
+#### Created by Me
 - [#293](https://github.com/bounswe/bounswe2023group1/pull/293) Development of login and registration pages.
 - [#332](https://github.com/bounswe/bounswe2023group1/pull/332) Writing unit tests for authentication pages.
-- [#323](https://github.com/bounswe/bounswe2023group1/pull/323) Review and merge for main page navigation.
 - [#402](https://github.com/bounswe/bounswe2023group1/pull/402) Updating sign-in and sign-up interfaces.
 - [#423](https://github.com/bounswe/bounswe2023group1/pull/423) Adding responder buttons in the app.
 - [#429](https://github.com/bounswe/bounswe2023group1/pull/429) Customization of button visibility.
@@ -70,6 +74,13 @@
 - [#617](https://github.com/bounswe/bounswe2023group1/pull/617) Save current location in shared preferences.
 - [#626](https://github.com/bounswe/bounswe2023group1/pull/626) Update resource services and list management.
 
+#### Merged by Me
+- [#605](https://github.com/bounswe/bounswe2023group1/pull/605) My requests page added.
+- [#610](https://github.com/bounswe/bounswe2023group1/pull/610) Feature/mobile 360 profile bug fix.
+- [#624](https://github.com/bounswe/bounswe2023group1/pull/624) Ongoing Tasks Implemented.
+- [#627](https://github.com/bounswe/bounswe2023group1/pull/627) My Tasks Implementation.
+- [#635](https://github.com/bounswe/bounswe2023group1/pull/635) Update My Requests Page.
+- [#639](https://github.com/bounswe/bounswe2023group1/pull/639) Feature/mobile 500 map implementation.
 
 ## Additional Information
 My job involved being flexible, managing design, programming, and overseeing the project. I led the basic design of the app, made sure it was ready to launch, and worked on combining it with our main system and managing data to make the app work better and more efficiently.
