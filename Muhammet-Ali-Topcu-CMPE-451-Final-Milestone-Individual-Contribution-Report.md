@@ -47,9 +47,7 @@ _Issues:_  [#612](https://github.com/bounswe/bounswe2023group1/issues/612)
 - Creation, dockerization, deployment and enabling the security of the Annotation Backend Service.
 - Manual deployment of the backend after merged PRs.  
 - Writing User Manual for the Final Deliverables Report.    
-_Issues:_  [#](https://github.com/bounswe/bounswe2023group1/issues/)  
 - Writing System Manual for the Final Deliverables Report.      
-_Issues:_  [#](https://github.com/bounswe/bounswe2023group1/issues/)  
 
 
 **Pull Requests:**
