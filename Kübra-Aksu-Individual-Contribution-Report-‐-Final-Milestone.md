@@ -22,6 +22,9 @@
 - [Implement MapDataGrid View and Filtering for Coordinator Map](https://github.com/bounswe/bounswe2023group1/issues/648)
 - [Final Milestone Update: Facilitator Map Page First Draft and Enhancing User Experience through Backend Integration and Comprehensive Revisions to Whole Codebase](https://github.com/bounswe/bounswe2023group1/issues/637)
 - [Frontend- Security and Privacy - KVKK](https://github.com/bounswe/bounswe2023group1/issues/645)
+- [Video for Final Milestone](https://github.com/bounswe/bounswe2023group1/issues/655)
+- [Preparing Scenarios for the Final Milestone](https://github.com/bounswe/bounswe2023group1/issues/657)
+- [Executive Summary for Final Milestone](https://github.com/bounswe/bounswe2023group1/issues/659)
 
 ## Pull Requests
 
