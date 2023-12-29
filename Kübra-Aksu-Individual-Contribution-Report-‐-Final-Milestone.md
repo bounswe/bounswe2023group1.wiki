@@ -5,6 +5,24 @@
 
 ## Responsibilities
 
+My role was centered around key areas of system development and continuous improvement, ensuring both robust functionality and optimal user experience. My contributions were multifaceted:
+
+- Backend Integration and Resource Management: I led the integration of backend systems with request creation, enhancing data processing efficiency. My work in incorporating image components for resources significantly improved user interaction and system interactivity.
+
+- Development of User Role-Specific Features: I was instrumental in creating and implementing customized map pages tailored for facilitators and responders. This effort provided role-specific, streamlined information, improving overall user experience and operational efficiency.
+
+- System Usability and Accessibility Enhancements: I actively worked on refining the resource selection logic and modifying the user interface, like the topbar, to facilitate role-based navigation. These enhancements markedly improved the system's usability and accessibility.
+
+- Implementation of Facilitator Role: I spearheaded the implementation of the facilitator role, focusing on efficient management and consolidation of requests, a critical aspect for streamlining the disaster response process.
+
+- Regular Bug Fixes and System Maintenance: My responsibilities also included regular debugging and system maintenance, ensuring the platform remained reliable and efficient on a weekly basis.
+
+- Development of Data Table for Action Management: I developed a versatile data table used in both facilitator and coordinator roles for effective action management. This tool has been pivotal in organizing and displaying key operational data, enhancing decision-making and task tracking.
+
+- As a reviewer, I maintained a keen eye on the project's overall coherence, consistently ensuring high quality in various deliverables, including text annotations, task management, and frontend-backend integrations.
+
+- My approach throughout the project was a blend of technical acumen and a deep understanding of user needs, contributing significantly to a system that excels in technical sophistication and user-friendliness.
+
 ## Main Contributions
 
 - [Request Creation Integration with Backend](https://github.com/bounswe/bounswe2023group1/issues/548)
@@ -30,78 +48,26 @@
 
 ### As Author
 
-1. **Backend integration for resource creation is further implemented**
-   [PR_501](https://github.com/bounswe/bounswe2023group1/pull/501)
-
-2. **Resource Creation Implemented In Detail**
-   [PR_495](https://github.com/bounswe/bounswe2023group1/pull/495)
-   - Solves: [issue_514](https://github.com/bounswe/bounswe2023group1/issues/514)
-
-3. **Resource Creation is implemented with respect to requirements.**
-   [PR_488](https://github.com/bounswe/bounswe2023group1/pull/488)
-   - Solves: [issue_514](https://github.com/bounswe/bounswe2023group1/issues/514)
-
-4. **Enhanced annotation logic for Date and Geographical Data and Additional Metadata**
-   [PR_474](https://github.com/bounswe/bounswe2023group1/pull/474)
-   - Solves: [issue_515](https://github.com/bounswe/bounswe2023group1/issues/515)
-
-5. **Request creation is enhanced with the focus on recurrent needs, multiple victim needs, in-depth analysis of needs**
-   [PR_462](https://github.com/bounswe/bounswe2023group1/pull/462)
-   - Solves: [issue_421](https://github.com/bounswe/bounswe2023group1/issues/421) [issue_508](https://github.com/bounswe/bounswe2023group1/issues/508) [issue_512](https://github.com/bounswe/bounswe2023group1/issues/508) 
-
-6. **Advanced Countries Selection at Account Page for Accuracy of Phone Numbers**
-   [PR_459](https://github.com/bounswe/bounswe2023group1/pull/459)
-   - Solves: [issue_507](https://github.com/bounswe/bounswe2023group1/issues/507)
-
-7. **Enhance Aid Distribution with New 'Request Review & Summary' Page**
-   [PR_410](https://github.com/bounswe/bounswe2023group1/pull/410)
-   - Solves: [issue_513](https://github.com/bounswe/bounswe2023group1/issues/513)
-
-8. **Enhancement of Request Creation Process with Multi-Step Interface**
-   [PR_409](https://github.com/bounswe/bounswe2023group1/pull/409)
-   - Solves: [issue_512](https://github.com/bounswe/bounswe2023group1/issues/512)
-
-9. **Initial Draft for Victim Request Creation Feature**
-   [PR_408](https://github.com/bounswe/bounswe2023group1/pull/408)
-   - Solves: [issue_380](https://github.com/bounswe/bounswe2023group1/issues/380)
-
-10. **Frontend Login and SignUp Process with Backend-Driven Feedback**
-    [PR_399](https://github.com/bounswe/bounswe2023group1/pull/399)
-   - Solves: [issue_511](https://github.com/bounswe/bounswe2023group1/issues/511)[issue_354](https://github.com/bounswe/bounswe2023group1/issues/354)[issue_353](https://github.com/bounswe/bounswe2023group1/issues/353)
-
-11. **Implement Enhanced Resource Data Table with Advanced Filtering Features**
-    [PR_385](https://github.com/bounswe/bounswe2023group1/pull/385)
-   - Solves: [issue_378](https://github.com/bounswe/bounswe2023group1/issues/378)
-
-12. **Added Google Reverse Geocoding for Displaying Locations in human readable format - Geolocation/Annotation**
-    [PR_382](https://github.com/bounswe/bounswe2023group1/pull/382)
-   - Solves: [issue_509](https://github.com/bounswe/bounswe2023group1/issues/509)
-
-13. **Enhanced Account Page Layout and Including the Addition of Weight and Height Selection to Assist in Determining Appropriate Clothing Sizes for Victims**
-    [PR_367](https://github.com/bounswe/bounswe2023group1/pull/367)
-   - Solves: [issue_375](https://github.com/bounswe/bounswe2023group1/issues/375)
+- [Responder specific map page implementation first draft created](https://github.com/bounswe/bounswe2023group1/pull/557)
+- [Implementation - First Draft of - Customer Request - Add Components as Images To be Annotated to Resources](https://github.com/bounswe/bounswe2023group1/pull/562)
+- [Request Creation Backend Integration Implementation](https://github.com/bounswe/bounswe2023group1/pull/563)
+[Fix Unresponsiveness on Map Page and Enhance Annotation Card Functionality](https://github.com/bounswe/bounswe2023group1/pull/564)
+- [Request Creation Backend Integration Implementation](https://github.com/bounswe/bounswe2023group1/pull/568)
+- [Address the Deficiency at Resource Type and Resource Selection Logic in ResourceDetails1 Component](https://github.com/bounswe/bounswe2023group1/pull/569)
+- [Responder Specific Map Implementation Changed with The Purpose of Showing Responders Their Tasks Only](https://github.com/bounswe/bounswe2023group1/pull/575)
+- [Resource selection implementation with category tree revised](https://github.com/bounswe/bounswe2023group1/pull/590)
+- [Topbar Edited to Show Role Based Panel View](https://github.com/bounswe/bounswe2023group1/pull/622)
+- [Final Milestone Update: Facilitator Map Page First Draft and Enhancing User Experience through Backend Integration and Comprehensive Revisions to Whole Codebase](https://github.com/bounswe/bounswe2023group1/pull/636)
+- [Resource Backend Integration Enhancements](https://github.com/bounswe/bounswe2023group1/pull/640)
+- [Request Backend Integration - Seperate createNeed Requests For Each Category](https://github.com/bounswe/bounswe2023group1/pull/642)
+- [Frontend- Security and Privacy - KVKK](https://github.com/bounswe/bounswe2023group1/pull/644)
 
 ### As Reviewer
 
-1. **Implement category trees and integrate with backend for map page. Add victim page with quick add need**
-   - [PR_493](https://github.com/bounswe/bounswe2023group1/pull/493)
-
-2. **Remove bad testing data**
-   - [PR_475](https://github.com/bounswe/bounswe2023group1/pull/475)
-
-3. **Feature/frontend add filtering by amount, creation date and map area coordinates**
-   - [PR_469](https://github.com/bounswe/bounswe2023group1/pull/469)
-
-4. **Migrated to HTTPS**
-   - [PR_457](https://github.com/bounswe/bounswe2023group1/pull/457)
-
-5. **Feature/frontend notifications page**
-   - [PR_428](https://github.com/bounswe/bounswe2023group1/pull/428)
-
-6. **Migrate API endpoints to api.resq.org.tr**
-   - [PR_342](https://github.com/bounswe/bounswe2023group1/pull/342)
-
-7. **Feature/frontend add list and filtering**
-   - [PR_461](https://github.com/bounswe/bounswe2023group1/pull/461)
+- [Implement text annotations for the frontend](https://github.com/bounswe/bounswe2023group1/pull/595)
+- [My Tasks View For Responders](https://github.com/bounswe/bounswe2023group1/pull/602)
+- [add checkboxes to display and set action status](https://github.com/bounswe/bounswe2023group1/pull/634)
+- [Create Tasks View For Coordinators](https://github.com/bounswe/bounswe2023group1/pull/641)
+- [Tie annotation frontend to backend](https://github.com/bounswe/bounswe2023group1/pull/646)
 
 ## Additional Information
