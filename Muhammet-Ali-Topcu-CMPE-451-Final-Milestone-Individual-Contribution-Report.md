@@ -1,6 +1,6 @@
 **Member:** Muhammet Ali Topcu
 
-**Group:** Group 1 - Disaster Response Platform
+**Group:** Group 1 - Disaster Response Platform - Backend Team
 
 **Responsibilities:**
 - Fixing bugs that are reported from frontend/mobile teams and refactoring some API endpoints.
@@ -98,4 +98,13 @@ _Issues:_  [#612](https://github.com/bounswe/bounswe2023group1/issues/612)
 
   - Merged pull request for Missing unit tests for Resource & Notification Service.  
   _PR_: [#630](https://github.com/bounswe/bounswe2023group1/pull/630)    
+
+**Unit Tests:**
+  - CategoryTreeNodeService unit tests
+  - AuthService unit tests
+  - UserService unit tests
+
+**Team evaluation:**
+Our team performed well since the beginning of the project in the Cmpe352 lecture till the end of the Cmpe451. In my subgroup, backend team, we tried to balance the the weekly work that must be done between all the backend developers. Most of the team members tried to do their best. I am lucky to work with my teammates on this project. I wish them all success in their future life.
+
 
