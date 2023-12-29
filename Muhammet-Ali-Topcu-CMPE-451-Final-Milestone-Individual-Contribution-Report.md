@@ -14,19 +14,19 @@
 
 **Main contributions:**
 
-- Fixing the problem that was caused by the @Lob annotated fields in entities. For larger strings, it is just needed to add length to the @Column annotation.
+- Fixing the problem that was caused by the @Lob annotated fields in entities. For larger strings, it is just needed to add length to the @Column annotation.  
 _Issues:_ [#551](https://github.com/bounswe/bounswe2023group1/issues/551)
 
-- Changed some fields of Need and Resource entities so that they are consistent for later matching of the Requests with Resources.
+- Changed some fields of Need and Resource entities so that they are consistent for later matching of the Requests with Resources.  
 _Issues:_ [#552](https://github.com/bounswe/bounswe2023group1/issues/552)
 
-- Implementation of size & age categorization for Needs and Resources. Frontend requested us to implement size & age categorization beside the category tree, and I implemented.
+- Implementation of size & age categorization for Needs and Resources. Frontend requested us to implement size & age categorization beside the category tree, and I implemented.  
 _Issues:_ [#553](https://github.com/bounswe/bounswe2023group1/issues/553)
 
-- Refactoring some API endpoints in backend 
+- Refactoring some API endpoints in backend.  
 _Issues:_ [#555](https://github.com/bounswe/bounswe2023group1/issues/555)  
 
-- Recurrent Need Implementation. Some needs such as water&food could be recurrent. So, I changed Need entity to provide that functionality. In addition, I implemented a scheduler to create a request for recurrent needs every day at 8 o'clock, but couldn't finalize it. 
+- Recurrent Need Implementation. Some needs such as water&food could be recurrent. So, I changed Need entity to provide that functionality. In addition, I implemented a scheduler to create a request for recurrent needs every day at 8 o'clock, but couldn't finalize it.  
 _Issues:_ [#559](https://github.com/bounswe/bounswe2023group1/issues/559)
 
 - Providing Image Upload for Resources. Created an Amazon S3 bucket to store the image files and also to keep track of them, created an entity called File in the database.  
@@ -38,7 +38,7 @@ _Issues:_ [#592](https://github.com/bounswe/bounswe2023group1/issues/592)
 - Annotation Backend Server Creation. We met with Ilgaz on Discord to talk about the annotations. He expressed me what he needed and I created an EC2 instance, created a brand-new Spring boot project for annotation service, dockerized it, and deployed it on the ec2 instance. I also enabled HTTPS security for that service.  
 _Issues:_ [#594](https://github.com/bounswe/bounswe2023group1/issues/594)
 
-- Victims should be allowed to filter needs on the map. 
+- Victims should be allowed to filter needs on the map.  
 _Issues:_  [#612](https://github.com/bounswe/bounswe2023group1/issues/612)
 
 
@@ -50,8 +50,6 @@ _Issues:_  [#612](https://github.com/bounswe/bounswe2023group1/issues/612)
 _Issues:_  [#](https://github.com/bounswe/bounswe2023group1/issues/)  
 - Writing System Manual for the Final Deliverables Report.      
 _Issues:_  [#](https://github.com/bounswe/bounswe2023group1/issues/)  
-- Generated unit test report for backend and added in the milestone report. In addition, contributed to the test plan writing in docs.   
-_Issues:_  [#](https://github.com/bounswe/bounswe2023group1/issues/)
 
 
 **Pull Requests:**
@@ -91,7 +89,7 @@ _Issues:_  [#](https://github.com/bounswe/bounswe2023group1/issues/)
   - Merged pull removing X-Selected-Role from header in auth.  
   _PR_: [#556](https://github.com/bounswe/bounswe2023group1/pull/556)   
 
-  - Merged pull request for Improved/Added coordinator functionalities. 
+  - Merged pull request for Improved/Added coordinator functionalities.  
   _PR_: [#571](https://github.com/bounswe/bounswe2023group1/pull/571) 
 
   - Merged pull request for Filtering Resource by Receiver Id.  
