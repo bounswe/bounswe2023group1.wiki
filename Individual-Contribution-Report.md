@@ -16,9 +16,12 @@
 - [Successful Integration of Category Tree Data for Both Material and Human Resources in ResourceDetails1](https://github.com/bounswe/bounswe2023group1/issues/570)
 - [Update Responder Map to Display Only Assigned Tasks for Enhanced Clarity](https://github.com/bounswe/bounswe2023group1/issues/580)
 - [Frontend - Facilitator Map Page](https://github.com/bounswe/bounswe2023group1/issues/588)
-- [Implement Card View and Filtering for Facilitator Map](https://github.com/bounswe/bounswe2023group1/issues/647)
+- [Implement MapDataGrid View and Filtering for Facilitator Map](https://github.com/bounswe/bounswe2023group1/issues/647)
 - [Tie Facilitator Map Page to Backend](https://github.com/bounswe/bounswe2023group1/issues/649)
 - [Frontend- Coordinator](https://github.com/bounswe/bounswe2023group1/issues/589)
+- [Implement MapDataGrid View and Filtering for Coordinator Map](https://github.com/bounswe/bounswe2023group1/issues/648)
+- [Final Milestone Update: Facilitator Map Page First Draft and Enhancing User Experience through Backend Integration and Comprehensive Revisions to Whole Codebase](https://github.com/bounswe/bounswe2023group1/issues/637)
+- [Frontend- Security and Privacy - KVKK](https://github.com/bounswe/bounswe2023group1/issues/645)
 
 ## Pull Requests
 
@@ -99,9 +102,3 @@
    - [PR_461](https://github.com/bounswe/bounswe2023group1/pull/461)
 
 ## Additional Information
-
-In my active engagement with the project, as evidenced by the frequency and content of my pull requests (PRs) and issues, my continuous and diligent work is apparent. The project insights, which transparently reflect each team member's contributions, further corroborate my consistent effort and dedication. I firmly believe that meaningful project development cannot be relegated to the final week alone, and my sustained contributions throughout the project's lifecycle have been vital.
-
-Throughout the project, I consistently encountered the challenge of my pull requests (PRs) going unreviewed, often compelling me to proceed with self-merging due to sporadic engagement from my colleagues. This pattern of intermittent collaboration, particularly evident in the project's final week, occasionally resulted in unilateral decisions or modifications to the established features and code by other team members. In the crucial concluding days, despite my proactive efforts to secure reviews through calls and messages and the saying of the reviewing and helping to solve the problem, the feedback was opposite, I received ultimately led to the reversal of my contributions and not helping any at all.  This development was not only professionally challenging but also deeply disheartening, as it significantly undermined the essence of collective effort and teamwork, which are imperative for the success of any collaborative project.
-
-I initially developed a map table with list view and diverse filtering options, tailored for victim use. However, I later adapted this data table to suit all user roles, incorporating advanced features like filtering and exporting. Post a customer meeting where our data table received positive feedback, my teammate Ilgaz and I decided to repurpose it for facilitators and coordinators, while creating a new, more detailed table for victims, akin to Google Maps. Consequently, my earlier pull requests and issues, originally labeled for victims and responders, now cater to coordinators and facilitators. This strategic shift significantly influenced our project's planning direction. And since we did not have any other customer meeting after this change, I look forward to it!
